@@ -69,3 +69,11 @@
 
 - 收录 1665 个策略；因源仓抓取失败未收录 148 个。
 - 每个策略的来源 commit 见 index.csv。
+
+## 这份合集怎么来的
+
+- docs/INVENTORY.md —— 27.6 万个公开非 fork 仓里扫出的 1,813 个唯一策略实现（298 个仓），每个都带仓库、文件路径、参数数、指标数、缺哪些依赖。命令行用法见文末。
+- tools/pipeline.py —— 扫描 + AST 判定的原始脚本（文件名发现、源码抽取、分类、参数与指标统计）。
+- tools/build_md.py —— 从扫描结果生成 docs/INVENTORY.md。
+- tools/entries.json —— 1,813 条记录，一行一个策略实现。
+- tools/build_collection.py —— 从 entries.json + 各仓的浅克隆生成本仓的 strategies/ 目录。

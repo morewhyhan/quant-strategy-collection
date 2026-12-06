@@ -8,7 +8,8 @@ Writes strategies/<Name>/<file>.py + meta.json, index.csv, README.md
 import ast, collections, csv, hashlib, json, os, re, shutil, subprocess
 
 SRC = os.path.expanduser("~/gh-strategies")
-META = "/mnt/c/Users/why/Desktop/ft_userdata/quant-research/research/github-quant-graph-official/data/final_entries.json"
+HERE = os.path.dirname(os.path.abspath(__file__))
+META = os.path.join(HERE, "entries.json")
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STRAT = os.path.join(OUT, "strategies")
 KEEP_EXT = {".py", ".json"}
