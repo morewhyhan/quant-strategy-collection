@@ -1,0 +1,20 @@
+{
+ "name": "GKD_CT",
+ "file": "GKD_CT.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GKD_CT.py",
+ "sha256": "b99f0cffd874eb56153c81d6e98e868eff41876c9b1e6fc3c6b5b89937de310c",
+ "score": 47,
+ "grade": "A",
+ "params": 25,
+ "indicators": 10,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "GKD_CT.json",
+  "GKD_CT.json"
+ ]
+}

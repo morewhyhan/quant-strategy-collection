@@ -1,0 +1,17 @@
+{
+ "name": "dema",
+ "file": "dema.py",
+ "repo": "bleriot14/tolga_dema",
+ "url": "https://github.com/bleriot14/tolga_dema",
+ "commit": "645aeab2fea1496aeaedad8941095c73f6d0eeee",
+ "path": "ft_userdata/user_data/strategies/dema.py",
+ "sha256": "31f0f729d444dbc1a3588b34a41b6d6d244a99e3a14a5f56c5657f06b2c7ed27",
+ "score": 17,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

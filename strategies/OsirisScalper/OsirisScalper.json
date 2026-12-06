@@ -1,0 +1,36 @@
+{
+  "strategy_name": "OsirisScalper",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.03
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "mfi_overbought": 70,
+      "mfi_oversold": 30,
+      "rsi_overbought": 64,
+      "rsi_oversold": 28,
+      "vol_mult": 0.4
+    },
+    "sell": {
+      "be_trigger": 0.5,
+      "max_hold": 49,
+      "sl_pct": 1.76,
+      "tp_mult": 4.9,
+      "trail_pct": 0.33
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-27 18:38:13.723728+00:00"
+}

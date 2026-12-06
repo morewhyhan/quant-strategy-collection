@@ -1,0 +1,17 @@
+{
+ "name": "BreakEven",
+ "file": "BreakEven.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/BreakEven.py",
+ "sha256": "8ebcd502377eeaeb73c5831c5bac745ef373c21d3e821bef760f6338a4c6b031",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

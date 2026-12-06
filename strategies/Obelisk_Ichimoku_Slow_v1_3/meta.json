@@ -1,0 +1,17 @@
+{
+ "name": "Obelisk_Ichimoku_Slow_v1_3",
+ "file": "Obelisk_Ichimoku_Slow_v1_3.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/Obelisk_Ichimoku_Slow_v1_3.py",
+ "sha256": "a059686446c863af4789b068ce9bf8ed96874d934f1f634cb2e371ffca82d8a2",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

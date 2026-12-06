@@ -1,0 +1,17 @@
+{
+ "name": "MultiTimeframeRegimeResearchStrategy",
+ "file": "MultiTimeframeRegimeResearchStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/MultiTimeframeRegimeResearchStrategy.py",
+ "sha256": "6536a3f516f8f6ed6d34807a6f0ccbd9c1ad64ca334ac3b9a232533ded16b79d",
+ "score": 47,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

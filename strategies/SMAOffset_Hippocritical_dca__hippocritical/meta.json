@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffset_Hippocritical_dca",
+ "file": "SMAOffset_Hippocritical_dca.py",
+ "repo": "hippocritical/strategies",
+ "url": "https://github.com/hippocritical/strategies",
+ "commit": "50adb2f3c12cc72e4f8d3ba7bfbaa90c059c9632",
+ "path": "SMAOffset_Hippocritical_dca/SMAOffset_Hippocritical_dca.py",
+ "sha256": "0c723f4afe6d294bee2c4d22fa5c279bf8614ed850103878594caf646b397b1f",
+ "score": 37,
+ "grade": "A",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

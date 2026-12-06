@@ -1,0 +1,17 @@
+{
+ "name": "RebalanceStrategySpot",
+ "file": "REBALANCE.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "user_data/strategies/REBALANCE.py",
+ "sha256": "91f7d0d61917bd3a1cd5358c72470033f7c1c8bb2de784673805aef9290412f9",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

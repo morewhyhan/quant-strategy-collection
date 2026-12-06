@@ -1,0 +1,19 @@
+{
+ "name": "BHStrategy",
+ "file": "BHStrategy.py",
+ "repo": "adrmarabuco/projeto-deeplearning-2024.2",
+ "url": "https://github.com/adrmarabuco/projeto-deeplearning-2024.2",
+ "commit": "2b4761b9d4885a6657cf73da8ca5c3a62e892e2a",
+ "path": "lab/user_data/strategies/BHStrategy.py",
+ "sha256": "6c1f646c6b518669a2d9474906fb431dd711e962a99d5ae063dd03c84b2aeafa",
+ "score": 8,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "mlflow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Lainlfw",
+ "file": "lainlfw.py",
+ "repo": "xlciela/lain",
+ "url": "https://github.com/xlciela/lain",
+ "commit": "b8bd12f678bb3232899c9bb978b78f99ccd996c5",
+ "path": "lainlfw.py",
+ "sha256": "653f76566debf48ecaa6b11a0fd07a3a56abc02c603fd885f63adf2ce874f2cb",
+ "score": 16,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [
+  "utils"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

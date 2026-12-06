@@ -1,0 +1,17 @@
+{
+ "name": "MacdStrategy",
+ "file": "abydon-macd.py",
+ "repo": "abydongroup/abydon-strategies",
+ "url": "https://github.com/abydongroup/abydon-strategies",
+ "commit": "2db90f54cbeaef80df64bfc3b13d9543190869c1",
+ "path": "abydon-macd.py",
+ "sha256": "232794bc004ec636936b30908445454afda0d0ddf016a77840961f52247a7ef7",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

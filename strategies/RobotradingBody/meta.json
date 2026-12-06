@@ -1,0 +1,17 @@
+{
+ "name": "RobotradingBody",
+ "file": "RobotradingBody.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "RobotradingBody.py",
+ "sha256": "57f764a2dd256a0160cf2a744d3a41e83dacc5bb5f979f1f2d33ae9b77c8b028",
+ "score": 21,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

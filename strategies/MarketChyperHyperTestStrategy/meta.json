@@ -1,0 +1,17 @@
+{
+ "name": "MarketChyperHyperTestStrategy",
+ "file": "marketciphertest.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/marketciphertest.py",
+ "sha256": "a4100aeae763738afea8aac849c799f816b11d391577954ecabdd8eea1a9be5f",
+ "score": 42,
+ "grade": "B",
+ "params": 33,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

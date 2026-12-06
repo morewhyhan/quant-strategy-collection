@@ -1,0 +1,17 @@
+{
+ "name": "mabStra",
+ "file": "mabStra.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/mabStra.py",
+ "sha256": "42259ffa018090f156256b03865cd2c11cc8c62c837e6acf83ca3fb252e780c4",
+ "score": 39,
+ "grade": "B",
+ "params": 10,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

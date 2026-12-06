@@ -1,0 +1,17 @@
+{
+ "name": "ATRAdaptiveMeanReversion",
+ "file": "ATRAdaptiveMeanReversion.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/ATRAdaptiveMeanReversion.py",
+ "sha256": "9285885ff3e557966cdc542bc4be519a3ca9f8720a865dcb27dcfd920415c1f3",
+ "score": 67,
+ "grade": "A",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

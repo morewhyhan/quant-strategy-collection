@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV2_OPT",
+ "file": "08_NostalgiaForInfinityV2_OPT.py",
+ "repo": "nmenescardi/some_freqtrade_stuff",
+ "url": "https://github.com/nmenescardi/some_freqtrade_stuff",
+ "commit": "dc3fa62d1eb0391a0f80eae2d3cd25b5d0d03ab9",
+ "path": "strategies/08_NostalgiaForInfinityV2_OPT.py",
+ "sha256": "d5c29ae9f258a32d171e4d0132da318087e67a2d70964817b966daae5888598d",
+ "score": 52,
+ "grade": "B",
+ "params": 11,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

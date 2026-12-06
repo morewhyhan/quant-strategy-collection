@@ -1,0 +1,17 @@
+{
+ "name": "ichiV1",
+ "file": "IchisV1.py",
+ "repo": "coin-trade/strat_DavF27",
+ "url": "https://github.com/coin-trade/strat_DavF27",
+ "commit": "43e7bf120e25b2cd1f870085d3ac41fec1fea75b",
+ "path": "IchisV1.py",
+ "sha256": "7147015b63aa3dde8770c6d53584caa2fb7e21b08a3d63c10c87163644cd3eac",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

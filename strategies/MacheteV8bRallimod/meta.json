@@ -1,0 +1,20 @@
+{
+ "name": "MacheteV8bRallimod",
+ "file": "machete_v8.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/machete_v8.py",
+ "sha256": "1d73a9a9c8d8527fcb4454a8c766c7e6c26690ef0e168bb4b75403f1932f5a43",
+ "score": 58,
+ "grade": "C",
+ "params": 33,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

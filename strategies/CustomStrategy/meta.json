@@ -1,0 +1,17 @@
+{
+ "name": "CustomStrategy",
+ "file": "CustomStrategy.py",
+ "repo": "ckelsel/freqtrade_result",
+ "url": "https://github.com/ckelsel/freqtrade_result",
+ "commit": "702af048775c9805e2b60d50833cee9b0921b4ca",
+ "path": "strategies/CustomStrategy.py",
+ "sha256": "28396fa1978bfb640c232fc75d131cdd161fb400f9cb1bd71a04f94153de236a",
+ "score": 50,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 6,
+ "siblings": []
+}

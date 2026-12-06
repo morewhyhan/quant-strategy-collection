@@ -1,0 +1,17 @@
+{
+ "name": "Trend_Strength_Directional",
+ "file": "Trend_Strength_Directional.py",
+ "repo": "TreborNamor/freqtrade_strategies",
+ "url": "https://github.com/TreborNamor/freqtrade_strategies",
+ "commit": "e37dfa5147823eecb338d7337ce21f665f69cb76",
+ "path": "strategies/Trend_Strength_Directional.py",
+ "sha256": "cc01382c741063baf476a2ebebca015ab457d105d4285855a497101c3e48a153",
+ "score": 43,
+ "grade": "B",
+ "params": 10,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

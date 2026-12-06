@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001_custom_sell",
+ "file": "Strategy001_custom_sell.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/Strategy001_custom_sell.py",
+ "sha256": "a826f21cc567c5e11ef75aca97a4f186028051a0c8fd57c9ad2b0215239a77bd",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

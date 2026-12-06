@@ -1,0 +1,17 @@
+{
+ "name": "qrsi",
+ "file": "qrsi.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "qrsi.py",
+ "sha256": "859aca73d35e813fc142627b46a89ce5df5135ce0cadcecf1d15c76da2a59c2e",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

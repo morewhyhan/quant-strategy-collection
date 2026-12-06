@@ -1,0 +1,17 @@
+{
+ "name": "FSupertrendStrategy",
+ "file": "FSupertrendStrategy.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "FSupertrendStrategy.py",
+ "sha256": "9b30cbec090ffc43b18c1697ad754231a664aaa6e89e8e22399b34b2ec88915b",
+ "score": 47,
+ "grade": "A",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

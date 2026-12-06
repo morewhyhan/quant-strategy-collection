@@ -1,0 +1,17 @@
+{
+ "name": "Pingpong",
+ "file": "pingpong.py",
+ "repo": "tradingstrategy-ai/gmx-ccxt-freqtrade",
+ "url": "https://github.com/tradingstrategy-ai/gmx-ccxt-freqtrade",
+ "commit": "02862089423b39c363f06e030c2b2aa69a3d8058",
+ "path": "user_data/strategies/pingpong.py",
+ "sha256": "0a291baa08e1aaef973f4c9b74ce7ee935470d9f1202877462ec8fedf4cd25b2",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

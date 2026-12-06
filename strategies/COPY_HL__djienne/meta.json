@@ -1,0 +1,19 @@
+{
+ "name": "COPY_HL",
+ "file": "COPY_HL.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Experiences/COPY_HL/user_data/strategies/COPY_HL.py",
+ "sha256": "aada26f39a2b065341686db5a6010733bfedab3d902bd0966ddbfb854727be75",
+ "score": 24,
+ "grade": "C",
+ "params": 1,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "hyperliquid"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

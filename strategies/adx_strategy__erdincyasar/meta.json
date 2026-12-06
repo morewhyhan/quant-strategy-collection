@@ -1,0 +1,17 @@
+{
+ "name": "adx_strategy",
+ "file": "adxstr.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "adxstr.py",
+ "sha256": "79059dfcdacfcf047b0f0d5d347f771d652783a4f085bbe9ee8cae01ce91b424",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NWEv6",
+ "file": "NWEv6.py",
+ "repo": "anakein/beastbotXB",
+ "url": "https://github.com/anakein/beastbotXB",
+ "commit": "6f1db09e4bfcabccb397ccd56e492c9b0e7bbe07",
+ "path": "working/NWEv6.py",
+ "sha256": "99a09a27b311a82149992fd2e946e2cde49d48644ba963ab69808ee33de7af46",
+ "score": 43,
+ "grade": "B",
+ "params": 9,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "RSI_BB_MACD",
+ "file": "rsi_bb_macd.py",
+ "repo": "Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "url": "https://github.com/Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "commit": "8b8fa1778691cf758f2a00c655b378d74abfb792",
+ "path": "strategies/rsi_bb_macd.py",
+ "sha256": "0db31b75aa4bd3d7c8152a14d29ed8f0426e5ce4827147112c9a9951b72f59c6",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

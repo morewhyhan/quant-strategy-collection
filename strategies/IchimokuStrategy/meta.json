@@ -1,0 +1,17 @@
+{
+ "name": "IchimokuStrategy",
+ "file": "IchimokuStrategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "IchimokuStrategy.py",
+ "sha256": "3aa8e3a1a618d49d6df3c094f7745f889b48391e662b5c6bba7b8a895b0a0a56",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

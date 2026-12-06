@@ -1,0 +1,17 @@
+{
+ "name": "AwesomeMacd",
+ "file": "AwesomeMacd.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "AwesomeMacd.py",
+ "sha256": "7343fedcc028300ddddf6b8ed6757faaaf40fc1f4af23aaa4db4f8f4cdb141a7",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

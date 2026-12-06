@@ -1,0 +1,19 @@
+{
+ "name": "Strategy001",
+ "file": "a_strategy.py",
+ "repo": "ipqhjjybj/trade_strategy",
+ "url": "https://github.com/ipqhjjybj/trade_strategy",
+ "commit": "b560f6b414922284dcc58b1b355ed129c2a6285e",
+ "path": "tumbler/template/freqcode_template/a_strategy.py",
+ "sha256": "1f482e91e73bea86c2e139b9a3e4c242780a77db8adc277d071fd7469143631d",
+ "score": 17,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "tumbler"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

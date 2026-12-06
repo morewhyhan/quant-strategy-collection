@@ -1,0 +1,20 @@
+{
+ "name": "CombinedBinHAndClucV8Hyper",
+ "file": "CombinedBinHAndClucV8Hyper.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/CombinedBinHAndClucV8Hyper.py",
+ "sha256": "83df28a8955afe2e6035071dbdc07bcfd9cbad7f1120028e2fe8eb465832d7a5",
+ "score": 53,
+ "grade": "B",
+ "params": 33,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "CombinedBinHAndClucV8Hyper.json",
+  "CombinedBinHAndClucV8Hyper.json"
+ ]
+}

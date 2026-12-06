@@ -1,0 +1,17 @@
+{
+ "name": "ichiV1_finetune",
+ "file": "ichi_v2.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/ichi_v2.py",
+ "sha256": "5d62952175937408cf780264b0a11b613c35cbdd6a5701816b454ef51c71857d",
+ "score": 45,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

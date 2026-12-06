@@ -1,0 +1,17 @@
+{
+ "name": "BinHV27",
+ "file": "BinHV27.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/BinHV27.py",
+ "sha256": "c8e7fee3ec255166b23cdc08fcef2add6a78da441b41d5ad56f154f2e6b74005",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EMA_CROSSOVER_STRATEGY",
+ "file": "EMA_CROSSOVER_STRATEGY.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "EMA_CROSSOVER_STRATEGY.py",
+ "sha256": "9bffbbf941446a618793d5bf59e3dad6df0f1c2e3b3ccba4e563a4aa7c5ec7cd",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "GeneStrategy",
+ "file": "GeneStrategy.py",
+ "repo": "pixelvision-lab-code/GeneTrader",
+ "url": "https://github.com/pixelvision-lab-code/GeneTrader",
+ "commit": "c0af4e376564179fd1643db899374d06b48581e2",
+ "path": "strategies/GeneStrategy.py",
+ "sha256": "3dc575a024ed3a59773b944cecd084c42240552cc1174fb61e1357dc7df36b94",
+ "score": 57,
+ "grade": "A",
+ "params": 45,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

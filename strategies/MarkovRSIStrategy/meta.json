@@ -1,0 +1,17 @@
+{
+ "name": "MarkovRSIStrategy",
+ "file": "MarkovRSIStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.MarkovRSI/MarkovRSIStrategy.py",
+ "sha256": "f30f44ed1d22a29487f7592ccb987710ec676c581ec631f85366971518d2ed5f",
+ "score": 44,
+ "grade": "A",
+ "params": 14,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

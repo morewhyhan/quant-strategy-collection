@@ -1,0 +1,17 @@
+{
+ "name": "SmaRsiCrossover",
+ "file": "SmaRsiCrossover.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "sma-rsi/SmaRsiCrossover.py",
+ "sha256": "9e0e950b2b4ab350959b1b25fc5e758abf4ae44ee809b8c6ec4b14eefc8f7d89",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

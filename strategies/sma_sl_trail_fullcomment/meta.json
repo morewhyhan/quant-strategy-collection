@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_trail_fullcomment",
+ "file": "sma_sl_trail_fullcomment.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_trail_fullcomment.py",
+ "sha256": "13f1c8d649de5974638cc348d4adb5dc3dc625dc0916437da42ad824ba1acb5d",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Uptrend",
+ "file": "Uptrend.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/Uptrend.py",
+ "sha256": "16ee4e3b23842e9e35ef9b18cf9b83611bb9a2ad78976b3c9ccfdcee24459a20",
+ "score": 42,
+ "grade": "B",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

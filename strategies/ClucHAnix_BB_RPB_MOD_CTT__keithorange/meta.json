@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix_BB_RPB_MOD_CTT",
+ "file": "ClucHAnix_BB_RPB_MOD_CTT.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ClucHAnix_BB_RPB_MOD_CTT.py",
+ "sha256": "dcb07a609ecfa7ffc45df934ca1c68eed221243334bd2ab932fd664064effc75",
+ "score": 35,
+ "grade": "C",
+ "params": 47,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

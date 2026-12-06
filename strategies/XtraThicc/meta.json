@@ -1,0 +1,17 @@
+{
+ "name": "XtraThicc",
+ "file": "XtraThicc.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "XtraThicc.py",
+ "sha256": "af99ee5fbb7552e454b16405df73fa31bc812e9e342ccf67fd67e3eba56f7095",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NFI5MOHO_WIP",
+ "file": "NFI5MOHO_WIP.py",
+ "repo": "Haoyun8/Freqai11.py",
+ "url": "https://github.com/Haoyun8/Freqai11.py",
+ "commit": "fbedb796f07fdc01a5de592d5614add712995f82",
+ "path": "NFI5MOHO_WIP.py",
+ "sha256": "06d6cc64599760e40780a79fc44dbd0f7ca8c93b6c576fc09ae7034b8ea53537",
+ "score": 47,
+ "grade": "A",
+ "params": 195,
+ "indicators": 16,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

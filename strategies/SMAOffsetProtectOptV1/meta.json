@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffsetProtectOptV1",
+ "file": "SMAOffsetProtectOptV1.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-stuff/SMAOffsetProtectOptV1.py",
+ "sha256": "f445105ed5c88c07ba4334c119eeeba0a71cb9a86a6fe0e5d8c7ba48ee1a3fef",
+ "score": 33,
+ "grade": "B",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

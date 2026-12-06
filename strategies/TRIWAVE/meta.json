@@ -1,0 +1,17 @@
+{
+ "name": "TRIWAVE",
+ "file": "TRIWAVE.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TRIWAVE.py",
+ "sha256": "3f1564192308545e4a9b6bc0ffb305337596561b055b0cad8497170e5cb9cb1b",
+ "score": 44,
+ "grade": "A",
+ "params": 52,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

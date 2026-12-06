@@ -1,0 +1,17 @@
+{
+ "name": "Combined_NFIv7_SMA_Rallipanos_20210707",
+ "file": "Combined_NFIv7_SMA_Rallipanos_20210707.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Combined_NFIv7_SMA_Rallipanos_20210707.py",
+ "sha256": "7c418bfb65492eae17271e1e3bf09ce80e42e986b26b4651b2c723d8514730fe",
+ "score": 43,
+ "grade": "B",
+ "params": 809,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

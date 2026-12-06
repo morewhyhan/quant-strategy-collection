@@ -1,0 +1,17 @@
+{
+ "name": "AdxFd",
+ "file": "adxfastd.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "adxfastd.py",
+ "sha256": "b695bac38ddd9840d80d894f35a9f1d2308eacaad7b6a207105f016e289ed90f",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

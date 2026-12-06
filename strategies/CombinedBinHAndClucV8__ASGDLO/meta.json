@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucV8",
+ "file": "CombinedBinHAndClucV8.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "CombinedBinHAndClucV8.py",
+ "sha256": "43b43b5cfdfe72d0f5ea3e0eafc62a49addcf5159ea6514788e7117b33002de3",
+ "score": 43,
+ "grade": "B",
+ "params": 33,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

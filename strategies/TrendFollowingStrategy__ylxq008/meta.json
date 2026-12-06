@@ -1,0 +1,17 @@
+{
+ "name": "TrendFollowingStrategy",
+ "file": "TrendFollowingStrategy.py",
+ "repo": "ylxq008/strategies",
+ "url": "https://github.com/ylxq008/strategies",
+ "commit": "d207422bdf3116427c45f724005f1fad96e21491",
+ "path": "user_data/strategies/futures/TrendFollowingStrategy.py",
+ "sha256": "9217b087daaf1e0dd5693b21f21d556f525d876ab0f67ebb0ea1307abc6e98b3",
+ "score": 32,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

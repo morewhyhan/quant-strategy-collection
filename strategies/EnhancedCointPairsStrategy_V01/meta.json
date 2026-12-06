@@ -1,0 +1,17 @@
+{
+ "name": "EnhancedCointPairsStrategy_V01",
+ "file": "EnhancedCointPairsStrategy_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/EnhancedCointPairsStrategy_V01.py",
+ "sha256": "50d56473ddc3b596335b955b5b99270688adce66376904c263b2d87438fbec30",
+ "score": 29,
+ "grade": "A",
+ "params": 5,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

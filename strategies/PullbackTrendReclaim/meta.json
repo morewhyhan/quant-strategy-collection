@@ -1,0 +1,17 @@
+{
+ "name": "PullbackTrendReclaim",
+ "file": "PullbackTrendReclaim.py",
+ "repo": "Michalo303/eurusd-agent-bot",
+ "url": "https://github.com/Michalo303/eurusd-agent-bot",
+ "commit": "a5a857452a3cbb3c380fa5d004f8c18ca1921e03",
+ "path": "crypto_freqtrade/user_data/strategies/PullbackTrendReclaim.py",
+ "sha256": "553e2c3d9efd4cca014b691fd3f84e4904af4f2e566ba094dcb370f556851b2e",
+ "score": 63,
+ "grade": "A",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

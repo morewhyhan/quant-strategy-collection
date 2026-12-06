@@ -1,0 +1,17 @@
+{
+ "name": "MarketChyperHyperStrategy",
+ "file": "MarketChyperHyperStrategy.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "MarketChyperHyperStrategy.py",
+ "sha256": "29bc8e0e7645cd329e31b603352f6a61c136ffea728ed85e695381ba4ab3b866",
+ "score": 52,
+ "grade": "B",
+ "params": 33,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

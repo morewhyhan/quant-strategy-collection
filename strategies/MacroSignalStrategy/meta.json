@@ -1,0 +1,19 @@
+{
+ "name": "MacroSignalStrategy",
+ "file": "MacroSignalStrategy.py",
+ "repo": "fxmacrodata/examples",
+ "url": "https://github.com/fxmacrodata/examples",
+ "commit": "b019846fd393fa87cea3ed431bef7399137f451f",
+ "path": "freqtrade/MacroSignalStrategy.py",
+ "sha256": "1b753b1b10d9454ee22b661857bc51cc3be2955c7f17f71875b2eac48bd23934",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "fxmacrodata_ft.py"
+ ]
+}

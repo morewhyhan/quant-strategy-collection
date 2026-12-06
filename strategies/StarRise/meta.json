@@ -1,0 +1,17 @@
+{
+ "name": "StarRise",
+ "file": "StarRise.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "StarRise.py",
+ "sha256": "c104ca0363724e9d54f1003202d1a23eea92b5037695f014ba142f784509689f",
+ "score": 52,
+ "grade": "B",
+ "params": 5,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX7",
+ "file": "NostalgiaForInfinityX7.py",
+ "repo": "teguh11/botbot2",
+ "url": "https://github.com/teguh11/botbot2",
+ "commit": "b6a117c10497dc2f567d40f8f5054691a76b4665",
+ "path": "user_data/strategies/NostalgiaForInfinityX7.py",
+ "sha256": "4cc2267e920e5f6859434d6172bf875295ea6270379718486981be953db30aa9",
+ "score": 33,
+ "grade": "C",
+ "params": 0,
+ "indicators": 12,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

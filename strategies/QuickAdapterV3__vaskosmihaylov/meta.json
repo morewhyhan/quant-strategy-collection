@@ -1,0 +1,20 @@
+{
+ "name": "QuickAdapterV3",
+ "file": "QuickAdapterV3.py",
+ "repo": "vaskosmihaylov/freqai-foundry-strategies",
+ "url": "https://github.com/vaskosmihaylov/freqai-foundry-strategies",
+ "commit": "7c5445f64c3f61ee99c51ee843cb8f51005c4e8c",
+ "path": "quickadapter/user_data/strategies/QuickAdapterV3.py",
+ "sha256": "84a4c74d43071633e851807ab50b0fbee100ecf91d98a30c7b78ca9e60170d13",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "LabelTransformer.py",
+  "Utils.py"
+ ]
+}

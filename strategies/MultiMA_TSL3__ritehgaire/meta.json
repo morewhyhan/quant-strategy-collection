@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL3",
+ "file": "MultiMA_TSL3.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "MultiMA_TSL3.py",
+ "sha256": "82d81487ec3408f3c6ec135d9b5f3bfce8a33744df94d1c29059b8027b2dff52",
+ "score": 53,
+ "grade": "B",
+ "params": 35,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

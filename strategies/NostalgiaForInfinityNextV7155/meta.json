@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNextV7155",
+ "file": "nfiv7155.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/nfiv7155.py",
+ "sha256": "128e24f87e8869557865218ec3a837e20a436ffc2af652d2474835c2fb2ccac8",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

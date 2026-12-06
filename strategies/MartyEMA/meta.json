@@ -1,0 +1,20 @@
+{
+ "name": "MartyEMA",
+ "file": "MartyEMA.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/Marty_EMA/user_data/strategies/MartyEMA.py",
+ "sha256": "68bdca4f135e68b51e617f400a6aae1b04e89bac5d29ddecc4633cbb62a91490",
+ "score": 54,
+ "grade": "A",
+ "params": 13,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "MartyEMA.json",
+  "MartyEMA.json"
+ ]
+}

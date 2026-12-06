@@ -1,0 +1,17 @@
+{
+ "name": "Leah_E015_Trend",
+ "file": "Leah_E015_Trend.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Bederf_leah-freqtrade-strategies/Leah_E015_Trend.py",
+ "sha256": "9e81e65afc18bb5ad04a50285021422332f95b038cc64810965dc5cf966947ea",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

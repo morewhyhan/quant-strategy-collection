@@ -1,0 +1,17 @@
+{
+ "name": "Supertrend",
+ "file": "Supertrend.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/Supertrend.py",
+ "sha256": "ab47634cc2fbbdc716d9d95078ece09dffdf62b6179669d6b2bcd53278ca6854",
+ "score": 43,
+ "grade": "B",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

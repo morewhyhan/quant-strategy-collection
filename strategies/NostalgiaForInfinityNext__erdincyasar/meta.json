@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "nostaljiaforinfinitynext.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "nostaljiaforinfinitynext.py",
+ "sha256": "011a047cbebe6922c7fc6c53b7659207002bf4b49797e5b074037a9e087f6bb7",
+ "score": 35,
+ "grade": "C",
+ "params": 905,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL4b",
+ "file": "multiMA.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/multiMA.py",
+ "sha256": "89d15b7688902db7c2b501d1eaad7d7f469a8d3821336f1f22d1a131d607b35c",
+ "score": 66,
+ "grade": "B",
+ "params": 60,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

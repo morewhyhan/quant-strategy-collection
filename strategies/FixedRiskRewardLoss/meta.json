@@ -1,0 +1,17 @@
+{
+ "name": "FixedRiskRewardLoss",
+ "file": "fixed_riskreward_loss.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/fixed_riskreward_loss.py",
+ "sha256": "642f5a83d4c1f8eef58feccf75b38e02c81c06497c7fe9b0091498dcb277a97a",
+ "score": 30,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

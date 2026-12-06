@@ -1,0 +1,17 @@
+{
+ "name": "TEMA",
+ "file": "TEMA.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "TEMA.py",
+ "sha256": "59e0f6c50d86dbaabee59573d940d2005aa2e59a7198cd48dc95cea9d558a7b8",
+ "score": 34,
+ "grade": "B",
+ "params": 2,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

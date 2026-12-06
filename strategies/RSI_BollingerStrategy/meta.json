@@ -1,0 +1,17 @@
+{
+ "name": "RSI_BollingerStrategy",
+ "file": "RSI_BollingerStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.RSI_Bollinger/RSI_BollingerStrategy.py",
+ "sha256": "a37d0c47d5f53d41333dfd7de77a06b7d0411b329a0f2b4d6d1fcfb82b635003",
+ "score": 37,
+ "grade": "A",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

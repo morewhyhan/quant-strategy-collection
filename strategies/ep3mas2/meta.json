@@ -1,0 +1,17 @@
+{
+ "name": "ep3mas2",
+ "file": "ep3mas2.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "ep3mas2.py",
+ "sha256": "08011233e8ef441a7c97a65640bcea10dc00bd816d0be5d8300d184b10a77f08",
+ "score": 29,
+ "grade": "B",
+ "params": 11,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

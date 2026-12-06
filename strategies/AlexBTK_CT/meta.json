@@ -1,0 +1,17 @@
+{
+ "name": "AlexBTK_CT",
+ "file": "AlexBTK_CT.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "AlexBTK_CT.py",
+ "sha256": "34237c374cb10cedb9786d4c4483f75b55ad2d38ebf2f4da859af25e00fe317e",
+ "score": 47,
+ "grade": "A",
+ "params": 44,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

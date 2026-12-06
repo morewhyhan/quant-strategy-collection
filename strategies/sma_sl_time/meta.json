@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_time",
+ "file": "sma_sl_time.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_time.py",
+ "sha256": "ec88b9f20b519a9622d9f3d883e3cd27e2c3b9aa8bd59834ca63a9533aa8ab98",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

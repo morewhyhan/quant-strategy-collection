@@ -1,0 +1,17 @@
+{
+ "name": "BbRoi",
+ "file": "BbRoi.py",
+ "repo": "the-smooth-operator/freqtrade-strategies",
+ "url": "https://github.com/the-smooth-operator/freqtrade-strategies",
+ "commit": "b0645dffd859be18cf266bce916dc65425f704ef",
+ "path": "BbRoi.py",
+ "sha256": "2204179171867e3893c9a61eaa7c4a6e438ec214c617f389d95a99fde4d289ef",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

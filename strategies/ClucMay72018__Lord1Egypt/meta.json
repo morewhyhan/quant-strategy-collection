@@ -1,0 +1,17 @@
+{
+ "name": "ClucMay72018",
+ "file": "ClucMay72018.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/ClucMay72018.py",
+ "sha256": "397f1a0297c5d2f86249d3713535338b0522d7ee33420f71e6b2dc76ec6150cd",
+ "score": 32,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

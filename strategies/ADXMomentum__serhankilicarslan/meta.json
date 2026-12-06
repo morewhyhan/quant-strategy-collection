@@ -1,0 +1,17 @@
+{
+ "name": "ADXMomentum",
+ "file": "ADXMomentum.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/ADXMomentum.py",
+ "sha256": "26f99b83403440feddb8af5e2feed76de9610f66dc15cd4d36f9a875eff1296e",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

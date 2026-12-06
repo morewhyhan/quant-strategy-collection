@@ -1,0 +1,52 @@
+{
+  "strategy_name": "OsirisGold",
+  "params": {
+    "buy": {
+      "buy_adx_min": 15,
+      "buy_cci_min": -75,
+      "buy_cvd_periods": 3,
+      "buy_efficiency_min": 0.11,
+      "buy_ema_ribbon_min": 1,
+      "buy_mfi_min": 22,
+      "buy_mtf_aligned": false,
+      "buy_mtf_rsi_15m_min": 36,
+      "buy_pressure_ratio": 0.5,
+      "buy_rsi_max": 69,
+      "buy_rsi_min": 29,
+      "buy_rvol_min": 0.9,
+      "buy_score_min": 14,
+      "buy_stochrsi_max": 44,
+      "buy_volatility_ratio_max": 1.6,
+      "short_score_min": 14
+    },
+    "sell": {
+      "sell_adx_weakening": false,
+      "sell_cci_max": 189,
+      "sell_cmf_threshold": -0.12,
+      "sell_efficiency_min": 0.05,
+      "sell_exhaustion_rvol": 3.0,
+      "sell_macd_hist_negative": false,
+      "sell_pressure_ratio_max": 0.3,
+      "sell_rsi_max": 75,
+      "sell_score_min": 11,
+      "sell_stochrsi_min": 75
+    },
+    "roi": {
+      "0": 0.273,
+      "12": 0.109,
+      "58": 0.039,
+      "150": 0
+    },
+    "stoploss": {
+      "stoploss": -0.257
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.016,
+      "trailing_stop_positive_offset": 0.018,
+      "trailing_only_offset_is_reached": true
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-18 21:15:49.919992+00:00"
+}

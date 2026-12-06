@@ -1,0 +1,19 @@
+{
+ "name": "CryptoPredictionTraining",
+ "file": "CryptoPrediction.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/CryptoPrediction.py",
+ "sha256": "629ebdb8dd6ce969bff4c5589f3bc0ae39492b1e0a3ec7482c1a7eadbb43486b",
+ "score": 10,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "keras"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "HSI",
+ "file": "HSI (2).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "HSI (2).py",
+ "sha256": "7f1283190e4a07d71c1d13d0ddc5a33d959e7e555da2390e05fa9e5f77d67c70",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

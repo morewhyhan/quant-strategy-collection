@@ -1,0 +1,20 @@
+{
+ "name": "Stinkfist",
+ "file": "Stinkfist.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Stinkfist.py",
+ "sha256": "026a118b0961d1d83b1553999ed66e8d85f14cd8118fb9b7a6631d47e52bb5c6",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "cachetools"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "cipher5m",
+ "file": "cipher5m.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/cipher5m.py",
+ "sha256": "0f0ad6a695a2bb30a05252a54339fc6ec22175c5d5899e2c43a1b046255a20ae",
+ "score": 53,
+ "grade": "B",
+ "params": 26,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

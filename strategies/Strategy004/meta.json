@@ -1,0 +1,17 @@
+{
+ "name": "Strategy004",
+ "file": "Strategy004.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/Strategy004.py",
+ "sha256": "1a0f647b36c08ecfc983b926f54d69bcb1ac14d2fa14fb5fc73e3f1928e785f9",
+ "score": 70,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

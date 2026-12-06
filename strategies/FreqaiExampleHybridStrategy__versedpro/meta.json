@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiExampleHybridStrategy",
+ "file": "FreqaiExampleHybridStrategy.py",
+ "repo": "versedpro/freqtrade-bot",
+ "url": "https://github.com/versedpro/freqtrade-bot",
+ "commit": "0b8ef1b8801f3b5fda94f0472e7dd002548226b1",
+ "path": "freqtrade/templates/FreqaiExampleHybridStrategy.py",
+ "sha256": "d73c506d5d962e8f12479496b48f7e48d50dfa528cfc597246554ab3cea64a43",
+ "score": 83,
+ "grade": "A",
+ "params": 4,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

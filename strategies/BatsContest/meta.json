@@ -1,0 +1,20 @@
+{
+ "name": "BatsContest",
+ "file": "BATS_contest.py",
+ "repo": "raphant/cnn_gaf",
+ "url": "https://github.com/raphant/cnn_gaf",
+ "commit": "48f9feb397d24ae948df25ba84646acd901546b5",
+ "path": "user_data/strategies/BATS_contest.py",
+ "sha256": "47d4251233d57484971db8526a1cc86f43e1129752dd95dea49ac14d9d4c468a",
+ "score": 35,
+ "grade": "C",
+ "params": 19,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "diskcache",
+  "lazyft"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

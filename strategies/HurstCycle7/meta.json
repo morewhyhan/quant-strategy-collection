@@ -1,0 +1,19 @@
+{
+ "name": "HurstCycle7",
+ "file": "HurstCycle7 (2).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "HurstCycle7 (2).py",
+ "sha256": "715db50998f36d2d12c3b26b5745de57848a3aaa1fa6fddc85c302deea852f1b",
+ "score": 28,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 9,
+ "siblings": [
+  "HurstCycle7.json"
+ ]
+}

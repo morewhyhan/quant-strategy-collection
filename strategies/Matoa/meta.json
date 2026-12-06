@@ -1,0 +1,17 @@
+{
+ "name": "Matoa",
+ "file": "Matoa.py",
+ "repo": "stash86/MultiMA_TSL",
+ "url": "https://github.com/stash86/MultiMA_TSL",
+ "commit": "07265bb3707e1a75526c84a2dc7f910861789b5f",
+ "path": "user_data/strategies/Matoa/Matoa.py",
+ "sha256": "127719358253ea4409a97a1221e7925ec5d0136de31dcf1f55e680699da41fee",
+ "score": 74,
+ "grade": "A",
+ "params": 21,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

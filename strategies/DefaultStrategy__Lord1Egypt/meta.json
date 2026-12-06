@@ -1,0 +1,17 @@
+{
+ "name": "DefaultStrategy",
+ "file": "DefaultStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/myownipgit_freqtrade-monitoring-stack/DefaultStrategy.py",
+ "sha256": "75b7a8351996cd405175e3590b18bd11b04cbcc5c60b62518ae477bf1ee1b8e8",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

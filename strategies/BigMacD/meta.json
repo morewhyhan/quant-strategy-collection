@@ -1,0 +1,17 @@
+{
+ "name": "BigMacD",
+ "file": "big-mac-d.py",
+ "repo": "modster/freqtrade-macd",
+ "url": "https://github.com/modster/freqtrade-macd",
+ "commit": "d6d3bc7990ea49c95bc54ad26c5d3d17ffe6ac7d",
+ "path": "user_data/strategies/big-mac-d.py",
+ "sha256": "77b2e44b43e9cb743e5d673d142ece96580d43904dedd1d78fc8f91baf643378",
+ "score": 53,
+ "grade": "A",
+ "params": 4,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

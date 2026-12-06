@@ -1,0 +1,17 @@
+{
+ "name": "TrendCatcher",
+ "file": "TrendCatcher.py",
+ "repo": "astrafeng/CryptoQuantX",
+ "url": "https://github.com/astrafeng/CryptoQuantX",
+ "commit": "cdfe09a85578af31284d8ac7d81d3abd295615f1",
+ "path": "TrendCatcher/TrendCatcher.py",
+ "sha256": "3757f299390422068da8a5e9fa5edb59592b22230c3a6fe1e1eaca6f567fcefc",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

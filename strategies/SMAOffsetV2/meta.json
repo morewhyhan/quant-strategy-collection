@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffsetV2",
+ "file": "SMAOffsetV2.py",
+ "repo": "GeorgeMurAlkh/freqtrade-stuff",
+ "url": "https://github.com/GeorgeMurAlkh/freqtrade-stuff",
+ "commit": "c9dc4bc74738080d643009bb31d57c3920904176",
+ "path": "user_data/strategies/SMAOffsetV2.py",
+ "sha256": "34e0584ebcfc856146c507a49e30684ff3eff356aef78756736f6be5e7bf2d67",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

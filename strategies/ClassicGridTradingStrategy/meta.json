@@ -1,0 +1,17 @@
+{
+ "name": "ClassicGridTradingStrategy",
+ "file": "ClassicGridTrading.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/AonaSuzutsuki_FreqtradeStrategies/ClassicGridTrading.py",
+ "sha256": "273c431779c0bbbab87c213ba7c59d9312b098297b6ec4c2ee1ac6d3cc852e48",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

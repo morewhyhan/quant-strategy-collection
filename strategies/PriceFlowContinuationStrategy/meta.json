@@ -1,0 +1,17 @@
+{
+ "name": "PriceFlowContinuationStrategy",
+ "file": "PriceFlowContinuationStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/PriceFlowContinuationStrategy.py",
+ "sha256": "ce13737a627a323168f22cfb05c9c85198b5aac9333a4ef3c9484de1b0692584",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

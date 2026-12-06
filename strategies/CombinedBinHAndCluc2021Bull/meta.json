@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndCluc2021Bull",
+ "file": "CombinedBinHAndCluc2021Bull.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "CombinedBinHAndCluc2021Bull.py",
+ "sha256": "1e9664a5c6494319cec70e7d76d7e5518b6b349e1b082c45c46d0efff8c44bc4",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

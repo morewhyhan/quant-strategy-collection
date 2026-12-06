@@ -1,0 +1,17 @@
+{
+ "name": "CofiBitStrategy",
+ "file": "CofiBitStrategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "CofiBitStrategy.py",
+ "sha256": "22bda2594f7f47d818269b4edfab953f1d8c7f26369d9087679a235292531f65",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "slope_is_dopeCT",
+ "file": "slope_is_dopeCT.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "slope_is_dopeCT.py",
+ "sha256": "515c459225a645bbe93cf8c6b9df91c2a2af1a0a24ffe5099c93428d4e3a093d",
+ "score": 33,
+ "grade": "B",
+ "params": 22,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "slope_is_dopeCT.json",
+  "slope_is_dopeCT.json"
+ ]
+}

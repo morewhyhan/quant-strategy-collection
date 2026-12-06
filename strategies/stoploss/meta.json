@@ -1,0 +1,17 @@
+{
+ "name": "stoploss",
+ "file": "stoploss.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "stoploss.py",
+ "sha256": "3a2a57482fe4b4c7f388fa06677842a989f6f1d2d36ca69b957823b5a7fe0aa8",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

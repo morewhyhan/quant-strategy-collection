@@ -1,0 +1,17 @@
+{
+ "name": "GodStra",
+ "file": "GodStra.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/GodStra.py",
+ "sha256": "1ac32a523ed4d69935db5bab2800565a636c5fe9c41e85edcdc9f7e959db4808",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

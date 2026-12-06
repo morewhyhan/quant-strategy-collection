@@ -1,0 +1,21 @@
+{
+ "name": "Dyna_opti",
+ "file": "Dyna_opti.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Dyna_opti.py",
+ "sha256": "e8fea46c3e8e55e60e7a5d0ed62bfa08be603e196713a7101c55e2af65cb1f12",
+ "score": 32,
+ "grade": "C",
+ "params": 14,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "custom_indicators.py"
+ ]
+}

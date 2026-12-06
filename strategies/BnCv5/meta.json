@@ -1,0 +1,17 @@
+{
+ "name": "BnCv5",
+ "file": "BandCv5.py",
+ "repo": "fukit0/trade-bot-freqtrade",
+ "url": "https://github.com/fukit0/trade-bot-freqtrade",
+ "commit": "0e3350b30c151ae3f24a1dcea2bacf13dd229122",
+ "path": "user_data/strategies/BandCv5.py",
+ "sha256": "df78ba15c3dbbe13ea2993189e78a9284f6fdfe08f69b51788d808788db26a66",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

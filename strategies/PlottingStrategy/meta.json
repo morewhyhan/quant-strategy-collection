@@ -1,0 +1,17 @@
+{
+ "name": "PlottingStrategy",
+ "file": "PlottingStrategy.py",
+ "repo": "devknowscode/freqtrade-strategies",
+ "url": "https://github.com/devknowscode/freqtrade-strategies",
+ "commit": "8c6a1cd2dbcf0b42b8254e057b3b5a07d946ca43",
+ "path": "user_data/strategies/PlottingStrategy.py",
+ "sha256": "c0ed09f523c199c4199ac29e7bd8f9dcf1fdeb58ea28dace4d571b0fe7a747ae",
+ "score": 31,
+ "grade": "A",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

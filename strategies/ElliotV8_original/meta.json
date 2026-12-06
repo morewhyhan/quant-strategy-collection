@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV8_original",
+ "file": "ElliotV8.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Tsapu_T41-ML-brocolli/ElliotV8.py",
+ "sha256": "65b982812b17ca9fc0cfa71d369eb3ae746096b41ccf159eeb2fef5b20147e24",
+ "score": 36,
+ "grade": "B",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

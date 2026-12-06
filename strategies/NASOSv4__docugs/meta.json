@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv4",
+ "file": "NASOSv4.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/NASOSv4.py",
+ "sha256": "cba0e22c708be5e3a0fb7dd4fd6beb78eb88575b2b45b111a7eb600ea7dba992",
+ "score": 46,
+ "grade": "B",
+ "params": 17,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

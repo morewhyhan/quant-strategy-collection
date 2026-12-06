@@ -1,0 +1,20 @@
+{
+ "name": "SuperHV27",
+ "file": "SuperHV27.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "SuperHV27.py",
+ "sha256": "e46029e72411f0393eb7c1382f939d0abc9db7d6b8a8412551585d9ed59f2f2b",
+ "score": 18,
+ "grade": "C",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "cachetools"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

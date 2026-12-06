@@ -1,0 +1,17 @@
+{
+ "name": "TrendChannelStrategy",
+ "file": "TrendChannelStrategy.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "TrendChannelStrategy.py",
+ "sha256": "5e6bab58e3f879413fe089e24c988c0a8663d0bab5b99b3ff35001967880319a",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

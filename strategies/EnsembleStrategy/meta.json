@@ -1,0 +1,20 @@
+{
+ "name": "EnsembleStrategy",
+ "file": "EnsembleStrategy.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/EnsembleStrategy.py",
+ "sha256": "e7fb1ea9f0211ef0f230377b16ba4f50daf2e9022f1fed13dd088f124e273ae1",
+ "score": 36,
+ "grade": "B",
+ "params": 7,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "EnsembleStrategy.json",
+  "EnsembleStrategy.json"
+ ]
+}

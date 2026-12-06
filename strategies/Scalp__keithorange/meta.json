@@ -1,0 +1,17 @@
+{
+ "name": "Scalp",
+ "file": "Scalp.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Scalp.py",
+ "sha256": "3163f460f08db33b4aded14c00f880f6b5e5f2413489137e522c1f93a8954a65",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

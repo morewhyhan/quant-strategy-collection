@@ -1,0 +1,21 @@
+{
+ "name": "CryptoFrog",
+ "file": "CryptoFrog.py",
+ "repo": "froggleston/cryptofrog-strategies",
+ "url": "https://github.com/froggleston/cryptofrog-strategies",
+ "commit": "bebdf6341548cbeb861dca8153e31c6d656bcf93",
+ "path": "CryptoFrog.py",
+ "sha256": "9d71f09877e70d51ddad5ae39adbe02e08f9b84df8becbdde351c4be31699451",
+ "score": 58,
+ "grade": "C",
+ "params": 8,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

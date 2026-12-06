@@ -1,0 +1,17 @@
+{
+ "name": "Oversold5m",
+ "file": "Oversold5m.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/Oversold5m.py",
+ "sha256": "e43cf5893ab10112f3ce3bf88e9efabdbbff873f9a5586c41c3e3cee6b9e3cc9",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

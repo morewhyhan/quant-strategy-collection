@@ -1,0 +1,17 @@
+{
+ "name": "EMAPriceCrossoverWithTreshold",
+ "file": "EMAPriceCrossoverWithThreshold.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "EMAPriceCrossoverWithThreshold.py",
+ "sha256": "60f43ec4add02682132ea4b2743728cdf472b12ef65788ad4bac46d3ff7fe985",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

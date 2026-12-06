@@ -1,0 +1,17 @@
+{
+ "name": "PRICEFOLLOWING2",
+ "file": "PRICEFOLLOWING2.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "PRICEFOLLOWING2.py",
+ "sha256": "ba1cbc29cfe52bc5bbd26b9d314c9c1ab7b48341800ef08a5f493a527fd3d92e",
+ "score": 42,
+ "grade": "B",
+ "params": 6,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

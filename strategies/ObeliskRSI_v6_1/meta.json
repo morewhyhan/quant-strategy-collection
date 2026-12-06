@@ -1,0 +1,17 @@
+{
+ "name": "ObeliskRSI_v6_1",
+ "file": "ObeliskRSI_v6_1.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "brookmiles/ObeliskRSI_v6_1.py",
+ "sha256": "67657bd635589735f89bf2b0e11f871c84671312e5dc28e64985507b83aa3d6e",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

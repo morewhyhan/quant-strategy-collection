@@ -1,0 +1,17 @@
+{
+ "name": "DCADMIPRICEStrategySpot",
+ "file": "DCA.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "user_data/strategies/DCA.py",
+ "sha256": "4b53741704a39a5d03cddb93be21c9734806bcc4dfb244412b722c3d644b3177",
+ "score": 70,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

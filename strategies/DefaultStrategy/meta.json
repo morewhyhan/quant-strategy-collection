@@ -1,0 +1,19 @@
+{
+ "name": "DefaultStrategy",
+ "file": "default_strategy.py",
+ "repo": "tl-nguyen/freqtrade-pi",
+ "url": "https://github.com/tl-nguyen/freqtrade-pi",
+ "commit": "0ad51c53cfc1fa15a81a8f0e518c36a83ef0b537",
+ "path": "freqtrade/strategies/default_strategy.py",
+ "sha256": "27ee9fe3a5f86fb6191340da27b7f053ad3f6450b41365fdbd83d79377ec5821",
+ "score": 39,
+ "grade": "B",
+ "params": 0,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "default_strategy.json"
+ ]
+}

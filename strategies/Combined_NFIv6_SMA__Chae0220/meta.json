@@ -1,0 +1,17 @@
+{
+ "name": "Combined_NFIv6_SMA",
+ "file": "Combined_NFIv6_SMA.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "Combined_NFIv6_SMA.py",
+ "sha256": "65188d2eb9f2e17e572ac214aeaf82cef8e2fa5f2855dcaa6172a3befd1d4bbc",
+ "score": 43,
+ "grade": "B",
+ "params": 689,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

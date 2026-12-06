@@ -1,0 +1,17 @@
+{
+ "name": "Dracula",
+ "file": "Dracula.py",
+ "repo": "omarsy/dracula",
+ "url": "https://github.com/omarsy/dracula",
+ "commit": "214e0107c8f7b38f3d9f0d71cf97cd0d5952ee59",
+ "path": "Dracula.py",
+ "sha256": "afbc20276d6883e060df79692b920de67d6b50430472692c0b536529eb96b089",
+ "score": 31,
+ "grade": "B",
+ "params": 1,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

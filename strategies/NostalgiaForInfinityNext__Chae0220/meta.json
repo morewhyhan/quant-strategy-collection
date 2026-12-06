@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityNext.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NostalgiaForInfinityNext.py",
+ "sha256": "6536e8818a9aceb7c792ec9ec0e58d88ce31f1875856a7808bd59cd4e53e2425",
+ "score": 43,
+ "grade": "B",
+ "params": 886,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

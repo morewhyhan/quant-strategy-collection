@@ -1,0 +1,19 @@
+{
+ "name": "KitchenSink",
+ "file": "KitchenSink (2).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "KitchenSink (2).py",
+ "sha256": "ca57e0362113b52ef686b7227aa94e858fd597228991bb2d84d62d49c2c39df7",
+ "score": 46,
+ "grade": "A",
+ "params": 57,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "KitchenSink.json"
+ ]
+}

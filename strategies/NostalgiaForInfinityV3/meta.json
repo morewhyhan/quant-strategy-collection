@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV3",
+ "file": "NostalgiaForInfinityV3.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/NostalgiaForInfinityV3.py",
+ "sha256": "46c2fc7f57c8dd6d92cfeed3f0cd4bd2b5633f1138f513cdef32433512d26d14",
+ "score": 52,
+ "grade": "B",
+ "params": 79,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 7,
+ "siblings": []
+}

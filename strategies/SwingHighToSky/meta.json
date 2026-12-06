@@ -1,0 +1,17 @@
+{
+ "name": "SwingHighToSky",
+ "file": "Swing-High-To-Sky.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/Swing-High-To-Sky.py",
+ "sha256": "73facc48a0031bc1e90d195ada426fea50a063c1a8de7e5faab937a9a795e45f",
+ "score": 50,
+ "grade": "B",
+ "params": 8,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

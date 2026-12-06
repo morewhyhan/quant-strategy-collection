@@ -1,0 +1,19 @@
+{
+ "name": "MiniLambo",
+ "file": "MiniLambo.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "MiniLambo.py",
+ "sha256": "3201257fa75c6c33a5a357b932b22aa46c9e9711201658a070a8adad8b1fb190",
+ "score": 28,
+ "grade": "C",
+ "params": 16,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "PeakTroughStrategy",
+ "file": "backtest-result-2025-04-25_08-43-23_PeakTroughStrategy.py",
+ "repo": "itbaduc/ft_strategy",
+ "url": "https://github.com/itbaduc/ft_strategy",
+ "commit": "6bd8b12c69e4eb6a14904fe490a82104c2452bfd",
+ "path": "core/user_data/backtest_results/backtest-result-2025-04-25_08-43-23/backtest-result-2025-04-25_08-43-23_PeakTroughStrategy.py",
+ "sha256": "cc19b13a025ac1e63837c68da978cc9ab0a36f3f941f08cfc179c893289bdef0",
+ "score": 54,
+ "grade": "A",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

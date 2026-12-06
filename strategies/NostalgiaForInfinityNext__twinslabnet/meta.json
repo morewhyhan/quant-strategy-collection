@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityNext.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "NostalgiaForInfinityNext.py",
+ "sha256": "a824dd08d6cff96df2031c75628e907006cea5d286d9da2bc50c50551cebebf4",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

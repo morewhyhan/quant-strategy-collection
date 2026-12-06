@@ -1,0 +1,17 @@
+{
+ "name": "GoldenCrossStrategy",
+ "file": "GoldenCrossStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/GoldenCrossStrategy.py",
+ "sha256": "0ecbe96486e416538027447d2c43e3d85984c8ab0449f4d6eadc3c2dbb5f1ef2",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

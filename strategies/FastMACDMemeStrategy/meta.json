@@ -1,0 +1,17 @@
+{
+ "name": "FastMACDMemeStrategy",
+ "file": "FastMACDMemeStrategy.py",
+ "repo": "belugaming/freqtrade-fast",
+ "url": "https://github.com/belugaming/freqtrade-fast",
+ "commit": "622a95b9794ead9d690b2dadf0936869588782e0",
+ "path": "FastMACDMemeStrategy.py",
+ "sha256": "f234630bf150d0dcf12be631749e8506298e2c1ff7616ac83a44042077337213",
+ "score": 31,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffsetStrategyHOv3",
+ "file": "NotAnotherSMAOffsetStrategyHOv3.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Tsapu_T41-ML-brocolli/NotAnotherSMAOffsetStrategyHOv3.py",
+ "sha256": "df11a3403372e77fbd3a79741a2782cb46d7382f3e8b4bf12acafec571a3131a",
+ "score": 36,
+ "grade": "B",
+ "params": 10,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

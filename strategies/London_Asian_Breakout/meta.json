@@ -1,0 +1,17 @@
+{
+ "name": "London_Asian_Breakout",
+ "file": "London_Asian_Breakout.py",
+ "repo": "luisSsalazar/algoritmos-freqtrade",
+ "url": "https://github.com/luisSsalazar/algoritmos-freqtrade",
+ "commit": "cbfed394fa5e3d83e22c302a4d33ff81a34d0f44",
+ "path": "user_data/strategies/London_Asian_Breakout.py",
+ "sha256": "05be7a8118a3990c636122624fced2896c63edbd551aaa0b12a34d0a5fc0ab35",
+ "score": 34,
+ "grade": "A",
+ "params": 3,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Low_BB",
+ "file": "Low_BB.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/Low_BB.py",
+ "sha256": "fa2c70df8480b1fcd50777d3511f67725667a2172adde8efd20577a00240c481",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

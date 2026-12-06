@@ -1,0 +1,17 @@
+{
+ "name": "GodStra_All_Indicator",
+ "file": "pre_train_all_indicator.py",
+ "repo": "ntsd/freqtrade-configs",
+ "url": "https://github.com/ntsd/freqtrade-configs",
+ "commit": "2461d67a7b084a650ed9462112ec828b17b13ebd",
+ "path": "legacy/btc/pre_train_all_indicator.py",
+ "sha256": "356498d6b681665bd39606d39dccd2c6c4c00e5ad1bd7e0743c75cf31bdbeee3",
+ "score": 44,
+ "grade": "B",
+ "params": 24,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EnsembleStrategyV1",
+ "file": "EnsembleStrategyV1.py",
+ "repo": "otreewen2020/freqtrade-stragies-nw",
+ "url": "https://github.com/otreewen2020/freqtrade-stragies-nw",
+ "commit": "09dafacb5d0cc8b76876919dc12345a346b644f7",
+ "path": "EnsembleStrategyV1.py",
+ "sha256": "093baefc4abd0f5bf500e9607c8e0f5007f52884bf1394bb11d2300f0092e4a8",
+ "score": 32,
+ "grade": "B",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

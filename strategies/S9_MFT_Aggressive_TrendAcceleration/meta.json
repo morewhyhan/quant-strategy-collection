@@ -1,0 +1,17 @@
+{
+ "name": "S9_MFT_Aggressive_TrendAcceleration",
+ "file": "S9_MFT_Aggressive_TrendAcceleration.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S9_MFT_Aggressive_TrendAcceleration.py",
+ "sha256": "23cb4e786e7a8cb355975d45a15d817d69a5c50eb77093ae37012e9d658d6912",
+ "score": 56,
+ "grade": "A",
+ "params": 7,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

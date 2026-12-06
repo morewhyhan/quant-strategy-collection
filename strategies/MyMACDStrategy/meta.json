@@ -1,0 +1,17 @@
+{
+ "name": "MyMACDStrategy",
+ "file": "MyMACDStrategy.py",
+ "repo": "MattYudha/Trading-bou----matt",
+ "url": "https://github.com/MattYudha/Trading-bou----matt",
+ "commit": "e8f38065212d8ad977154966bdb584cd76d38539",
+ "path": "user_data/strategies/MyMACDStrategy.py",
+ "sha256": "7fd950480ecb62993f32bf46811255362a8f8c389247a7dda4cc53233f0cfe6f",
+ "score": 42,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

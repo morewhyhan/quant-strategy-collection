@@ -1,0 +1,19 @@
+{
+ "name": "AresAIStrategy",
+ "file": "AresAIStrategy.py",
+ "repo": "cyberjunky/ares-trading-system",
+ "url": "https://github.com/cyberjunky/ares-trading-system",
+ "commit": "62f87cb5035c19fd68c0b398052619f1ac141f67",
+ "path": "ares/strategies/AresAIStrategy.py",
+ "sha256": "29e6fc1c8fdae0d63f81d087223609eec4533fc6c4f7efc14da4023eff252c40",
+ "score": 45,
+ "grade": "C",
+ "params": 4,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [
+  "ares"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

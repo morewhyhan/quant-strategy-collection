@@ -1,0 +1,19 @@
+{
+ "name": "Harmonic10kxStrategy",
+ "file": "harmonic_10kx_strategy_fixed.py",
+ "repo": "prmts23/deneme",
+ "url": "https://github.com/prmts23/deneme",
+ "commit": "73165501b4e78707a4b4ba9de822593e3bae0fbc",
+ "path": "harmonic_10kx_strategy_fixed.py",
+ "sha256": "85f94f2913450bffdcf11becbf45aa923b8bec1cfd93c15d6db8ee1ba4b7a99c",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "comprehensive_harmonic_detection.py"
+ ]
+}

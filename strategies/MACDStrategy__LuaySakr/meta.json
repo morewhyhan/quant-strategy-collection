@@ -1,0 +1,17 @@
+{
+ "name": "MACDStrategy",
+ "file": "macd-strategy.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/macd-strategy.py",
+ "sha256": "0df90bc31c1528b13f46686d0f8f820c30b2b864568a2820862af20ead1850be",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

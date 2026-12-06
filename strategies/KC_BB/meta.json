@@ -1,0 +1,17 @@
+{
+ "name": "KC_BB",
+ "file": "KC_BB.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "KC_BB.py",
+ "sha256": "06f2b539e7286d92cd9c636d268fad79ddeb591d2a4d73cc7b3af2b04f733ebe",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

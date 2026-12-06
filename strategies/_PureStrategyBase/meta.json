@@ -1,0 +1,19 @@
+{
+ "name": "_PureStrategyBase",
+ "file": "base.py",
+ "repo": "toolazytoname/Sentinel",
+ "url": "https://github.com/toolazytoname/Sentinel",
+ "commit": "76edc3ad7718d38dbcdcb72dbb238065ee3f5a80",
+ "path": "strategies/base.py",
+ "sha256": "7235d094e6087f928b4d84fd2f838563b48e01c14fa2cd6707d58e39cba6aa80",
+ "score": 41,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "strategies"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

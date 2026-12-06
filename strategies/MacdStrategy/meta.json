@@ -1,0 +1,17 @@
+{
+ "name": "MacdStrategy",
+ "file": "MacdStrategy.py",
+ "repo": "DutchCryptoDad/FreqtradeBotStrategyDevelopmentForBeginners",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeBotStrategyDevelopmentForBeginners",
+ "commit": "b33f25be6c3b7cb5cded65e37fcb25e6c5365d71",
+ "path": "MacdStrategy.py",
+ "sha256": "b9a7ca307dc47852206dd3cd30b6dbfb02054ecd75552d4b963cc586d05c4f18",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "GPTREV",
+ "file": "GPTREV.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GPTREV.py",
+ "sha256": "3fe38179ec95768295369fb2e82ce60a53d7feafeb4b1eab8b21aa5dd37754dd",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

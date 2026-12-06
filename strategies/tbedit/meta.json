@@ -1,0 +1,19 @@
+{
+ "name": "tbedit",
+ "file": "tbedit.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/tbedit.py",
+ "sha256": "871e0e4e415fb0208495f89cb1d0eb2d193f5a7a9d77fcd4c8ca6e4aa795c08e",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "CQSStrategy",
+ "file": "CQSStrategy.py",
+ "repo": "obseries/freqtrade-cqs",
+ "url": "https://github.com/obseries/freqtrade-cqs",
+ "commit": "c39153861bc91278bec78d6a402f675b58a70d62",
+ "path": "CQSStrategy.py",
+ "sha256": "7fabacaa6b2935b19d85452c084df111cd3ff714fc06e824151efb0effea4e77",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

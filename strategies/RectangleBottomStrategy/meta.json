@@ -1,0 +1,17 @@
+{
+ "name": "RectangleBottomStrategy",
+ "file": "RectangleBottomStrategy.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "RectangleBottomStrategy.py",
+ "sha256": "5d3d4a3bfa72c04a502c95a0c83e8ac93078bdda2055e104960ddce6f286b270",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

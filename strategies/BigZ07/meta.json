@@ -1,0 +1,17 @@
+{
+ "name": "BigZ07",
+ "file": "BigZ07.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/BigZ07.py",
+ "sha256": "bf376b0da2ee27d3411e0aa0e9cd1b66d2eaf8c67a2df7d8f2bb45195dc9f407",
+ "score": 50,
+ "grade": "B",
+ "params": 30,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

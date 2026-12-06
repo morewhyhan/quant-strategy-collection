@@ -1,0 +1,19 @@
+{
+ "name": "MoonDevTradingAgent",
+ "file": "MoonDevTradingAgent.py",
+ "repo": "mfaupel95/OmniMAKS",
+ "url": "https://github.com/mfaupel95/OmniMAKS",
+ "commit": "fac1f32dfa77c8bbb3d1f10709591aa1ddafe4fe",
+ "path": "Agenten/Handel/freqtrade/user_data/strategies/MoonDevTradingAgent.py",
+ "sha256": "7e525d2a8dea30b5e23e2cebb8ac9d867d569aa454d542e1a6a6723ea3696e09",
+ "score": 54,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "moondev_basis.py"
+ ]
+}

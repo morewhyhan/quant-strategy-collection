@@ -1,0 +1,17 @@
+{
+ "name": "ExampleLSTMStrategy_v1",
+ "file": "ExampleLSTMStrategy_v1.py",
+ "repo": "kowhi/Freqai-Strategy",
+ "url": "https://github.com/kowhi/Freqai-Strategy",
+ "commit": "474533dab28805a8c61d769ed6ef8401981d1810",
+ "path": "strategies/ExampleLSTMStrategy_v1.py",
+ "sha256": "73a2614d2b5d1bfb8577c61818cce859f58812d73ca9d17ab975997b56821045",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

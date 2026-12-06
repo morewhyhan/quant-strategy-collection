@@ -1,0 +1,17 @@
+{
+ "name": "MultiMa",
+ "file": "MultiMa.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/MultiMa.py",
+ "sha256": "865731f7e9470009a4c2799267b63d3a6b47c47c139347b4fd765911aae739a2",
+ "score": 36,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

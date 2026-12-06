@@ -1,0 +1,17 @@
+{
+ "name": "NFIAIWrapperStrategy",
+ "file": "NFIAIWrapperStrategy.py",
+ "repo": "wangc-joker/frq_ai",
+ "url": "https://github.com/wangc-joker/frq_ai",
+ "commit": "8534b12db472a13987afb4f193708cfe272fceae",
+ "path": "user_data/strategies/NFIAIWrapperStrategy.py",
+ "sha256": "480e158aa8b32f8394facb1a59305718572b5588ec8a7f78c62761cd05ccb9fd",
+ "score": 48,
+ "grade": "A",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

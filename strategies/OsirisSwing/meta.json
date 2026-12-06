@@ -1,0 +1,17 @@
+{
+ "name": "OsirisSwing",
+ "file": "OsirisSwing.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisSwing.py",
+ "sha256": "72af1543059499fb8e12fcca26c23b249006a0446cf136bfad0464cb741a6afd",
+ "score": 46,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

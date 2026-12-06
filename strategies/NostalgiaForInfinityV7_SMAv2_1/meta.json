@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV7_SMAv2_1",
+ "file": "NostalgiaForInfinityV7_SMAv2_1 (1).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "NostalgiaForInfinityV7_SMAv2_1 (1).py",
+ "sha256": "550fdf858bd0350806d27516533372a148e79ffdd431f01e040390b65d9bf43d",
+ "score": 43,
+ "grade": "B",
+ "params": 809,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

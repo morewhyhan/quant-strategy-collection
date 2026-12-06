@@ -1,0 +1,20 @@
+{
+ "name": "ReinforcedQuickieHyperStrategy",
+ "file": "ReinforcedQuickieHyperStrategy.py",
+ "repo": "Skytraders/freqtrade-strategies",
+ "url": "https://github.com/Skytraders/freqtrade-strategies",
+ "commit": "0d4b9501729bebe8e57473882a5c28bd99525e7e",
+ "path": "ReinforcedQuickieHyperStrategy.py",
+ "sha256": "b2694ca58a3f5e8f6f48751976814c6bf4e7b65b9686af1f09b0206e458057a7",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [
+  "mergedeep",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

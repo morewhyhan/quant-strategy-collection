@@ -1,0 +1,17 @@
+{
+ "name": "GKD_BaselineAllMAs",
+ "file": "GKD_BaselineAllMAs (1).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GKD_BaselineAllMAs (1).py",
+ "sha256": "58e3bcb104c175f34c9e664fcfc627bcb0407b5fa608e92419c805bdd0caa863",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

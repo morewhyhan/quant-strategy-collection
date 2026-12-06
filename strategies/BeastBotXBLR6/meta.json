@@ -1,0 +1,17 @@
+{
+ "name": "BeastBotXBLR6",
+ "file": "BeastBotXBLR6.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "BeastBotXBLR6.py",
+ "sha256": "11575be4498fc3b0802c9f4e533c0c3fa1b4ad1fc07169309d99eac13f169173",
+ "score": 43,
+ "grade": "B",
+ "params": 112,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

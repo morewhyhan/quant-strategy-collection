@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucV4",
+ "file": "CombinedBinHAndClucV4.py",
+ "repo": "selskas/Freqtrade-configs",
+ "url": "https://github.com/selskas/Freqtrade-configs",
+ "commit": "f1527b402bcd5b599d295e879b27e259e345394f",
+ "path": "user_data/strategies/CombinedBinHAndClucV4.py",
+ "sha256": "4274b0dd36c76f9bd3c72ef64c8059c521113c3fc15f56fc7965918b4c2689ed",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

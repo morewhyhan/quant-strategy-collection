@@ -1,0 +1,17 @@
+{
+ "name": "OsirisPrometheusV3Strategy",
+ "file": "OsirisPrometheusV3Strategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisPrometheusV3Strategy.py",
+ "sha256": "536ccd331f293324f55c0728025ce6e612a65a250cb60aa07527cb10bba63491",
+ "score": 54,
+ "grade": "A",
+ "params": 9,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

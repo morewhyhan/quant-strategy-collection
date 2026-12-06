@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV2",
+ "file": "ElliotV2.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "ElliotV2.py",
+ "sha256": "64c0944eecd053640c8b1120971cdb24f2072756d5465a092f1aeb1d09d7c222",
+ "score": 43,
+ "grade": "B",
+ "params": 7,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 4,
+ "siblings": []
+}

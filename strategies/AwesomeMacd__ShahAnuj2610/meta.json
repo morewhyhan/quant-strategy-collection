@@ -1,0 +1,17 @@
+{
+ "name": "AwesomeMacd",
+ "file": "AwesomeMacd.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/AwesomeMacd.py",
+ "sha256": "7583870de7d20c838ad7e6dfa89b702659228811d0d6005db1f1a64446c7140c",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

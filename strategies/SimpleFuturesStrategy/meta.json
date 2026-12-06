@@ -1,0 +1,17 @@
+{
+ "name": "SimpleFuturesStrategy",
+ "file": "SimpleFuturesStrategy.py",
+ "repo": "ACodePorter/freqtrade-future",
+ "url": "https://github.com/ACodePorter/freqtrade-future",
+ "commit": "9f893bf7705126689dec8740dbec196a7a3b0def",
+ "path": "user_data/strategies/SimpleFuturesStrategy.py",
+ "sha256": "fea8dd9e3d32d0401936221189a7f9607594790e6db1fb6014ae0c8952fed128",
+ "score": 61,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

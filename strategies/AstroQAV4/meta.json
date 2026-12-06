@@ -1,0 +1,19 @@
+{
+ "name": "AstroQAV4",
+ "file": "AstroQAV4.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "AstroQAV4.py",
+ "sha256": "f1a3b7b33e959769ba283abba6c3a2d03e547655c6e5d9d9e27c2e988cdc93f7",
+ "score": 39,
+ "grade": "C",
+ "params": 16,
+ "indicators": 12,
+ "legacy_api": false,
+ "missing_imports": [
+  "ephem"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

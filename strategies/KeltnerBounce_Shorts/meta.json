@@ -1,0 +1,19 @@
+{
+ "name": "KeltnerBounce_Shorts",
+ "file": "KeltnerBounce_Shorts.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/Bounce/KeltnerBounce_Shorts.py",
+ "sha256": "8a9f4a0c14f7ab4e0959c38e2e29e388f0ad275facdbafa9db25e77b3e2e3afd",
+ "score": 54,
+ "grade": "A",
+ "params": 6,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Config.py"
+ ]
+}

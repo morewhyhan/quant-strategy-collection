@@ -1,0 +1,17 @@
+{
+ "name": "SmartTA",
+ "file": "SmartTA.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/SmartTA.py",
+ "sha256": "de98d4791d24304b895b46eb23b8721677ff6d2f14c2a68a5f5161c416942575",
+ "score": 77,
+ "grade": "A",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

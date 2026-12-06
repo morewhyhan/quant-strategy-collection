@@ -1,0 +1,17 @@
+{
+ "name": "MultiMa",
+ "file": "MultiMa.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/MultiMa.py",
+ "sha256": "51e8d732b7c839f49405d00df419e6cac07d21380fcef9988807c876f39c76b6",
+ "score": 29,
+ "grade": "B",
+ "params": 6,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

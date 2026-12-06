@@ -1,0 +1,17 @@
+{
+ "name": "Heracles",
+ "file": "Heracles.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/Heracles.py",
+ "sha256": "8039952f7ce86bfbe955482dca98d1ff89e33e3fb6037bdf99dc53265459fe0b",
+ "score": 46,
+ "grade": "B",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

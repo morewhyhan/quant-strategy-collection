@@ -1,0 +1,20 @@
+{
+ "name": "Trump_LIM",
+ "file": "Trump_LIM.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Experiences/Trump_LIM/user_data/strategies/Trump_LIM.py",
+ "sha256": "3fe237c8df8914d43eb275a2069227ee428775b1f169051441af62439fa280f8",
+ "score": 40,
+ "grade": "A",
+ "params": 9,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Trump_LIM.json",
+  "Trump_LIM.json"
+ ]
+}

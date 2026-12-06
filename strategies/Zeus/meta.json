@@ -1,0 +1,17 @@
+{
+ "name": "Zeus",
+ "file": "Zeus.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/Zeus.py",
+ "sha256": "ed25d499bc23c2616ccc5835c80b122fc44ceaf9b388943413caf4e5e8962460",
+ "score": 70,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "OsirisFlowDT",
+ "file": "OsirisFlowDT.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisFlowDT.py",
+ "sha256": "952f0d656b2e556a09fba301984afb1794dcceff44e3021097451d59f9e52888",
+ "score": 56,
+ "grade": "A",
+ "params": 11,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisFlowDT.json",
+  "OsirisFlowDT.json"
+ ]
+}

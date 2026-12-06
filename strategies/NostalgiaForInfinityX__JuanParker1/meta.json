@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NostalgiaForInfinityX.py",
+ "repo": "JuanParker1/thetest.gq",
+ "url": "https://github.com/JuanParker1/thetest.gq",
+ "commit": "a1cb1f7fc81cd083d1b4205741642309ae31fb98",
+ "path": "NFI/NostalgiaForInfinityX.py",
+ "sha256": "b45d72199b7cece0ef4fe21a4bedf5fa662f833540ffedf5002a8899bcb77776",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

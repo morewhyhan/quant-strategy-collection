@@ -1,0 +1,20 @@
+{
+ "name": "BBRSIHyperStrategy",
+ "file": "BBRSIHyperStrategy.py",
+ "repo": "Skytraders/freqtrade-strategies",
+ "url": "https://github.com/Skytraders/freqtrade-strategies",
+ "commit": "0d4b9501729bebe8e57473882a5c28bd99525e7e",
+ "path": "BBRSIHyperStrategy.py",
+ "sha256": "72bfcc0de7caac8a50bd153c5bc8c15ee52392fcd6235c2b7a17da203eafd8a2",
+ "score": 24,
+ "grade": "C",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "mergedeep",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "SagesGymCNN",
+ "file": "my_gym_cnn.py",
+ "repo": "raphant/cnn_gaf",
+ "url": "https://github.com/raphant/cnn_gaf",
+ "commit": "48f9feb397d24ae948df25ba84646acd901546b5",
+ "path": "user_data/strategies/my_gym_cnn.py",
+ "sha256": "389d5c2e3d61badd7eed4d5da37b03471405b0389decd3aef03037b8b0bcd65b",
+ "score": 17,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "keras",
+  "time_series_to_gaf"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BinCluckin_V6_FIRST",
+ "file": "BinCluckin_V6_FIRST.py",
+ "repo": "ChaseRun/trading-bot",
+ "url": "https://github.com/ChaseRun/trading-bot",
+ "commit": "622b408617c65218271996cf2d1b7e55dbbb74af",
+ "path": "user_data/strategies/BinCluckin_V6_FIRST.py",
+ "sha256": "e2cb9fbbe2a5f5bc9707653135f435645b7d81e65f602ff754f5f33ddd6cfcaf",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

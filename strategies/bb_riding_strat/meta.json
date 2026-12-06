@@ -1,0 +1,17 @@
+{
+ "name": "bb_riding_strat",
+ "file": "bb_riding_strat.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "bb_riding/bb_riding_strat.py",
+ "sha256": "f8c964dfb419dee92f6114d58360c1c45c94d93af7b58e6ee1a6f8e1522b131a",
+ "score": 45,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

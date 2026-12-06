@@ -1,0 +1,22 @@
+{
+ "name": "QuatreMousquetaires",
+ "file": "QuatreMousquetaires.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Experiences/4Mousquetaires/user_data/strategies/QuatreMousquetaires.py",
+ "sha256": "ab92d26fbec3c985ea8c5d78cb2e4c14fce290ecffce64ee64e56151fc88faf1",
+ "score": 39,
+ "grade": "C",
+ "params": 16,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [
+  "tvDatafeed"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "QuatreMousquetaires.json",
+  "QuatreMousquetaires.json"
+ ]
+}

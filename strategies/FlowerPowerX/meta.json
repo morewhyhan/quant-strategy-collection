@@ -1,0 +1,17 @@
+{
+ "name": "FlowerPowerX",
+ "file": "FlowerPowerX.py",
+ "repo": "timuko/FlowerPowerX",
+ "url": "https://github.com/timuko/FlowerPowerX",
+ "commit": "121acd3b0f92d5aad3155eb14485a1489b35d6bd",
+ "path": "user_data/strategies/FlowerPowerX.py",
+ "sha256": "28dca9012f83b8e676325b3a708abaae636babda0267f70a57aa08a6db5976b5",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

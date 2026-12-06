@@ -1,0 +1,17 @@
+{
+ "name": "CustomStoplossWithPSAR",
+ "file": "custom_stoploss_with_psar.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/custom_stoploss_with_psar.py",
+ "sha256": "a5a24eb12f6ccd767b37d87b60c69a22f516d8a74e0f129f53c0241e0dedefad",
+ "score": 10,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

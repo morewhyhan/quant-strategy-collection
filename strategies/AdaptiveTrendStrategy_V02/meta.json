@@ -1,0 +1,17 @@
+{
+ "name": "AdaptiveTrendStrategy_V02",
+ "file": "AdaptiveTrendStrategy_V02.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/AdaptiveTrendStrategy_V02.py",
+ "sha256": "4d0a680df7e44b5e9bd280177d6699f9f23ea5ab8b8bf92b5c5ad4c95c6e3711",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

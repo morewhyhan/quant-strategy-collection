@@ -1,0 +1,17 @@
+{
+ "name": "YABAR",
+ "file": "yabar-bbrsi.py",
+ "repo": "fukit0/trade-bot-freqtrade",
+ "url": "https://github.com/fukit0/trade-bot-freqtrade",
+ "commit": "0e3350b30c151ae3f24a1dcea2bacf13dd229122",
+ "path": "user_data/strategies/yabar-bbrsi.py",
+ "sha256": "d03cfea1f3dd48ebbee7fe9224d89a51f7c29f882333f79797d4a7283ce9ba1c",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "EmaCrossingStrategy",
+ "file": "ema_crossing_strategy.py",
+ "repo": "dollin/freq_trade_strategies",
+ "url": "https://github.com/dollin/freq_trade_strategies",
+ "commit": "12ca48450fa0329b4b13eff41479c5d120f6bf64",
+ "path": "strategies/ema_crossing_strategy.py",
+ "sha256": "1cdf9c10bccfd93e3be8cccd5c3a9f2fb71f33554905f960bb2a367f5ff9c569",
+ "score": 11,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base_strategy.py"
+ ]
+}

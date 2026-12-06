@@ -1,0 +1,23 @@
+{
+ "name": "CME",
+ "file": "CME.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Experiences/CME/user_data/strategies/CME.py",
+ "sha256": "a7e1c79521143fb11c3c8a19cbf85413812c96320641082ddd69022b8825f4de",
+ "score": 32,
+ "grade": "C",
+ "params": 6,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "tvDatafeed",
+  "yfinance"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "CME.json",
+  "CME.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BigZ04",
+ "file": "BigZ04.py",
+ "repo": "loewensteinph/ft_grafana",
+ "url": "https://github.com/loewensteinph/ft_grafana",
+ "commit": "8ee71e3c3f81cd38135e4c7c574f37c3ae2f61cb",
+ "path": "user_data/strategies/BigZ04.py",
+ "sha256": "03ec618496acb3c9cbfd8e2e748f7f6b68709d9c5a623e91b1cab970d7b67c7d",
+ "score": 50,
+ "grade": "B",
+ "params": 30,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

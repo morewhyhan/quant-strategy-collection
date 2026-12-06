@@ -1,0 +1,17 @@
+{
+ "name": "MultiMa",
+ "file": "MultiMa.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/MultiMa.py",
+ "sha256": "5933a6cacc906c15340f9ff6530ced00d9ee4c60cd3fedd42895be1dd978c1a7",
+ "score": 36,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BbandRsiRolling",
+ "file": "BbandRsiRolling.py",
+ "repo": "michael-fourie/freqtrade_bot",
+ "url": "https://github.com/michael-fourie/freqtrade_bot",
+ "commit": "84d14453d662aa8bdebdeaa624961a70e1bd8b4f",
+ "path": "BbAndRsi_USDT/BbandRsiRolling.py",
+ "sha256": "4e44b746f37062350a2d10fda4d349bd807ccbef69a525205faec607a889c54a",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "ExampleLSTMStrategy",
+ "file": "AlexStrategyFinalV6.py",
+ "repo": "slcsolutions/freqailstm",
+ "url": "https://github.com/slcsolutions/freqailstm",
+ "commit": "deb332f7df858e6a8d0d202f31f288d6e5149109",
+ "path": "V6/AlexStrategyFinalV6.py",
+ "sha256": "938dc7db7c17af442536a1404a165d53430fc0a3ba8901192fd7811f4a7e9e57",
+ "score": 57,
+ "grade": "A",
+ "params": 20,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "AlexStrategyFinalV6.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "OsirisShort",
+ "file": "OsirisShort.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisShort.py",
+ "sha256": "0e59a4b9e3373fc0722e6038585382e657d1f52ac25ebf5f72426089756be683",
+ "score": 35,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

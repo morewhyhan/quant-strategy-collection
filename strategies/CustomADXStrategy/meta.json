@@ -1,0 +1,17 @@
+{
+ "name": "CustomADXStrategy",
+ "file": "PHL2_YIGITBOX.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "PHL2_YIGITBOX.py",
+ "sha256": "98aadcc5840ed664deab7930602154e4540ffb456e558516499e9e4352005036",
+ "score": 25,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

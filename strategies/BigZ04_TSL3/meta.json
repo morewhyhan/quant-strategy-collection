@@ -1,0 +1,17 @@
+{
+ "name": "BigZ04_TSL3",
+ "file": "BigZ04_TSL3.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/BigZ04_TSL3.py",
+ "sha256": "49aae769360226b3ae0115efa042afa218717141e9141ad618954fc14e7d3bbf",
+ "score": 52,
+ "grade": "B",
+ "params": 41,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

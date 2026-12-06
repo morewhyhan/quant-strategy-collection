@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityNext.py",
+ "repo": "ShahAnuj2610/my-freqtrade-nfi-nextgen",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade-nfi-nextgen",
+ "commit": "879392464b980db990485cddc99ff17388e2d0f0",
+ "path": "user_data/strategies/NostalgiaForInfinityNext.py",
+ "sha256": "92320a891960e3f06b2f5884176f12c16af00aea4c94ead1352f482d819afbe2",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

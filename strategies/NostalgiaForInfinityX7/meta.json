@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX7",
+ "file": "backtest-result-2026-04-25_09-45-21_NostalgiaForInfinityX7.py",
+ "repo": "wangc-joker/nfi-alpha-strategy",
+ "url": "https://github.com/wangc-joker/nfi-alpha-strategy",
+ "commit": "2de857169a64a720c83ba176fb0dadaa3841aad7",
+ "path": "generated/parity_tmp/backtest-result-2026-04-25_09-45-21/backtest-result-2026-04-25_09-45-21_NostalgiaForInfinityX7.py",
+ "sha256": "c0c6d4b092864f5836b9709be1901c1e72f9ac0932901cf7798884eceeac788f",
+ "score": 63,
+ "grade": "C",
+ "params": 0,
+ "indicators": 12,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

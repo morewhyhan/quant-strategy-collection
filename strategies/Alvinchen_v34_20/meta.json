@@ -1,0 +1,21 @@
+{
+ "name": "Alvinchen_v34_20",
+ "file": "Alvinchen_v34_20.py",
+ "repo": "paskaa/freqtrade_freqai",
+ "url": "https://github.com/paskaa/freqtrade_freqai",
+ "commit": "dfcd445988229879005a02326d66703bdc533d10",
+ "path": "user_data/strategies/Alvinchen_v34_20.py",
+ "sha256": "bc32c00c7a76c39d247e1197c97ad05af05c7d4c187e0d720b384c481f2ad56f",
+ "score": 48,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [
+  "free_onchain_data",
+  "free_sentiment_api",
+  "orderbook_analyzer"
+ ],
+ "copies_in_other_repos": 13,
+ "siblings": []
+}

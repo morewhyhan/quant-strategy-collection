@@ -1,0 +1,19 @@
+{
+ "name": "NfiNextModded",
+ "file": "NfiNextModded.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/NfiNextModded.py",
+ "sha256": "5f128dbf53ffdd9e1fa7af3020e33e5f0c210d5712cd3afc27b8746c5c29c82c",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

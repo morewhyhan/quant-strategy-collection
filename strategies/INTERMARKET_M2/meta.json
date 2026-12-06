@@ -1,0 +1,20 @@
+{
+ "name": "INTERMARKET_M2",
+ "file": "INTERMARKET_M2.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/INTERMARKET_M2/user_data/strategies/INTERMARKET_M2.py",
+ "sha256": "5f793790b60901ae3f37b0cc7be841c082ee631058335c0f9211579e005274b0",
+ "score": 40,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "INTERMARKET_M2.json",
+  "INTERMARKET_M2.json"
+ ]
+}

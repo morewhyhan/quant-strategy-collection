@@ -1,0 +1,17 @@
+{
+ "name": "NeuroV1",
+ "file": "NeuroV1.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "NeuroV1.py",
+ "sha256": "37d08764b29275fff88b315afda39d03fbdec7bfd68333ba7ed999ffddf9bec0",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

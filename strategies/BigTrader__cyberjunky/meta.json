@@ -1,0 +1,17 @@
+{
+ "name": "BigTrader",
+ "file": "BigTrader.py",
+ "repo": "cyberjunky/freqtrade_strategy",
+ "url": "https://github.com/cyberjunky/freqtrade_strategy",
+ "commit": "a533274c4daa2448d2f7c21d2129702da44d6a0b",
+ "path": "strategies/BigTrader.py",
+ "sha256": "42430e7f3c622387cfc661ec10fefecf89e051d8422e43d8c382ce2ab3c224fd",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

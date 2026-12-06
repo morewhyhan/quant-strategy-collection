@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "mygirl8893/freqtrade",
+ "url": "https://github.com/mygirl8893/freqtrade",
+ "commit": "aa10c6e6fe380b52a3d9ad327384bd51e6cea95b",
+ "path": "freqtrade/strategy/interface.py",
+ "sha256": "c3db753e674ecfc0da495192dd2af1e5b29773a0d1336f2b3b59491fa8e6ec91",
+ "score": 11,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "OsirisXRSI",
+ "file": "OsirisXRSI.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisXRSI.py",
+ "sha256": "e64333a38a8661f323a1278c9e2fc7756348813bf275d3199c3525d7f2a83eb7",
+ "score": 50,
+ "grade": "A",
+ "params": 18,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisXRSI.json",
+  "OsirisXRSI.json"
+ ]
+}

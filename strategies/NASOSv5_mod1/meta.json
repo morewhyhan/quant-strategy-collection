@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv5_mod1",
+ "file": "NASOSv5_mod1sl.py",
+ "repo": "liquidmind313/freqtrade-algos",
+ "url": "https://github.com/liquidmind313/freqtrade-algos",
+ "commit": "34b2240e20e7a27cc394b75b81d36c01cf5c8b9b",
+ "path": "NASOSv5_mod1sl.py",
+ "sha256": "f44d238cfc8d2258af3d4e7976ef3cb6c78b09e3a62333734b3a16fe1f071cbd",
+ "score": 53,
+ "grade": "B",
+ "params": 18,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

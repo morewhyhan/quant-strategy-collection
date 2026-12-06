@@ -1,0 +1,19 @@
+{
+ "name": "NFIX_BB_RPB",
+ "file": "NFIX_BB_RPB.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "NFIX_BB_RPB.py",
+ "sha256": "5ffbb06dca4d6959c28d971e0df07c1933863ec298439ae9d9f1dbad1702505d",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

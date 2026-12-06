@@ -1,0 +1,21 @@
+{
+ "name": "Consumer",
+ "file": "Consumer.py",
+ "repo": "just-nilux/freqtrade_questdb",
+ "url": "https://github.com/just-nilux/freqtrade_questdb",
+ "commit": "1eba1ffe761159014888b7bf8969a423b7a089e3",
+ "path": "Consumer.py",
+ "sha256": "1ca5faacbdcc09773eeac27a7a7623f21ac25fdcc82bd4f9cc291837a0e7f695",
+ "score": 13,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [
+  "cachetools",
+  "psycopg2",
+  "questdb"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

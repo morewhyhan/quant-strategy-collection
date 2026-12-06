@@ -1,0 +1,17 @@
+{
+ "name": "ReinforcedSmoothScalp",
+ "file": "ReinforcedSmoothScalp.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ReinforcedSmoothScalp.py",
+ "sha256": "6eca24c8d88b767c7809754516ea6aa5f0aedf30082e5111379da73e6091c4db",
+ "score": 47,
+ "grade": "A",
+ "params": 18,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

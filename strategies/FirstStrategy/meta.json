@@ -1,0 +1,17 @@
+{
+ "name": "FirstStrategy",
+ "file": "FirstStrategy.py",
+ "repo": "jackma-00/ftuser",
+ "url": "https://github.com/jackma-00/ftuser",
+ "commit": "b9041997a749c3f565357cd88ba53e0366114312",
+ "path": "user_data/strategies/FirstStrategy/FirstStrategy.py",
+ "sha256": "2ea513a0a6a315a6a841f9d3cd1fc344e62784f5e397fb5fcda7b06b77f5dca0",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

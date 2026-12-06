@@ -1,0 +1,17 @@
+{
+ "name": "BigZ04NextHO",
+ "file": "BigZ04NextHO.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/BigZ04NextHO.py",
+ "sha256": "dcbde3b57a0996fd8cb97bc4c87d47027d7cd1f1d250df4c9a7a6afa424e8a46",
+ "score": 43,
+ "grade": "B",
+ "params": 215,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

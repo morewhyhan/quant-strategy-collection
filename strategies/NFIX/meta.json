@@ -1,0 +1,19 @@
+{
+ "name": "NFIX",
+ "file": "NFIX.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/NFIX.py",
+ "sha256": "b6b4353539aec11eae6b8c1f5eadbff5c628296eed0b829aca54dea23a1d96d9",
+ "score": 25,
+ "grade": "C",
+ "params": 0,
+ "indicators": 16,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

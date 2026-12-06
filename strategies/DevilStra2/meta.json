@@ -1,0 +1,17 @@
+{
+ "name": "DevilStra2",
+ "file": "DevilStra2.py",
+ "repo": "ntsd/freqtrade-configs",
+ "url": "https://github.com/ntsd/freqtrade-configs",
+ "commit": "2461d67a7b084a650ed9462112ec828b17b13ebd",
+ "path": "legacy/btc/DevilStra2/DevilStra2.py",
+ "sha256": "464de4abb66e751407901baf43a4965886bf1f644647804bbb7ca65bfe8ecec7",
+ "score": 38,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

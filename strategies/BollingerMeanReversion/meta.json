@@ -1,0 +1,17 @@
+{
+ "name": "BollingerMeanReversion",
+ "file": "BollingerMeanReversion.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/BollingerMeanReversion.py",
+ "sha256": "155af14759d01fc8fa9f73e893c0def3001816cb4c7e4f0ddb64b1929b11eccf",
+ "score": 67,
+ "grade": "A",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

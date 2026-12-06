@@ -1,0 +1,17 @@
+{
+ "name": "CointPairsStrategy_V01",
+ "file": "CointPairsStrategy_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/CointPairsStrategy_V01.py",
+ "sha256": "3669af69a72b57ed4f7133255380fe073a22280b0bd3c5993ebfb55bca9f03d2",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL",
+ "file": "BB_RPB_TSL.py",
+ "repo": "jilv220/BB_RPB_TSL",
+ "url": "https://github.com/jilv220/BB_RPB_TSL",
+ "commit": "33f83596e23ca214ef12352802aa798cb986b236",
+ "path": "BB_RPB_TSL.py",
+ "sha256": "a99b253c7e6f92560088b24072c8007df0a1f8b3d69a3e75ebc7a87ca6dac32e",
+ "score": 60,
+ "grade": "B",
+ "params": 71,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

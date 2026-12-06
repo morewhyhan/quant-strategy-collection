@@ -1,0 +1,21 @@
+{
+ "name": "CryptoFrogNFI",
+ "file": "CryptoFrogNFI.py",
+ "repo": "jorgerance/freqtrade_strategies",
+ "url": "https://github.com/jorgerance/freqtrade_strategies",
+ "commit": "7c3aae9f6bd8fe5764ef7da740c89b359f7b1417",
+ "path": "CryptoFrogNFI.py",
+ "sha256": "2683be32b0434d4163023c54ecf9040fa121cfd8ca0dc552fa77588a41abbabc",
+ "score": 45,
+ "grade": "C",
+ "params": 697,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

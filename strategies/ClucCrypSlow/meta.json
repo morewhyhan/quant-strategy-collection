@@ -1,0 +1,17 @@
+{
+ "name": "ClucCrypSlow",
+ "file": "ClucCrypSlow (1).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "ClucCrypSlow (1).py",
+ "sha256": "2d6888947f19f2ac3cf84d07cb792d6d00dc3c93a1ec7939f8590472f407f2d8",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

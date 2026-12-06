@@ -1,0 +1,19 @@
+{
+ "name": "TrainCatBoostStrategy",
+ "file": "TrainCatBoostStrategy.py",
+ "repo": "otreewen2020/freqtrade-stragies-nw",
+ "url": "https://github.com/otreewen2020/freqtrade-stragies-nw",
+ "commit": "09dafacb5d0cc8b76876919dc12345a346b644f7",
+ "path": "TrainCatBoostStrategy.py",
+ "sha256": "5ff5c13b62e37bf9371f3cd84fc671bbd8c417ed757a8462ffd750987b133176",
+ "score": 10,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "catboost"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

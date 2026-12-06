@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiStrategy",
+ "file": "FreqaiStrategy.py",
+ "repo": "kowhi/Freqai-Strategy",
+ "url": "https://github.com/kowhi/Freqai-Strategy",
+ "commit": "474533dab28805a8c61d769ed6ef8401981d1810",
+ "path": "strategies/FreqaiStrategy.py",
+ "sha256": "667d662d674521dfbe032ff0e45aa240183f26ec8071208b073e1d41d1f096f0",
+ "score": 31,
+ "grade": "A",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

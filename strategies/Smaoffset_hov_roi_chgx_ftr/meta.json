@@ -1,0 +1,19 @@
+{
+ "name": "Smaoffset_hov_roi_chgx_ftr",
+ "file": "Smaoffset_hov_roi_chgx_ftr.py",
+ "repo": "samgermain/thothmind-flask-server",
+ "url": "https://github.com/samgermain/thothmind-flask-server",
+ "commit": "307174b730d6eea6bbb4b47d7626e07b8af4b434",
+ "path": "Smaoffset_hov_roi_chgx_ftr.py",
+ "sha256": "ab5862ed96d780889021650cea07db83576b84da2fc616b70fbabd6237824822",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "qtpylib.py"
+ ]
+}

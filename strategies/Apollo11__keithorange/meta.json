@@ -1,0 +1,17 @@
+{
+ "name": "Apollo11",
+ "file": "Apollo11.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Apollo11.py",
+ "sha256": "dd21ef634e0385ace4d8bed66cbe1609a804ea4d01a110a67c702938b71fa6c3",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

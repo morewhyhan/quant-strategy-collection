@@ -1,0 +1,17 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "freqtrade/strategy/interface.py",
+ "sha256": "1ee7f4bf1a16d00531ec1a2022b93a91f9cb68cac2d28618cd7276fa06221af8",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

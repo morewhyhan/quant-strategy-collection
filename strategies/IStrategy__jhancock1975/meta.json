@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "jhancock1975/ripfreq",
+ "url": "https://github.com/jhancock1975/ripfreq",
+ "commit": "1f52891ed36453c341625f5d9aa738a90e4f0209",
+ "path": "ripfreq/strategy/interface.py",
+ "sha256": "cb1071da6f2f102b0c84dde107c839bd96e1245b270d0d9a9237408badd69fd7",
+ "score": 8,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "ripfreq"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

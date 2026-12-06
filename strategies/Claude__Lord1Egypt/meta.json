@@ -1,0 +1,17 @@
+{
+ "name": "Claude",
+ "file": "Claude.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ynstf_Good-Freqtrade-Strategies/Claude.py",
+ "sha256": "a932d62b32690efdf63a87685364fec96c9a3a96bf0b4669745dc31307e71547",
+ "score": 42,
+ "grade": "A",
+ "params": 11,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

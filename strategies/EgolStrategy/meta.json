@@ -1,0 +1,17 @@
+{
+ "name": "EgolStrategy",
+ "file": "EgolStrategy.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/EgolStrategy.py",
+ "sha256": "d226e16e8d6ac9a06c60cd479207c81fd886f9bad1c3cfb7572e4fc007d2ec4c",
+ "score": 53,
+ "grade": "B",
+ "params": 38,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

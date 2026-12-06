@@ -1,0 +1,17 @@
+{
+ "name": "AdaptiveStrategy",
+ "file": "AdaptiveStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/AdaptiveStrategy.py",
+ "sha256": "4e00d3c0062342abf85d96f4ed7cfb63ddbd19128c44fc2f79b28eb4b885e2f9",
+ "score": 99,
+ "grade": "A",
+ "params": 6,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

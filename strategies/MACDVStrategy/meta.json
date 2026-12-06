@@ -1,0 +1,17 @@
+{
+ "name": "MACDVStrategy",
+ "file": "MACDVStrategy.py",
+ "repo": "thino-dev/Freqtrade_Strategies",
+ "url": "https://github.com/thino-dev/Freqtrade_Strategies",
+ "commit": "87e28f8f32c36dd18f1264eecdbbc3cf2da478b0",
+ "path": "MACDVStrategy.py",
+ "sha256": "d0cc62a167fbe61d6c463d0fe3829175dd75b9a6763ac91752bb58457ace8915",
+ "score": 44,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

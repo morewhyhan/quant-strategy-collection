@@ -1,0 +1,17 @@
+{
+ "name": "EMACrossoverStrategy",
+ "file": "EMACrossoverStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.EMACrossover/EMACrossoverStrategy.py",
+ "sha256": "3c024fb11694517732ea54be71323113e32b472f19ab672bf095c07470ab6746",
+ "score": 44,
+ "grade": "A",
+ "params": 6,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

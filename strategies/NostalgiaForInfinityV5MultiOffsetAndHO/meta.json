@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV5MultiOffsetAndHO",
+ "file": "NostalgiaForInfinityV5MultiOffsetAndHO.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NostalgiaForInfinityV5MultiOffsetAndHO.py",
+ "sha256": "4d81ea333efe82fe33418de882828abaf285d14df7dd029145bab5fea3449cda",
+ "score": 42,
+ "grade": "B",
+ "params": 195,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

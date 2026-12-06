@@ -1,0 +1,17 @@
+{
+ "name": "Hma",
+ "file": "hma.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "hma.py",
+ "sha256": "66a548cbd6cbd2eacec93cb0db5881f4d062f19f194cfa7d9e79cc6b7518cf35",
+ "score": 33,
+ "grade": "B",
+ "params": 2,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

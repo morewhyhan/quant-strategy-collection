@@ -1,0 +1,17 @@
+{
+ "name": "Inverse",
+ "file": "Inverse.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/Inverse.py",
+ "sha256": "c4ff9f2216fa8abfce58d782bdce8e9645489d796f23c255096dbf0a02f7c712",
+ "score": 52,
+ "grade": "B",
+ "params": 5,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

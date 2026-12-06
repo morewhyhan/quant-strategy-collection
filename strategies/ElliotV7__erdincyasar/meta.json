@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV7",
+ "file": "ElliotV7.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/ElliotV7.py",
+ "sha256": "fda3f9be5c73dad206682e7952a8f743edd143cbc1ea5e1205b69c4306bbba31",
+ "score": 40,
+ "grade": "B",
+ "params": 8,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

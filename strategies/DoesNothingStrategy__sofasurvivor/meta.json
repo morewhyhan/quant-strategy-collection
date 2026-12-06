@@ -1,0 +1,17 @@
+{
+ "name": "DoesNothingStrategy",
+ "file": "DoesNothingStrategy.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/berlinguyinca/DoesNothingStrategy.py",
+ "sha256": "8ec83bd94f76e6d67b13ef2d2cb63f5284d8819f576bdf3fe6270335680942be",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

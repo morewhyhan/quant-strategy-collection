@@ -1,0 +1,19 @@
+{
+ "name": "NadarayaWatson",
+ "file": "NadarayaWatson.py",
+ "repo": "devsmitra/trading",
+ "url": "https://github.com/devsmitra/trading",
+ "commit": "09154781b974eee84e6b250adf9ddd9df757aebc",
+ "path": "user_data/strategies/NadarayaWatson.py",
+ "sha256": "45117cb4ab9e046386a336de25a747d93b3148051a45bc3ad7562ea571b2cdb2",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "indicators.py"
+ ]
+}

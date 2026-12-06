@@ -1,0 +1,21 @@
+{
+ "name": "MacheteV8bRallimod",
+ "file": "MacheteV8bRallimod.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "MacheteV8bRallimod.py",
+ "sha256": "d0932f6a1950be47626bae3fb29b3a18b407de99b160597064a990f85eb0cbc5",
+ "score": 35,
+ "grade": "C",
+ "params": 33,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

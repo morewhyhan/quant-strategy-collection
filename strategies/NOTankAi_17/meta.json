@@ -1,0 +1,17 @@
+{
+ "name": "NOTankAi_17",
+ "file": "NoTankAi_17.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "NoTankAi_17.py",
+ "sha256": "9683d4e56a4383fa3a9905c4da183a791a337afd932e0d4cd1cf448368827058",
+ "score": 47,
+ "grade": "A",
+ "params": 8,
+ "indicators": 11,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

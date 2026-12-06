@@ -1,0 +1,17 @@
+{
+ "name": "Diamond",
+ "file": "Diamond.py",
+ "repo": "butmocks/react2",
+ "url": "https://github.com/butmocks/react2",
+ "commit": "50de6ce0b79195810f0a7ff6ee18eb76bc6ac2f6",
+ "path": "Bot/bot9/src/testFiles/Diamond.py",
+ "sha256": "5fa39b9b1b92b19f51e85ba8ecfd9c320c37b923ed69da73f540bb74b2c8d7f4",
+ "score": 36,
+ "grade": "B",
+ "params": 8,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BraleSharedStrategy",
+ "file": "brale_shared_strategy.py",
+ "repo": "RockSecLab/brale-core",
+ "url": "https://github.com/RockSecLab/brale-core",
+ "commit": "fd8d175e562b37e80b10df35b31589b79afc9828",
+ "path": "dockerfile/configs/brale_shared_strategy.py",
+ "sha256": "8f69cc15881ca12def47107a4797f17d2c295fa7dae94bd513e0f0fff711c204",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

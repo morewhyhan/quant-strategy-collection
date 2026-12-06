@@ -1,0 +1,17 @@
+{
+ "name": "MiMoStrategy",
+ "file": "MiMoStrategy.py",
+ "repo": "denny8023/Freqtrade-MiMo-strategy",
+ "url": "https://github.com/denny8023/Freqtrade-MiMo-strategy",
+ "commit": "33003a94881dff3c7adc5a8b016663a1521be8df",
+ "path": "strategies/MiMoStrategy.py",
+ "sha256": "7bd1ec532844378a2fc665b0a37e102ccb088a91379523cc7b9742cfccd85d8a",
+ "score": 67,
+ "grade": "A",
+ "params": 8,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

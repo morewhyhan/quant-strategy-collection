@@ -1,0 +1,17 @@
+{
+ "name": "GodStraNew7",
+ "file": "GodStraNew7.py",
+ "repo": "ntsd/freqtrade-configs",
+ "url": "https://github.com/ntsd/freqtrade-configs",
+ "commit": "2461d67a7b084a650ed9462112ec828b17b13ebd",
+ "path": "legacy/btc/GodStraNew7/GodStraNew7.py",
+ "sha256": "4cef8a6c7382c6d909f353dc75e9d84d664f5a0f4e547f0e6211bf9da0c7da2a",
+ "score": 46,
+ "grade": "B",
+ "params": 24,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

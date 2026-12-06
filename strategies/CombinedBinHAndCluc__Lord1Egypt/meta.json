@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndCluc",
+ "file": "CombinedBinHAndCluc.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/govinda777_bot_freqtrade_strategies/CombinedBinHAndCluc.py",
+ "sha256": "8777bee8d3c554f32456f02ee1110723c4a176827ad4d7a912edd38f6739cb77",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

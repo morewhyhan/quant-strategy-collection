@@ -1,0 +1,17 @@
+{
+ "name": "Seb",
+ "file": "seb.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/seb.py",
+ "sha256": "707fd5c65dd0e6c0c8ccf0f1405ddf770c5b6690ab9d7b39ffc2a6a407070416",
+ "score": 47,
+ "grade": "A",
+ "params": 8,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

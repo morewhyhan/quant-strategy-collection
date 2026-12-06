@@ -1,0 +1,17 @@
+{
+ "name": "pcb20",
+ "file": "pcb20.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "pcb20.py",
+ "sha256": "4219f859195683203681b564b1949c491a16e50705053b77a4a1e16d47868f5b",
+ "score": 40,
+ "grade": "B",
+ "params": 6,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

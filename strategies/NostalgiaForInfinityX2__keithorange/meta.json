@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityX2",
+ "file": "NostalgiaForInfinityX2.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "NostalgiaForInfinityX2.py",
+ "sha256": "8e8a02ce68c004aeb20931fda2b1c9e312549ff8c75a432e581a79896db05549",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

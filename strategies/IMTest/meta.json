@@ -1,0 +1,20 @@
+{
+ "name": "IMTest",
+ "file": "im_test.py",
+ "repo": "raphant/freqtrade-strategies",
+ "url": "https://github.com/raphant/freqtrade-strategies",
+ "commit": "7871b64f7dc45d5a713db8fa834c4f422dec8dda",
+ "path": "user_data/strategies/im_test.py",
+ "sha256": "25a3ed6a58068a0a26a2e8c9ffd0cc7cd47a6318b6923a9a5d6d7e4d4d7479d6",
+ "score": 4,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta",
+  "indicatormix"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

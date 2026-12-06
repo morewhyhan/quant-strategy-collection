@@ -1,0 +1,17 @@
+{
+ "name": "Pmax",
+ "file": "Pmax.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Pmax.py",
+ "sha256": "0d4334112a7d884ccb3d46f071af464f7c414c704402e066d30be8c48aa3f1a1",
+ "score": 13,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

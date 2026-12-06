@@ -1,0 +1,17 @@
+{
+ "name": "Savannah",
+ "file": "Savannah.py",
+ "repo": "obseries/freqtrade-savannah",
+ "url": "https://github.com/obseries/freqtrade-savannah",
+ "commit": "a3362c1e29abc2ca9e3ae432fcceed5e2d85c6b9",
+ "path": "Savannah.py",
+ "sha256": "dc1923ac061a9130241e363623f412baceea2657421097dbee3ae6ca22f9bac1",
+ "score": 47,
+ "grade": "A",
+ "params": 14,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

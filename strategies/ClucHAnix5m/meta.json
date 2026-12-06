@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix5m",
+ "file": "ClucHAnix5m.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ClucHAnix5m.py",
+ "sha256": "e90176a2851d8f49f5d417eee57dbad0edbf869e3bfde70b01d0ab3d8eebdcea",
+ "score": 35,
+ "grade": "C",
+ "params": 47,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

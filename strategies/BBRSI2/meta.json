@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI2",
+ "file": "bbrsi2.py",
+ "repo": "fukit0/trade-bot-freqtrade",
+ "url": "https://github.com/fukit0/trade-bot-freqtrade",
+ "commit": "0e3350b30c151ae3f24a1dcea2bacf13dd229122",
+ "path": "user_data/strategies/bbrsi2.py",
+ "sha256": "58f6a2d72a769ef615f71f0af66d558a1397efd08ab60cabe2625f8e8e60482d",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

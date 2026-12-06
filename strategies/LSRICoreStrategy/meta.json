@@ -1,0 +1,17 @@
+{
+ "name": "LSRICoreStrategy",
+ "file": "LSRICoreStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/LSRICoreStrategy.py",
+ "sha256": "25069310114cc66787fe52d767431f566441566ef8a58c5907bddf65149dc277",
+ "score": 47,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

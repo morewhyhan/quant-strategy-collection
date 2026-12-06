@@ -1,0 +1,23 @@
+{
+ "name": "tsp0chicken",
+ "file": "tsp0chickenV2.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "tsp0chickenV2.py",
+ "sha256": "6fec4530108e87ca4f7e5a7ba593b971999c4f1740888d441b5551713443635d",
+ "score": 36,
+ "grade": "C",
+ "params": 17,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [
+  "finta",
+  "tqdm",
+  "utils"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "tsp0chicken.json"
+ ]
+}

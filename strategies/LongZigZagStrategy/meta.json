@@ -1,0 +1,17 @@
+{
+ "name": "LongZigZagStrategy",
+ "file": "long_zigzag_strategy.py",
+ "repo": "WaritDev/freqtrade-data-driven",
+ "url": "https://github.com/WaritDev/freqtrade-data-driven",
+ "commit": "2c4d5a30dcf71a09c581a72087c5d442974f1df4",
+ "path": "user_data/strategies/long_zigzag_strategy.py",
+ "sha256": "622b092f3eb05bdcaa3779fb344e57ca849ba620c3f571bddf1c9fe80d86b28e",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

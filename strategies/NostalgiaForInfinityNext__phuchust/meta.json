@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityNext_772SLMod.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "NostalgiaForInfinityNext_772SLMod.py",
+ "sha256": "f1f8bea63d8b538c59c8e8a758fd62baf2e2b6471d39cd4e1d4dcc77680715c7",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

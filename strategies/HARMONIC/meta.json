@@ -1,0 +1,23 @@
+{
+ "name": "HARMONIC",
+ "file": "HARMONIC.py",
+ "repo": "djienne/HARMONIC_Freqtrade",
+ "url": "https://github.com/djienne/HARMONIC_Freqtrade",
+ "commit": "0d743389e088be107afe608d8cd56f46dbbc9025",
+ "path": "user_data/strategies/HARMONIC.py",
+ "sha256": "9dbee70fc2c0d9a3baed29ab6f6992b709df7d20c84e0a8ac8ddb32dd51b3228",
+ "score": 35,
+ "grade": "C",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "DATA_MANAGER.py",
+  "HARMONIC.json",
+  "HARMONIC.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "all_entry_strategy_long",
+ "file": "all_entry_strategy_long.py",
+ "repo": "The0ps/stuff",
+ "url": "https://github.com/The0ps/stuff",
+ "commit": "0ec8e855e8c184472c1f4a170f0256cdc2356b9d",
+ "path": "freq/all_entry_strategy_long.py",
+ "sha256": "cf84660e2c45ffa8c9f415a37b0223a3ac9d8d9dd3eaaa02b5a5ed56973c3dae",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

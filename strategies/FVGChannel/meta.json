@@ -1,0 +1,17 @@
+{
+ "name": "FVGChannel",
+ "file": "FVGChannel.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "FVGChannel.py",
+ "sha256": "b911a3b62498db39d5dbe33eb06431dfe8e94383d5319c69fec3c1f97cccf622",
+ "score": 27,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

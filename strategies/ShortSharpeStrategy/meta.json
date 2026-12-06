@@ -1,0 +1,17 @@
+{
+ "name": "ShortSharpeStrategy",
+ "file": "SharpeShort.py",
+ "repo": "wtriantis/freqtrade_user_data",
+ "url": "https://github.com/wtriantis/freqtrade_user_data",
+ "commit": "e9c782a77ca9b6b9beb5869992e388a688f51205",
+ "path": "strategies/SharpeShort.py",
+ "sha256": "59c4b34fa1282ed55fe782f70bf5e5511d184c21e31e7aa0e5d4a5e19a42827c",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

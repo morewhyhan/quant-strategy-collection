@@ -1,0 +1,17 @@
+{
+ "name": "Chained",
+ "file": "Chained.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Chained.py",
+ "sha256": "8a12dc00a307be2d84e7d5f4becbc5feded6b1fa6971e0b20035300e77e73b0f",
+ "score": 26,
+ "grade": "B",
+ "params": 7,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

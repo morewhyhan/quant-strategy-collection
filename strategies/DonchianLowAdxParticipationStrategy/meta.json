@@ -1,0 +1,17 @@
+{
+ "name": "DonchianLowAdxParticipationStrategy",
+ "file": "DonchianLowAdxParticipationStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/DonchianLowAdxParticipationStrategy.py",
+ "sha256": "1a07b85d5281bca405490ad69ac72bca398dbecf82b84f0aae982c7bd1aad39b",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

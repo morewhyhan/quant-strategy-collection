@@ -1,0 +1,17 @@
+{
+ "name": "IchiY",
+ "file": "ichiy.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/ichiy.py",
+ "sha256": "61f1ab9db64a45af24169a9a7235941d7bb23e34d18fa8e13c5efb884dba52e1",
+ "score": 37,
+ "grade": "A",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

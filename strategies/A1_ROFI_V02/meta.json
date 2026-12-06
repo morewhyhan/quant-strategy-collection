@@ -1,0 +1,17 @@
+{
+ "name": "A1_ROFI_V02",
+ "file": "A1_ROFI_V02.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/A1_ROFI_V02.py",
+ "sha256": "2bae41908a230b4118c45ab2147e46fcc62ae69de66c9eb73a138652ade1bcda",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

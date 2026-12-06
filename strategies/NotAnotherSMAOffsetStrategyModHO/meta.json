@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffsetStrategyModHO",
+ "file": "NotAnotherSMAOffsetStrategyModHO.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/NotAnotherSMAOffsetStrategyModHO.py",
+ "sha256": "66d10481ad755beb8fb256da3ba981e613442083b549858cf2127036003b90c8",
+ "score": 50,
+ "grade": "B",
+ "params": 8,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

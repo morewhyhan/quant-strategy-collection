@@ -1,0 +1,17 @@
+{
+ "name": "OsirisOmegaStrategy",
+ "file": "OsirisOmegaStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisOmegaStrategy.py",
+ "sha256": "b3e0eea0d85172f1f20bb6e24252a5fbb629eec8793d28d58e555eb6cdf9de68",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

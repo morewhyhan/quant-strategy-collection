@@ -1,0 +1,17 @@
+{
+ "name": "YoyoActionStrategy",
+ "file": "yoyo_action_strategy.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "yoyo_action_strategy.py",
+ "sha256": "ffe1724a81be351a7b3238e63561e05cf90c4abb96748a7fca4e7a83c9bad3a8",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

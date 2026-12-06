@@ -1,0 +1,17 @@
+{
+ "name": "InitialStrategy",
+ "file": "InitialStrategy.py",
+ "repo": "robert-bogan/freqtrade-bot",
+ "url": "https://github.com/robert-bogan/freqtrade-bot",
+ "commit": "6c9846df19615ebdfde249895254c7b70dbe9feb",
+ "path": "strategies/InitialStrategy.py",
+ "sha256": "fdbfff127e23d53c7307d6fd65e842bd353a0ccde9fb0d6c82b4d8360c541f6b",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

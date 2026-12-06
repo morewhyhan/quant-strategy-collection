@@ -1,0 +1,17 @@
+{
+ "name": "MyNewStrategy",
+ "file": "MyNewStrategy.py",
+ "repo": "DutchCryptoDad/FreqtradeMultibot",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeMultibot",
+ "commit": "ec143280ed2dc95115170bbc61bb5f2da5fe7272",
+ "path": "strategies/MyNewStrategy.py",
+ "sha256": "605f3ee6d21aff9b6604a7e305c78bd466e25adad3e5b4441cab2961c1dfc372",
+ "score": 31,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

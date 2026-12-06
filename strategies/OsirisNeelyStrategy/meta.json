@@ -1,0 +1,19 @@
+{
+ "name": "OsirisNeelyStrategy",
+ "file": "OsirisNeelyStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisNeelyStrategy.py",
+ "sha256": "633d5bf85d63b9a8d80aef21a4809923de257a9e6f61575048deabc458057acb",
+ "score": 54,
+ "grade": "A",
+ "params": 12,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "neely_engine.py"
+ ]
+}

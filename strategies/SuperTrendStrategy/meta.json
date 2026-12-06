@@ -1,0 +1,19 @@
+{
+ "name": "SuperTrendStrategy",
+ "file": "supertrend_strategy.py",
+ "repo": "ChinaWallace/transaction_push",
+ "url": "https://github.com/ChinaWallace/transaction_push",
+ "commit": "6359782699e4f4eee4f24a1857aafb145e13ee6d",
+ "path": "app/strategies/supertrend_strategy.py",
+ "sha256": "45afba434c33ab125299b080f7101d5092763b4058ff50969f1471220171fc53",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "app"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

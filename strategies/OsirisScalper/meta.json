@@ -1,0 +1,20 @@
+{
+ "name": "OsirisScalper",
+ "file": "OsirisScalper.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisScalper.py",
+ "sha256": "aea3018141761a6b384f4d763b7c803854b4d4f48b97789c3878cb9327f71f72",
+ "score": 47,
+ "grade": "A",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "OsirisScalper.json",
+  "OsirisScalper.json"
+ ]
+}

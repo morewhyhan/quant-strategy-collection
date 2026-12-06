@@ -1,0 +1,20 @@
+{
+ "name": "GodStra",
+ "file": "GodStra.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "godstra-Azizi/GodStra.py",
+ "sha256": "a304978290bb51095d6022657e64ebdb886068335ed16c45788d0f8f5a5cb762",
+ "score": 45,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "GodStra.json",
+  "GodStra.json"
+ ]
+}

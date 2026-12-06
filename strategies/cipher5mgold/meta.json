@@ -1,0 +1,17 @@
+{
+ "name": "cipher5mgold",
+ "file": "cipher5mwgold.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/cipher5mwgold.py",
+ "sha256": "bdebe1628e80944677965f104ebb3d808cf00976af7a15e010d97d464bc2e788",
+ "score": 53,
+ "grade": "B",
+ "params": 29,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

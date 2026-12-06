@@ -1,0 +1,17 @@
+{
+ "name": "SMAIP3v2",
+ "file": "SMAIP3v2.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/SMAIP3v2.py",
+ "sha256": "0817ed90c97b04f2786c1c3100d61c933599f32916b44f3d0f8adfca62eb0665",
+ "score": 43,
+ "grade": "B",
+ "params": 8,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

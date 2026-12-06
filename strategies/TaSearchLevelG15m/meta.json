@@ -1,0 +1,17 @@
+{
+ "name": "TaSearchLevelG15m",
+ "file": "TaSearchLevelG15m.py",
+ "repo": "ivanproskuryakov/ta-search",
+ "url": "https://github.com/ivanproskuryakov/ta-search",
+ "commit": "5907efcc808ee76b6fa0486bb6008d000884c7cb",
+ "path": "user_data/strategies/TaSearchLevelG15m.py",
+ "sha256": "6792c9aa1356dfa47215f47311bad3ba0c14a8d837a9df5ade42ffa9c663468a",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

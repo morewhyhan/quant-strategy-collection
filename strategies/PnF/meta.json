@@ -1,0 +1,19 @@
+{
+ "name": "PnF",
+ "file": "PnF (copy).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "PnF (copy).py",
+ "sha256": "a22d52241d5ddc42d5c739b8e91fbd45331aecac21c7fb74031077a610d95bd3",
+ "score": 33,
+ "grade": "A",
+ "params": 8,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "PnF (copy).json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "AlexStrategyFinalV9",
+ "file": "AlexStrategyFinalV90.py",
+ "repo": "14790897/my-strategies",
+ "url": "https://github.com/14790897/my-strategies",
+ "commit": "02d3466caba339cc3fa5e603feac7fc613b9a96b",
+ "path": "LSTM/AlexStrategyFinalV90.py",
+ "sha256": "2c5d067757acaea33b21c85b31efd8cd290fc760e83f77ef2eb64cdfb4f43649",
+ "score": 57,
+ "grade": "A",
+ "params": 11,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

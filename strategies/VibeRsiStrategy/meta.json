@@ -1,0 +1,17 @@
+{
+ "name": "VibeRsiStrategy",
+ "file": "VibeRsiStrategy.py",
+ "repo": "CattonNyan/freqtrade-vibe-strategies",
+ "url": "https://github.com/CattonNyan/freqtrade-vibe-strategies",
+ "commit": "8aefdc36d4982a290d849edf9283d849f7900d36",
+ "path": "strategies/VibeRsiStrategy.py",
+ "sha256": "9c51410ea70f69bcf1ff91cd23c858e68f4785c3d85f5ef508fde585dd8e942c",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

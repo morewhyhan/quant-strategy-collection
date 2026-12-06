@@ -1,0 +1,19 @@
+{
+ "name": "RLAgentStrategy",
+ "file": "RLAgentStrategy.py",
+ "repo": "jerome-benoit/freqai-strategies",
+ "url": "https://github.com/jerome-benoit/freqai-strategies",
+ "commit": "1a61d5802466a302b23f2143cbeccd1d34be0a66",
+ "path": "ReforceXY/user_data/strategies/RLAgentStrategy.py",
+ "sha256": "17a8f4a58f98bb94e278e4e580863dc6bee222143b192df054f204cf1e39526b",
+ "score": 22,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "BacktestIdentity.py"
+ ]
+}

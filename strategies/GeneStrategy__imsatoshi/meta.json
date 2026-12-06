@@ -1,0 +1,17 @@
+{
+ "name": "GeneStrategy",
+ "file": "GeneStrategy.py",
+ "repo": "imsatoshi/GeneTrader",
+ "url": "https://github.com/imsatoshi/GeneTrader",
+ "commit": "20053ba673a58976d5f5ab05cb2ec09018cbfd96",
+ "path": "strategies/GeneStrategy.py",
+ "sha256": "a22221e0c3277b21cf590699dff1262d7d2e4fd2af6e08262c4a818ede808ffb",
+ "score": 54,
+ "grade": "A",
+ "params": 45,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "AIEnhancedStrategy",
+ "file": "strategy.py",
+ "repo": "mfzhang/20251011-btc-trading-system",
+ "url": "https://github.com/mfzhang/20251011-btc-trading-system",
+ "commit": "371ed29466e806de81c3440056d632007cf294d2",
+ "path": "services/freqtrade-integration/strategy.py",
+ "sha256": "5a257a855d33c5387ce3559db4308fbc9c490ff180b09e9384e477a60c09c56d",
+ "score": 63,
+ "grade": "A",
+ "params": 4,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

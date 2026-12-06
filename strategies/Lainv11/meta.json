@@ -1,0 +1,19 @@
+{
+ "name": "Lainv11",
+ "file": "lainv11.py",
+ "repo": "xlciela/lain",
+ "url": "https://github.com/xlciela/lain",
+ "commit": "b8bd12f678bb3232899c9bb978b78f99ccd996c5",
+ "path": "lainv11.py",
+ "sha256": "07bf2d2c78603bf38979367acb7cb2141f0cf06e15660e3344eb12df1454436e",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [
+  "tools"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

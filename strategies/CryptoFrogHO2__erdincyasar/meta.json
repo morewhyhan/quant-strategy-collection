@@ -1,0 +1,21 @@
+{
+ "name": "CryptoFrogHO2",
+ "file": "CryptoFrogHO2.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/CryptoFrogHO2.py",
+ "sha256": "9ddc1045f8ce69a3f63b2ecc5a8ed4aafb9ad69fb8810bcb6311ae81a0d4f2bd",
+ "score": 35,
+ "grade": "C",
+ "params": 8,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

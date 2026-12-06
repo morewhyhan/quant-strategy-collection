@@ -1,0 +1,17 @@
+{
+ "name": "YOLO",
+ "file": "YOLO.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "YOLO.py",
+ "sha256": "b822711c4fee44f2fe1f1768d0d1f7583d29e263250caa357917a028a0ca83ee",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

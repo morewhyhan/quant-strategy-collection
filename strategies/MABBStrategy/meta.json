@@ -1,0 +1,19 @@
+{
+ "name": "MABBStrategy",
+ "file": "MABBStrategy.py",
+ "repo": "adrmarabuco/projeto-deeplearning-2024.2",
+ "url": "https://github.com/adrmarabuco/projeto-deeplearning-2024.2",
+ "commit": "2b4761b9d4885a6657cf73da8ca5c3a62e892e2a",
+ "path": "lab/user_data/strategies/MABBStrategy.py",
+ "sha256": "ec9ccf906491d471ac7a00fb4634c0ae9de9bab210a97e3175589cdef857e39d",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [
+  "mlflow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

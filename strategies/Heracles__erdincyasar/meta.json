@@ -1,0 +1,17 @@
+{
+ "name": "Heracles",
+ "file": "Heracles.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "Heracles.py",
+ "sha256": "803f505f4eceb3e0306a2f8fa0fd4f0107c7677af926a3f6420244a81dd15923",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv5_mod3",
+ "file": "NASOSv5_mod3.py",
+ "repo": "14790897/freqtrade-strategy",
+ "url": "https://github.com/14790897/freqtrade-strategy",
+ "commit": "bf005c99c0b823d2a9dff8eba0561f150c4b8bf6",
+ "path": "user_data/strategies/originale/NASOSv5_mod3.py",
+ "sha256": "2e944a248cfa6e651c63b2209cdf1f04d6f453cbf98bbfda3f42f5fb6dd4760d",
+ "score": 63,
+ "grade": "A",
+ "params": 18,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

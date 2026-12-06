@@ -1,0 +1,17 @@
+{
+ "name": "CciMeanReversionStrategy",
+ "file": "CciMeanReversionStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/CciMeanReversionStrategy.py",
+ "sha256": "f9d15acd0c0b2da45fa8ab1c2fd14273e6b0ff35c1c1001348a05cb5337b8c74",
+ "score": 37,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

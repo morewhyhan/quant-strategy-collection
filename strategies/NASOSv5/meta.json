@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv5",
+ "file": "NASOSv5_antipump.py",
+ "repo": "liquidmind313/freqtrade_set",
+ "url": "https://github.com/liquidmind313/freqtrade_set",
+ "commit": "50808881294d46ce19e47e40b81ee9cb335c541b",
+ "path": "antipump/NASOSv5_antipump.py",
+ "sha256": "1969540d566fee84e9699eab8b8d39a93666b15fa2375696aabf025f6aa26763",
+ "score": 53,
+ "grade": "B",
+ "params": 14,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

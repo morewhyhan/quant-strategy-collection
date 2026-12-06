@@ -1,0 +1,19 @@
+{
+ "name": "EmaStrategy",
+ "file": "ema_strategy.py",
+ "repo": "redace85/freq_trader_research",
+ "url": "https://github.com/redace85/freq_trader_research",
+ "commit": "200fcc949aa17d8f6986d3260116438168a2b01b",
+ "path": "user_data/strategies/ema_strategy.py",
+ "sha256": "9d9c4bef2879b74e1f117b94def2b84ec143f0664c43d8e41d0baf34c705a26e",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ema_strategy.json"
+ ]
+}

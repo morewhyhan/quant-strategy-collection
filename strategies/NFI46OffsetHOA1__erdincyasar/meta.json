@@ -1,0 +1,17 @@
+{
+ "name": "NFI46OffsetHOA1",
+ "file": "NFI46OffsetHOA1.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/NFI46OffsetHOA1.py",
+ "sha256": "d0694735b2657d1b6de68bee1f360ed71a0b75bbae3860cb107e78abe0ea20ed",
+ "score": 43,
+ "grade": "B",
+ "params": 279,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

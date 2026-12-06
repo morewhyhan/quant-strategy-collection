@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV4ChangedWithtrailstoploss",
+ "file": "ElliotV4ChangedWithtrailstoploss.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/ElliotV4ChangedWithtrailstoploss.py",
+ "sha256": "12ba33cc404f53643ab3efe4dd0271960bb254076c5b747264eef1ff5c3c5cb6",
+ "score": 46,
+ "grade": "B",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

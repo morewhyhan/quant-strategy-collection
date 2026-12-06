@@ -1,0 +1,17 @@
+{
+ "name": "sm_ema_4h",
+ "file": "sm_ema_4h.py",
+ "repo": "ckelsel/freqtrade_result",
+ "url": "https://github.com/ckelsel/freqtrade_result",
+ "commit": "702af048775c9805e2b60d50833cee9b0921b4ca",
+ "path": "strategies/sm_ema_4h.py",
+ "sha256": "c9a3b7348d83a09d1a5f7ee0ec16f5eff1278f43a79d9ec87b02a47021d976d4",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

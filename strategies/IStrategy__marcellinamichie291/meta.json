@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/strategy/interface.py",
+ "sha256": "a337c8209061c04f5b310f42f12c11a3f95d7e313e10d99abeb7b5d6effa7313",
+ "score": 48,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "arrow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

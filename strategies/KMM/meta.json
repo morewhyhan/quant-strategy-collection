@@ -1,0 +1,19 @@
+{
+ "name": "KMM",
+ "file": "KMM.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "KMM.py",
+ "sha256": "bd4c88c6f6684c367b7bbd9aff6af7000628162ac69d576d42afb991b042b3bb",
+ "score": 25,
+ "grade": "C",
+ "params": 17,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "openai"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

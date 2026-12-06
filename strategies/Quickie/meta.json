@@ -1,0 +1,17 @@
+{
+ "name": "Quickie",
+ "file": "Quickie.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/Quickie.py",
+ "sha256": "79be21c3eea3f5f0e7c3cb3b449ec1691949e286462715afe6e79f69f036f14d",
+ "score": 45,
+ "grade": "B",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

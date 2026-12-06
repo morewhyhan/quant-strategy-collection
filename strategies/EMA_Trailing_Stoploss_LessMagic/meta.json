@@ -1,0 +1,17 @@
+{
+ "name": "EMA_Trailing_Stoploss_LessMagic",
+ "file": "EMA_Trailing_Stoploss_LessMagic.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "brookmiles/EMA_Trailing_Stoploss_LessMagic.py",
+ "sha256": "06f0be19a68f0dcac36b1630341aba4b0edd9ec9840077f47450d5da4ff326e0",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

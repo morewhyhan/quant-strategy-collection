@@ -1,0 +1,17 @@
+{
+ "name": "A9AV",
+ "file": "A9AV.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "A9AV.py",
+ "sha256": "45ae572a01f4b214ed484f3371cde66b7ee3bb78f0521fbd457799a60a4c6970",
+ "score": 15,
+ "grade": "B",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

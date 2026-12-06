@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL3",
+ "file": "MultiMA_TSL.py",
+ "repo": "stash86/MultiMA_TSL",
+ "url": "https://github.com/stash86/MultiMA_TSL",
+ "commit": "07265bb3707e1a75526c84a2dc7f910861789b5f",
+ "path": "user_data/strategies/MultiMA_TSL.py",
+ "sha256": "3e59f865d124ac30f0dd616e6bc9814613790ca3e66b994e6911842b3b338375",
+ "score": 73,
+ "grade": "B",
+ "params": 76,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

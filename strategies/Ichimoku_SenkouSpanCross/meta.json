@@ -1,0 +1,17 @@
+{
+ "name": "Ichimoku_SenkouSpanCross",
+ "file": "Ichimoku_SenkouSpanCross.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Ichimoku_SenkouSpanCross.py",
+ "sha256": "0e5b58cf8b15b9701fc63eb538fd5b1b2bf4724fd52df4671980583b89f008ef",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

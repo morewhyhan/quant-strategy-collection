@@ -1,0 +1,19 @@
+{
+ "name": "NFINextMultiOffsetAndHO",
+ "file": "NFINextMultiOffsetAndHO.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NFINextMultiOffsetAndHO.py",
+ "sha256": "98a7df056a940be5f54e2eb70bb4b5987c3867e72fc5226f5758301155f101a5",
+ "score": 35,
+ "grade": "C",
+ "params": 983,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

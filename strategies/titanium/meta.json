@@ -1,0 +1,17 @@
+{
+ "name": "titanium",
+ "file": "titanium.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ken2190_freqtrade-strategies-4/titanium.py",
+ "sha256": "ad1579edcc025c53e9eb998e4ebe1430586f1aaad835db6e9707086eb4123dd0",
+ "score": 33,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

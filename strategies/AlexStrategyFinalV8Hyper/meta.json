@@ -1,0 +1,20 @@
+{
+ "name": "AlexStrategyFinalV8Hyper",
+ "file": "AlexStrategyFinalV8Hyper.py",
+ "repo": "slcsolutions/freqailstm",
+ "url": "https://github.com/slcsolutions/freqailstm",
+ "commit": "deb332f7df858e6a8d0d202f31f288d6e5149109",
+ "path": "V8/1HOUR/AlexStrategyFinalV8Hyper.py",
+ "sha256": "349a0073f3ebb8fbce3be248266e2dcfbd49314e079ae2e30a5facd5cf94ac03",
+ "score": 57,
+ "grade": "A",
+ "params": 11,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "AlexStrategyFinalV8Hyper.json",
+  "AlexStrategyFinalV8Hyper.json"
+ ]
+}

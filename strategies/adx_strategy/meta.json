@@ -1,0 +1,17 @@
+{
+ "name": "adx_strategy",
+ "file": "adx_strategy.py",
+ "repo": "TreborNamor/freqtrade_strategies",
+ "url": "https://github.com/TreborNamor/freqtrade_strategies",
+ "commit": "e37dfa5147823eecb338d7337ce21f665f69cb76",
+ "path": "strategies/adx_strategy.py",
+ "sha256": "a5d8ad0f00ef591a8bf87ceb70a05c0c6863c3470cfadb212a0bd6b2484fb4b5",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

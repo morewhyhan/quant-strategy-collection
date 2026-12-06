@@ -1,0 +1,17 @@
+{
+ "name": "demo",
+ "file": "demo.py",
+ "repo": "itbaduc/ft_strategy",
+ "url": "https://github.com/itbaduc/ft_strategy",
+ "commit": "6bd8b12c69e4eb6a14904fe490a82104c2452bfd",
+ "path": "core/user_data/strategies/demo.py",
+ "sha256": "a1c1df00ebeef711db8a553fadad4b811b6962cae65441146a6b2f58bda65972",
+ "score": 71,
+ "grade": "A",
+ "params": 2,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

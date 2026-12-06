@@ -1,0 +1,19 @@
+{
+ "name": "BollingerSqueeze",
+ "file": "BollingerSqueeze.py",
+ "repo": "riddo9906/niblit-lean-algos",
+ "url": "https://github.com/riddo9906/niblit-lean-algos",
+ "commit": "cc56727dcebe73a7a6bded3590e5c5e1e5669e97",
+ "path": "freqtrade_strategies/BollingerSqueeze.py",
+ "sha256": "7557c3571f1df9a4e6462db59a4bbea3418dca78e11e1fd42251080365151758",
+ "score": 45,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NiblitSignalMixin.py"
+ ]
+}

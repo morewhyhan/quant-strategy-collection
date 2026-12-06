@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNextGen_TSL",
+ "file": "NostalgiaForInfinityNextGen_TSL.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "NostalgiaForInfinityNextGen_TSL.py",
+ "sha256": "1bcc3ea2ffe92c5e22f8e10ce12e0f8e42d2a9cdc450b121322a7db1e85877d3",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "M3VolBreakout",
+ "file": "M3VolBreakout.py",
+ "repo": "t734070824/m3_freqtrade_deepseek_crypto_top",
+ "url": "https://github.com/t734070824/m3_freqtrade_deepseek_crypto_top",
+ "commit": "0c00da515496df0e4ac7a6ac494e8eb146ac0502",
+ "path": "freqtrade/user_data/strategies/M3VolBreakout.py",
+ "sha256": "a1305ff4e3b8c4395878ca8cffeb585aaf5765272f64cd902ffefc04c7653f0c",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

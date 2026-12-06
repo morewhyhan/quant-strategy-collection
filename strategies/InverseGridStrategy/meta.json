@@ -1,0 +1,17 @@
+{
+ "name": "InverseGridStrategy",
+ "file": "InverseGridStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/InverseGridStrategy.py",
+ "sha256": "dd3f7e6277f33dceb8df9aee8c3047fb4f7443b8cd78516ace6086f1aae34693",
+ "score": 89,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

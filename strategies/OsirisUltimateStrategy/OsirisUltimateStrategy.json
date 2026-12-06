@@ -1,0 +1,62 @@
+{
+  "strategy_name": "OsirisUltimateStrategy",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "buy_adx_min": 23,
+      "buy_cci_min": -127,
+      "buy_cvd_periods": 2,
+      "buy_efficiency_min": 0.19,
+      "buy_effort_result_min": 2.0,
+      "buy_ema_ribbon_min": 3,
+      "buy_fib_zone_pct": 0.59,
+      "buy_mfi_min": 38,
+      "buy_mtf_rsi_15m_min": 34,
+      "buy_mtf_trend_aligned": false,
+      "buy_pressure_min": 0.64,
+      "buy_rsi_max": 54,
+      "buy_rsi_min": 26,
+      "buy_rvol_min": 1.9,
+      "buy_score_threshold": 20,
+      "buy_spring_lookback": 23,
+      "buy_stochrsi_max": 22,
+      "buy_use_regime_filter": true,
+      "buy_vol_ratio_max": 2.0
+    },
+    "sell": {
+      "sell_adx_weakening": true,
+      "sell_cci_max": 140,
+      "sell_cmf_threshold": -0.06,
+      "sell_divergence_weight": true,
+      "sell_efficiency_min": 0.34,
+      "sell_elliott_extended": true,
+      "sell_exhaustion_rvol": 3.9,
+      "sell_macd_hist_neg": false,
+      "sell_pressure_max": 0.26,
+      "sell_regime_filter": false,
+      "sell_rsi_max": 85,
+      "sell_score_threshold": 17,
+      "sell_stochrsi_min": 94,
+      "sell_wyckoff_utad": true
+    },
+    "roi": {
+      "0": 0.174,
+      "40": 0.066,
+      "91": 0.013,
+      "201": 0
+    },
+    "stoploss": {
+      "stoploss": -0.043
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.237,
+      "trailing_stop_positive_offset": 0.294,
+      "trailing_only_offset_is_reached": true
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-18 20:13:00.599352+00:00"
+}

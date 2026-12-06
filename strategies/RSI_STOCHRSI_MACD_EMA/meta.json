@@ -1,0 +1,17 @@
+{
+ "name": "RSI_STOCHRSI_MACD_EMA",
+ "file": "rsi_stochrsi_macd_ema.py",
+ "repo": "Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "url": "https://github.com/Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "commit": "8b8fa1778691cf758f2a00c655b378d74abfb792",
+ "path": "strategies/rsi_stochrsi_macd_ema.py",
+ "sha256": "b8362b4f21c1a6793f466239e40c4adcdaba1764a95cd58a2af7ca9f04f07f45",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

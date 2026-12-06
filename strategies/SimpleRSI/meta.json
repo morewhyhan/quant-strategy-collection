@@ -1,0 +1,20 @@
+{
+ "name": "SimpleRSI",
+ "file": "SimpleRSI.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/SIMPLE_RSI/user_data/strategies/SimpleRSI.py",
+ "sha256": "3b19561961f765d54661db9867c49ca486c8ab61a502aa826987524db8386080",
+ "score": 37,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SimpleRSI.json",
+  "SimpleRSI.json"
+ ]
+}

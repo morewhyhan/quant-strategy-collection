@@ -1,0 +1,19 @@
+{
+ "name": "Lainx39",
+ "file": "lain39.py",
+ "repo": "xlciela/lain",
+ "url": "https://github.com/xlciela/lain",
+ "commit": "b8bd12f678bb3232899c9bb978b78f99ccd996c5",
+ "path": "lain39.py",
+ "sha256": "88d315f2da54bd40ade34df0bf4749bb09f5c253746393e5695ef5a3de7e5661",
+ "score": 22,
+ "grade": "C",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [
+  "utils"
+ ],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

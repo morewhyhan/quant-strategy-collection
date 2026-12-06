@@ -1,0 +1,17 @@
+{
+ "name": "FixedRiskRewardLoss",
+ "file": "FixedRiskRewardLoss.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/FixedRiskRewardLoss.py",
+ "sha256": "338fc39a8f236d0ddb79c0f7e6a1f593be721bdb2a598815347e0883cc7696fc",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

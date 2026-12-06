@@ -1,0 +1,20 @@
+{
+ "name": "SagesGym2",
+ "file": "my_gym2.py",
+ "repo": "raphant/cnn_gaf",
+ "url": "https://github.com/raphant/cnn_gaf",
+ "commit": "48f9feb397d24ae948df25ba84646acd901546b5",
+ "path": "user_data/strategies/my_gym2.py",
+ "sha256": "e8abca4ef1ad7ec34b2460fbce75fdc91ee09a81f486e38c30695182b57bf07e",
+ "score": 17,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "lazyft",
+  "stable_baselines3"
+ ],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

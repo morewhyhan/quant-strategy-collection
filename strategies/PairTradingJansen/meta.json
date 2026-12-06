@@ -1,0 +1,19 @@
+{
+ "name": "PairTradingJansen",
+ "file": "PairTradingJansen.py",
+ "repo": "djienne/Pair_Trading_Jansen",
+ "url": "https://github.com/djienne/Pair_Trading_Jansen",
+ "commit": "a76363a7bb21fb24cd53180766a1af8a13898104",
+ "path": "freqtrade_live/user_data/strategies/PairTradingJansen.py",
+ "sha256": "38cb42951f2a87d887a0270c399e1dc79646fb53b0bb73882a6461477e15f796",
+ "score": 49,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "jansen_signals.py"
+ ]
+}

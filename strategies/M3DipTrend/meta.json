@@ -1,0 +1,17 @@
+{
+ "name": "M3DipTrend",
+ "file": "M3DipTrend.py",
+ "repo": "t734070824/m3_freqtrade_deepseek_crypto_top",
+ "url": "https://github.com/t734070824/m3_freqtrade_deepseek_crypto_top",
+ "commit": "0c00da515496df0e4ac7a6ac494e8eb146ac0502",
+ "path": "freqtrade/user_data/strategies/M3DipTrend.py",
+ "sha256": "0dc5a909bf81436ed0f4f746646b7e16672cacf1ff1edcafa6d183524376ae45",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

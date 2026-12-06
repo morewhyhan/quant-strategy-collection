@@ -1,0 +1,17 @@
+{
+ "name": "TemplateStrategy",
+ "file": "TemplateStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.TemplateStrategy/TemplateStrategy.py",
+ "sha256": "f21f0f35ae8ae969e90491946c3fd2d1d9a30dbe1665c2b6688cccab18f3fb37",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

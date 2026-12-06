@@ -1,0 +1,17 @@
+{
+ "name": "Obelisk_Ichimoku_ZEMA_v1",
+ "file": "Obelisk_Ichimoku_ZEMA_v1.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "Obelisk_Ichimoku_ZEMA_v1.py",
+ "sha256": "131cc15142846d675715ed04f091cdf34a556f41872cdfd54d73b709f597d756",
+ "score": 33,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,21 @@
+{
+ "name": "QuickAdapterV3",
+ "file": "QuickAdapterV3.py",
+ "repo": "jerome-benoit/freqai-strategies",
+ "url": "https://github.com/jerome-benoit/freqai-strategies",
+ "commit": "1a61d5802466a302b23f2143cbeccd1d34be0a66",
+ "path": "quickadapter/user_data/strategies/QuickAdapterV3.py",
+ "sha256": "3f079e6670909596c999b91badafe33aef62671f6df668744d8f8aeb639cf084",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "BacktestIdentity.py",
+  "LabelTransformer.py",
+  "Utils.py"
+ ]
+}

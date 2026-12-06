@@ -1,0 +1,17 @@
+{
+ "name": "C05EmaFlip4h",
+ "file": "C05EmaFlip4h.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/aplicy-com_guarded-trader/C05EmaFlip4h.py",
+ "sha256": "4e2e6a2acc4c7c4efd33acda84a00001ded937fe6dea711bda1f9ec7e7aa3814",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

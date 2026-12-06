@@ -1,0 +1,17 @@
+{
+ "name": "HPStrategy",
+ "file": "HPStrategy.py",
+ "repo": "picasso999/HighProfitStrategy",
+ "url": "https://github.com/picasso999/HighProfitStrategy",
+ "commit": "807b699503bbf9f223450d38f1b1134fba600b48",
+ "path": "user_data/strategies/HPStrategy.py",
+ "sha256": "21a0fa3cf04ad59656ec444871f49e70425c191c78eeab859f41bfc11847733e",
+ "score": 53,
+ "grade": "B",
+ "params": 17,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

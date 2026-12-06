@@ -1,0 +1,17 @@
+{
+ "name": "FReinforcedStrategy",
+ "file": "FReinforcedStrategy.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/futures/FReinforcedStrategy.py",
+ "sha256": "4148d3d2d736a454a470649646a59b77a62f7d4ccb7f7bc6d2ecc5ad0ec01152",
+ "score": 56,
+ "grade": "A",
+ "params": 5,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

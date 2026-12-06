@@ -1,0 +1,17 @@
+{
+ "name": "XebTradeStrat",
+ "file": "XebTradeStrat.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/XebTradeStrat.py",
+ "sha256": "d16d01f8784429684928677557be003cae4d0dd0861e9e22c36f7fbda440b90f",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

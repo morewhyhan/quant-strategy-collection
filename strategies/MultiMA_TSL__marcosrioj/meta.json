@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL",
+ "file": "MultiMA_TSL.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-stuff/MultiMA_TSL.py",
+ "sha256": "416cad96198852bf2ca9a6bb88564b7869377508f53488332d9b21f73b736fbe",
+ "score": 33,
+ "grade": "B",
+ "params": 26,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

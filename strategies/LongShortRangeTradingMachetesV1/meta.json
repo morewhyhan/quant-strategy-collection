@@ -1,0 +1,19 @@
+{
+ "name": "LongShortRangeTradingMachetesV1",
+ "file": "LongShortRangeTradingMachetesV1-1.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "LongShortRangeTradingMachetesV1-1.py",
+ "sha256": "33f0c77297f307e7dc7d88b6ffcdd07939c5812852fad7ec9fb3909fc6f0ccc1",
+ "score": 34,
+ "grade": "C",
+ "params": 12,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

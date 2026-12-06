@@ -1,0 +1,17 @@
+{
+ "name": "MultiMa",
+ "file": "multima.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "multima.py",
+ "sha256": "9bf075d728965474470a8925cb05c871b233f26669a50a3b9b4eb6b4c912b624",
+ "score": 29,
+ "grade": "B",
+ "params": 6,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

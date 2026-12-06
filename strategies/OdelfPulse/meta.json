@@ -1,0 +1,17 @@
+{
+ "name": "OdelfPulse",
+ "file": "OdelfPulse.py",
+ "repo": "Odelf18/odelf-bot",
+ "url": "https://github.com/Odelf18/odelf-bot",
+ "commit": "05e911c6aa77246843f84cc3f411a8d6743ef089",
+ "path": "bot/user_data/strategies/OdelfPulse.py",
+ "sha256": "d6a6d4a8c6a8e16726a8a74a2a2d4930242ae580bac0817f14b58228367bd831",
+ "score": 54,
+ "grade": "A",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

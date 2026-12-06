@@ -1,0 +1,17 @@
+{
+ "name": "HilbertSineWave",
+ "file": "HilbertSineWave.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "HilbertSineWave.py",
+ "sha256": "3567884529d95cbb3a9bc51bc320a8c9da2e6c8b59e3e05fe21628932e40285e",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

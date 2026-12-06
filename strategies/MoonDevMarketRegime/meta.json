@@ -1,0 +1,19 @@
+{
+ "name": "MoonDevMarketRegime",
+ "file": "MoonDevMarketRegime.py",
+ "repo": "mfaupel95/OmniMAKS",
+ "url": "https://github.com/mfaupel95/OmniMAKS",
+ "commit": "fac1f32dfa77c8bbb3d1f10709591aa1ddafe4fe",
+ "path": "Agenten/Handel/freqtrade/user_data/strategies/MoonDevMarketRegime.py",
+ "sha256": "e8c3715558058c4a3abfb24e1f500af0d4ea4bb6acb096bcc159a981bcd6f4c7",
+ "score": 47,
+ "grade": "A",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "moondev_basis.py"
+ ]
+}

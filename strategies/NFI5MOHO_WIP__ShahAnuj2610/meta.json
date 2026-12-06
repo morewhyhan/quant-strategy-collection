@@ -1,0 +1,20 @@
+{
+ "name": "NFI5MOHO_WIP",
+ "file": "NFI5MOHO_WIP.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/NFI5MOHO_WIP.py",
+ "sha256": "67ea3efff755a154e94f052b06aba3bc8d7715ec344b6145a6ff97002448de51",
+ "score": 52,
+ "grade": "B",
+ "params": 195,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NFI5MOHO_WIP.json",
+  "NFI5MOHO_WIP.json"
+ ]
+}

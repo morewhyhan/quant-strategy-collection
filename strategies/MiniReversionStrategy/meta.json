@@ -1,0 +1,17 @@
+{
+ "name": "MiniReversionStrategy",
+ "file": "mini_reversion_strategy.py",
+ "repo": "Cxleb001/avax-agentic-wealth-copilot",
+ "url": "https://github.com/Cxleb001/avax-agentic-wealth-copilot",
+ "commit": "c8fec1e10948066e33497636736684ab1bffa180",
+ "path": "user_data/strategies/mini_reversion_strategy.py",
+ "sha256": "55ebe0eac7e462a506c6a5b0e5609e66477eb5e086455bb9fdfba812e2ace9ec",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "PriceFlowCrossVenueResearchBase",
+ "file": "PriceFlowCrossVenueResearchStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/PriceFlowCrossVenueResearchStrategy.py",
+ "sha256": "3519000b4080621654d7e03e3669083b9b5f22b2cd8b1e7384c0d994533c0899",
+ "score": 31,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "PriceFlowContinuationStrategy.py"
+ ]
+}

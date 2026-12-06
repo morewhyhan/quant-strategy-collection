@@ -1,0 +1,17 @@
+{
+ "name": "AIPoweredScalpingStrategyV1",
+ "file": "ai_powered_scalping_strategy_v1.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "ai_powered_scalping_strategy_v1.py",
+ "sha256": "011be2409159a84e4073b8e822bd8ef8ff43279975571c0cd35f1a99eaee5cba",
+ "score": 41,
+ "grade": "A",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "MACDZeroCrossStrategy",
+ "file": "MACDZeroCrossStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ingpawat_freqtrade-strategy-with-backtest/MACDZeroCrossStrategy.py",
+ "sha256": "654df4ecd636fb17114c6694be1e65ae8b6c99532052f9eab275a73753e105a1",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

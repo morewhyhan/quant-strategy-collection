@@ -1,0 +1,17 @@
+{
+ "name": "Comb_ho4_7_H9",
+ "file": "Comb_ho4_7_H9.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/Comb_ho4_7_H9.py",
+ "sha256": "cea8b12f4a461dcf9d2496dac2c72685b58e2d7a8ea6b360e0f432a3678209fa",
+ "score": 53,
+ "grade": "B",
+ "params": 837,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

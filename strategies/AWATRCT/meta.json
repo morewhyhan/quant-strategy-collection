@@ -1,0 +1,17 @@
+{
+ "name": "AWATRCT",
+ "file": "AWATRCT.py",
+ "repo": "HANSAFUNC/freqtrade_strategies",
+ "url": "https://github.com/HANSAFUNC/freqtrade_strategies",
+ "commit": "db437c7d4f80817b5164f1c5d4b631ec6a93d04d",
+ "path": "strategies/AWATRCT.py",
+ "sha256": "9fbb9417161137c7284c2ecfc3d7683b99b2f7265e26988167b76835f38e8229",
+ "score": 47,
+ "grade": "B",
+ "params": 48,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

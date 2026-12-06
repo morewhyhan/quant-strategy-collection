@@ -1,0 +1,17 @@
+{
+ "name": "Saturn5",
+ "file": "Saturn5.py",
+ "repo": "MunkeyBalls/goddard",
+ "url": "https://github.com/MunkeyBalls/goddard",
+ "commit": "96f37342e9e0863d5c79c3373a292bfb406b6fb8",
+ "path": "Saturn5.py",
+ "sha256": "c1d698190d65d3c0d83772d220ded1e63c2ae9121bddad6975d16c7c0c353471",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

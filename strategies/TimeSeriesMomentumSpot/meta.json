@@ -1,0 +1,17 @@
+{
+ "name": "TimeSeriesMomentumSpot",
+ "file": "TimeSeriesMomentumSpot.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/TimeSeriesMomentumSpot.py",
+ "sha256": "b487fa9f9565d35fed490017e6dc121017006c779de6aee425211aea92576b1d",
+ "score": 53,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

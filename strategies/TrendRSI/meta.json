@@ -1,0 +1,17 @@
+{
+ "name": "TrendRSI",
+ "file": "trend_rsi_strategy.py",
+ "repo": "gyc567/CryptoAggHarmonic",
+ "url": "https://github.com/gyc567/CryptoAggHarmonic",
+ "commit": "b16c6c5cce87bce7ee32c9293b6513ff45beeb12",
+ "path": "app/strategies/trend_rsi_strategy.py",
+ "sha256": "e5667f0986529201a8a72a0be24ab9719b14490d2969ca5dbd0ec63e02e47f7f",
+ "score": 50,
+ "grade": "A",
+ "params": 6,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

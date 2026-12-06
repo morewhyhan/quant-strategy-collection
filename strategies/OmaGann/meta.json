@@ -1,0 +1,20 @@
+{
+ "name": "OmaGann",
+ "file": "OmaGann.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "OmaGann.py",
+ "sha256": "0b38a815d86dce595d3ab42eabe26aec61a5586b274ff086b5bcb09be4ab10a4",
+ "score": 24,
+ "grade": "A",
+ "params": 3,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "OmaGann.json",
+  "OmaGann.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "DoubleMARLStrategy",
+ "file": "DoubleMARLStrategy.py",
+ "repo": "adrmarabuco/projeto-deeplearning-2024.2",
+ "url": "https://github.com/adrmarabuco/projeto-deeplearning-2024.2",
+ "commit": "2b4761b9d4885a6657cf73da8ca5c3a62e892e2a",
+ "path": "lab/user_data/strategies/DoubleMARLStrategy.py",
+ "sha256": "796126ee06725a8fc09fbd1cb0e82b3e89856a1f75e25a4f2a4d76a5b95ed6e5",
+ "score": 32,
+ "grade": "A",
+ "params": 5,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

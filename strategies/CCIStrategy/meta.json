@@ -1,0 +1,17 @@
+{
+ "name": "CCIStrategy",
+ "file": "CCIStrategy.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/CCIStrategy.py",
+ "sha256": "898d191777885001c4fa91f55efb7793436221a0acf087b183b25d018b2a8c07",
+ "score": 46,
+ "grade": "B",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "MabStra",
+ "file": "MabStra.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "MabStra.py",
+ "sha256": "96e9cdead9584832bfdb8fbc46c43a538bed69e40567ace1db0efe899e6440cd",
+ "score": 29,
+ "grade": "B",
+ "params": 10,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

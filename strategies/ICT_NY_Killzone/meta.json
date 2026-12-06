@@ -1,0 +1,17 @@
+{
+ "name": "ICT_NY_Killzone",
+ "file": "ICT_NY_Killzone.py",
+ "repo": "luisSsalazar/algoritmos-freqtrade",
+ "url": "https://github.com/luisSsalazar/algoritmos-freqtrade",
+ "commit": "cbfed394fa5e3d83e22c302a4d33ff81a34d0f44",
+ "path": "user_data/strategies/ICT_NY_Killzone.py",
+ "sha256": "3bed51b5bd688864e85827f48fe42683c4f2962922600a9523d2e3c6a61c21f5",
+ "score": 32,
+ "grade": "A",
+ "params": 1,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

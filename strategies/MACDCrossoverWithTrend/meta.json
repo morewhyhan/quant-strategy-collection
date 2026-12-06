@@ -1,0 +1,17 @@
+{
+ "name": "MACDCrossoverWithTrend",
+ "file": "macdcrossover.py",
+ "repo": "The0ps/stuff",
+ "url": "https://github.com/The0ps/stuff",
+ "commit": "0ec8e855e8c184472c1f4a170f0256cdc2356b9d",
+ "path": "freq/macdcrossover.py",
+ "sha256": "84fc79a9d6d6b4578a75c305fd0f468323ef71f373d9462898b3f8ba12a2a32b",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

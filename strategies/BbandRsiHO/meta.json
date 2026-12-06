@@ -1,0 +1,17 @@
+{
+ "name": "BbandRsiHO",
+ "file": "BbandRsiHO.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/BbandRsiHO.py",
+ "sha256": "3ed60168a4e6398930979225463d0859be78a31f73aaa669cc486ee2556a7674",
+ "score": 24,
+ "grade": "B",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

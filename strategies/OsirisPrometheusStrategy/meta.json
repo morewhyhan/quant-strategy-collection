@@ -1,0 +1,20 @@
+{
+ "name": "OsirisPrometheusStrategy",
+ "file": "OsirisPrometheusStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisPrometheusStrategy.py",
+ "sha256": "ee88ee841f79d1f10e73df5163e101b3c330114e83f64d76db6be3d497ccb07f",
+ "score": 39,
+ "grade": "A",
+ "params": 5,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisPrometheusStrategy.json",
+  "OsirisPrometheusStrategy.json"
+ ]
+}

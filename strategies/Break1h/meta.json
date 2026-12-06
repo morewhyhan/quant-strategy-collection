@@ -1,0 +1,17 @@
+{
+ "name": "Break1h",
+ "file": "Break1h.py",
+ "repo": "astrafeng/CryptoQuantX",
+ "url": "https://github.com/astrafeng/CryptoQuantX",
+ "commit": "cdfe09a85578af31284d8ac7d81d3abd295615f1",
+ "path": "BreakoutCatcher/Break1h.py",
+ "sha256": "8d8e0b0e665fdd688208b1dc752d7cdcda11d4d14dc723b717a95b43371c4d16",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "moonhouse",
+ "file": "moonhouse.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "moonhouse.py",
+ "sha256": "d65401a936619d7b7c743a1c642ef74d8d32dd8c117abd163066810e88f19fb4",
+ "score": 5,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "ephem"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

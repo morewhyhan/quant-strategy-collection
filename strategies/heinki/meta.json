@@ -1,0 +1,17 @@
+{
+ "name": "heinki",
+ "file": "heinki.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "heinki.py",
+ "sha256": "cd6a02ea1373de109372bc1ed93396adfc2277eebce471233cd0399fe7d6a544",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

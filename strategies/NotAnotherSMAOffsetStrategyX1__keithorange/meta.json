@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffsetStrategyX1",
+ "file": "NotAnotherSMAOffsetStrategyX1.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "NotAnotherSMAOffsetStrategyX1.py",
+ "sha256": "1337e2ef028a05e09ce39af2bffd238646ceae96c1aa5eefbb1167ed63978d4f",
+ "score": 40,
+ "grade": "B",
+ "params": 15,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

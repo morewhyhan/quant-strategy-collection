@@ -1,0 +1,17 @@
+{
+ "name": "SecondStrategy",
+ "file": "SecondStrategy.py",
+ "repo": "jackma-00/ftuser",
+ "url": "https://github.com/jackma-00/ftuser",
+ "commit": "b9041997a749c3f565357cd88ba53e0366114312",
+ "path": "user_data/strategies/SecondStrategy/SecondStrategy.py",
+ "sha256": "277a8ca977b92f2f8a352e614ee156db27cc5933a7a0d640483e40cf80e1f6ab",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

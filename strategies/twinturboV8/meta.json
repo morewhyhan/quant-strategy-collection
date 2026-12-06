@@ -1,0 +1,20 @@
+{
+ "name": "twinturboV8",
+ "file": "twinturboV8.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "twinturboV8.py",
+ "sha256": "a79e4a960b8061f900aba2c1cc8026ab6b697c0b8236d1010ee2a1a06f26829b",
+ "score": 40,
+ "grade": "A",
+ "params": 31,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "twinturboV8.json",
+  "twinturboV8.json"
+ ]
+}

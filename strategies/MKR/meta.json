@@ -1,0 +1,19 @@
+{
+ "name": "MKR",
+ "file": "MKR (3).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "MKR (3).py",
+ "sha256": "110ad855bbbf8c0adc8f8234460a4b9dfbec39a2012100b1aaf52f5ee518cbfe",
+ "score": 39,
+ "grade": "C",
+ "params": 34,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [
+  "tslearn"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

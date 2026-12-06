@@ -1,0 +1,17 @@
+{
+ "name": "MAC",
+ "file": "MAC.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "MAC.py",
+ "sha256": "2af777a511a984a6c4a15c52e2361297ebbe45c5070af9d9f61f45ce524e2c4e",
+ "score": 27,
+ "grade": "B",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

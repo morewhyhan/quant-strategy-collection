@@ -1,0 +1,22 @@
+{
+ "name": "SolipsisCon",
+ "file": "Solipsis-Con.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Solipsis-Con.py",
+ "sha256": "4ce1ee4cb639a5183a74dbee26ab88fe5e00b0b88aeb9b564d85ff8311821986",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "cachetools"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "custom_indicators.py"
+ ]
+}

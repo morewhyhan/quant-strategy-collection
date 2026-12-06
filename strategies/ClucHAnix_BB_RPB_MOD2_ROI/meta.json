@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix_BB_RPB_MOD2_ROI",
+ "file": "ClucHAnix_BB_RPB_5M_MOD2_DYNAMIC_TB.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "ClucHAnix_BB_RPB_5M_MOD2_DYNAMIC_TB.py",
+ "sha256": "44861487675fa58d8e0caa2e4cf69b4b7635f5e32b888a010376090ab3771172",
+ "score": 45,
+ "grade": "C",
+ "params": 47,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL_RNG_VWAP",
+ "file": "BB_RPB_TSL_RNG_VWAP.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BB_RPB_TSL_RNG_VWAP.py",
+ "sha256": "983ffa958fdac8c093628baef70e430a22dede436e7a8b70418fabc4b21fae93",
+ "score": 43,
+ "grade": "B",
+ "params": 36,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

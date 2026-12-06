@@ -1,0 +1,17 @@
+{
+ "name": "ichiV1_hyperopt",
+ "file": "ichi_v1-hyperopt.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/ichi_v1-hyperopt.py",
+ "sha256": "951520679cfc3214191e9bf4f060a2dc30e321e5f52ef3b2a14e0af7ad3beb88",
+ "score": 58,
+ "grade": "B",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

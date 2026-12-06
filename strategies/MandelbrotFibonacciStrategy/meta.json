@@ -1,0 +1,17 @@
+{
+ "name": "MandelbrotFibonacciStrategy",
+ "file": "MandelbrotFibonacciStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.MandelbrotFibonacci/MandelbrotFibonacciStrategy.py",
+ "sha256": "01f9c24d39f18597b9686a376ecf13a05390c47050c7bb65114ac3b392925813",
+ "score": 27,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

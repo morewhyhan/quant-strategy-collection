@@ -1,0 +1,17 @@
+{
+ "name": "RsiN",
+ "file": "RsiN.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "RsiN.py",
+ "sha256": "14d5051d1b7773a4f0ee2c20845e31536a5c0fb7876a07f30d5109232a6cbcba",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

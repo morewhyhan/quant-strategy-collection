@@ -1,0 +1,17 @@
+{
+ "name": "MACrossoverStrategy",
+ "file": "ma_crossover_strategy.py",
+ "repo": "WKoniczynski/freqtrade_bot",
+ "url": "https://github.com/WKoniczynski/freqtrade_bot",
+ "commit": "9741a5c7ea4195be4bf2bc959d26a09fd18fc06a",
+ "path": "user_data/strategies/ma_crossover_strategy.py",
+ "sha256": "12db9a2fb3a5c5657154cd8cb27b7406994788b636e869cf4acdbb472c5986c3",
+ "score": 28,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

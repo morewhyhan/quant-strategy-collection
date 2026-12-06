@@ -1,0 +1,17 @@
+{
+ "name": "SAR",
+ "file": "SAR (1).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "SAR (1).py",
+ "sha256": "d71a46b22ac34d252e2325d2e1f0fcfdceb9048fed3e3021e297d74a5442ea60",
+ "score": 34,
+ "grade": "B",
+ "params": 2,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

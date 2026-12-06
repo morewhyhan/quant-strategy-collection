@@ -1,0 +1,17 @@
+{
+ "name": "StrategyScalpingFast2",
+ "file": "StrategyScalpingFast2.py",
+ "repo": "DerSalvador/freqtrade-k8s-helm-chart",
+ "url": "https://github.com/DerSalvador/freqtrade-k8s-helm-chart",
+ "commit": "caed8f40fbf9f2583ced4e253be32b358d1e4e81",
+ "path": "strategies/StrategyScalpingFast2.py",
+ "sha256": "a81b1dd0e338f9e29cab2f20456cbb69ff0d6d04116456c84f56aaea1aa2a027",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

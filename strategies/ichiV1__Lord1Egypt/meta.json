@@ -1,0 +1,17 @@
+{
+ "name": "ichiV1",
+ "file": "ichiV1.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ynstf_Good-Freqtrade-Strategies/ichiV1.py",
+ "sha256": "a13befe50f73a87fc1d84be532aa8be7f509207181f3993a24349fc87150664a",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

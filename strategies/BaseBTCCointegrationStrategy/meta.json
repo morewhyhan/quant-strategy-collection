@@ -1,0 +1,17 @@
+{
+ "name": "BaseBTCCointegrationStrategy",
+ "file": "freqtrade_strategy.py",
+ "repo": "xxxxxwater/bnb-btc_strastegy",
+ "url": "https://github.com/xxxxxwater/bnb-btc_strastegy",
+ "commit": "07fb582c207e59dfe5ada9567dcd798e37c9bfe4",
+ "path": "bnb_btc_strategy/freqtrade_strategy.py",
+ "sha256": "3ef148a539caf539ed527a787cac81ee62150633063c95c33e82161033df6711",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

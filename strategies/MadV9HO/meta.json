@@ -1,0 +1,17 @@
+{
+ "name": "MadV9HO",
+ "file": "MadV9HO.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/MadV9HO.py",
+ "sha256": "b84527c579f57f34b51ab95f86af29472f51655249cf276c3fd2e59d4770aa6a",
+ "score": 40,
+ "grade": "B",
+ "params": 25,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

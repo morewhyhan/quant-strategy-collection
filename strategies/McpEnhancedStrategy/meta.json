@@ -1,0 +1,19 @@
+{
+ "name": "McpEnhancedStrategy",
+ "file": "McpEnhancedStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/PelleNybe_Crypto-MCP-Server---by-Corax-CoLAB/McpEnhancedStrategy.py",
+ "sha256": "bae24ca6ee970d6152f0d65b614b330e6ade4c130e7095ab792b74e2f64a2ab1",
+ "score": 8,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "integrations"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

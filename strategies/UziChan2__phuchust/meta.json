@@ -1,0 +1,17 @@
+{
+ "name": "UziChan2",
+ "file": "UziChan2.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "UziChan2.py",
+ "sha256": "1f9ea48e7250c728276b1c18d6516249ac1681b776e3e0b51012b5c9cf763644",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

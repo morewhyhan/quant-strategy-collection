@@ -1,0 +1,17 @@
+{
+ "name": "S2_HFT_Aggressive_MeanReversion_Fade",
+ "file": "S2_HFT_Aggressive_MeanReversion_Fade.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S2_HFT_Aggressive_MeanReversion_Fade.py",
+ "sha256": "e8f95020bb424b3b3a02063361711796822c0a7b586db0a996753ad6e4b5485c",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

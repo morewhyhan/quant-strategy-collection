@@ -1,0 +1,17 @@
+{
+ "name": "BollingerBandStrategy",
+ "file": "bollinger_band_strategy.py",
+ "repo": "WKoniczynski/freqtrade_bot",
+ "url": "https://github.com/WKoniczynski/freqtrade_bot",
+ "commit": "9741a5c7ea4195be4bf2bc959d26a09fd18fc06a",
+ "path": "user_data/strategies/bollinger_band_strategy.py",
+ "sha256": "850147dbdbd4102737f346b8022c501a71163de86e879a8556b539040bdd39eb",
+ "score": 24,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

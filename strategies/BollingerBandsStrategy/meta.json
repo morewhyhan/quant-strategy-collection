@@ -1,0 +1,17 @@
+{
+ "name": "BollingerBandsStrategy",
+ "file": "BollingerBandsStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/BollingerBandsStrategy.py",
+ "sha256": "e7858c4a4a357fbce2a2d010498c363280de2efd095a4dacd0e3e1dafa172ae2",
+ "score": 74,
+ "grade": "A",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

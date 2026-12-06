@@ -1,0 +1,17 @@
+{
+ "name": "MyCryptoStrategy",
+ "file": "my_crypto_strategy.py",
+ "repo": "vishalkumar2106/trading-system-vishal",
+ "url": "https://github.com/vishalkumar2106/trading-system-vishal",
+ "commit": "06b7bfd302f25ad8a2662ec3d4b370ade2a710ef",
+ "path": "strategies/my_crypto_strategy.py",
+ "sha256": "7a6396494b310ca57a4a6858dfa6156b7dd9ac88aed74eab9bd6482cf43cbf14",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

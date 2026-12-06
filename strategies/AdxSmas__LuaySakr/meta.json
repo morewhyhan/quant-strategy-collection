@@ -1,0 +1,17 @@
+{
+ "name": "AdxSmas",
+ "file": "strategy1.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/strategy1.py",
+ "sha256": "4f38329cd57073cce9ac67a0e05f7169eb075cab83dbb6b965284c14529c8357",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV5MultiOffsetAndHO2",
+ "file": "NostalgiaForInfinityV5MultiOffsetAndHO2.py",
+ "repo": "jorgerance/freqtrade_strategies",
+ "url": "https://github.com/jorgerance/freqtrade_strategies",
+ "commit": "7c3aae9f6bd8fe5764ef7da740c89b359f7b1417",
+ "path": "NostalgiaForInfinityV5MultiOffsetAndHO2.py",
+ "sha256": "6b6ec1065ded3b09041d2882e8af37f204b67154a78ed1efabfc5f24a8735c50",
+ "score": 52,
+ "grade": "B",
+ "params": 195,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

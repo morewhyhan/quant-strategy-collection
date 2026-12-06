@@ -1,0 +1,17 @@
+{
+ "name": "AverageStrategy",
+ "file": "AverageStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/AverageStrategy.py",
+ "sha256": "4c0888ec4c6015ab044a27b0c8d8dd8b180da14ca21b7776a684b3beb351f654",
+ "score": 25,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

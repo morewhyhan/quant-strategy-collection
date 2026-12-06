@@ -1,0 +1,17 @@
+{
+ "name": "RSIDivTirail",
+ "file": "RSIDivergence.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "RSIDivergence.py",
+ "sha256": "99148c68949e703e60de0e6e33dec1e55711a30f6c39bcb4df053061a59def48",
+ "score": 43,
+ "grade": "B",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

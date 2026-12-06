@@ -1,0 +1,17 @@
+{
+ "name": "SonicRStrategy",
+ "file": "sonicr_strategy.py",
+ "repo": "henryle97/freqtrade_strategy",
+ "url": "https://github.com/henryle97/freqtrade_strategy",
+ "commit": "d7eab093755c4f8dfaff009fe9861938ac0b1372",
+ "path": "user_data_h4/strategies/sonicr_strategy.py",
+ "sha256": "b659dc2923820e9487e53255265d08b931cdce960766f8d139bad000d6a25b4f",
+ "score": 34,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

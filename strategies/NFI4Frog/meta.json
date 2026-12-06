@@ -1,0 +1,21 @@
+{
+ "name": "NFI4Frog",
+ "file": "NFI4Frog.py",
+ "repo": "jorgerance/freqtrade_strategies",
+ "url": "https://github.com/jorgerance/freqtrade_strategies",
+ "commit": "7c3aae9f6bd8fe5764ef7da740c89b359f7b1417",
+ "path": "NFI4Frog.py",
+ "sha256": "870a99e6d36128475d0f4a2efde7e01e462eb3e125475ae7fda1c6f682e01f02",
+ "score": 45,
+ "grade": "C",
+ "params": 139,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Cluc4",
+ "file": "Cluc4.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Cluc4.py",
+ "sha256": "b1c9929b686df7537b4d5763d0971a5d9d31088f62a7c785aa7886775077d6f5",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,22 @@
+{
+ "name": "NigerianPrince",
+ "file": "NigerianPrince.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "NigerianPrince.py",
+ "sha256": "a2c1c635289007b445db307af4b7413e26cebb7adcfb752b1b3e3815fa6635e3",
+ "score": 7,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "tapy"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NigerianPrince.json",
+  "NigerianPrince.json"
+ ]
+}

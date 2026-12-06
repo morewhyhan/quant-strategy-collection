@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "nishu88/freqtrade",
+ "url": "https://github.com/nishu88/freqtrade",
+ "commit": "62d906c2a8edb3fb9c05c7bb2f6d520c74809efa",
+ "path": "freqtrade/strategy/interface.py",
+ "sha256": "b28b23d5f0cdb22caf7a7f9fe0e83e93142c2227f1ef17095694e12610d5e3d0",
+ "score": 34,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

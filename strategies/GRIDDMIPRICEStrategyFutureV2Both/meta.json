@@ -1,0 +1,17 @@
+{
+ "name": "GRIDDMIPRICEStrategyFutureV2Both",
+ "file": "ADX_PRICE_DCA_Strategy_Future_Both.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "user_data/strategies/ADX_PRICE_DCA_Strategy_Future_Both.py",
+ "sha256": "c43196c491757a32951bd4fc5e0eadbe973e5df166d1a2493617a06c925f7e37",
+ "score": 70,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

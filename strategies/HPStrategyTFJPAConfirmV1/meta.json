@@ -1,0 +1,17 @@
+{
+ "name": "HPStrategyTFJPAConfirmV1",
+ "file": "stratetgy_123124312412.py",
+ "repo": "DerSalvador/freqtrade-k8s-helm-chart",
+ "url": "https://github.com/DerSalvador/freqtrade-k8s-helm-chart",
+ "commit": "caed8f40fbf9f2583ced4e253be32b358d1e4e81",
+ "path": "strategies/stratetgy_123124312412.py",
+ "sha256": "f3fe877025da0be4e817ca46c26c55c94c6c4880cbcda21ac5ead1d3db371708",
+ "score": 53,
+ "grade": "B",
+ "params": 25,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

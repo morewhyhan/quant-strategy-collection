@@ -1,0 +1,17 @@
+{
+ "name": "YoyoActionStrategy",
+ "file": "yoyo.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "yoyo.py",
+ "sha256": "e997c2d69435ec2324835ee1e8aea6b889337e1553f1b65eb153ba940143c88e",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

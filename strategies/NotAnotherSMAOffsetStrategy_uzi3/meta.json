@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffsetStrategy_uzi3",
+ "file": "NotAnotherSMAOffsetStrategy_uzi3.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/NotAnotherSMAOffsetStrategy_uzi3.py",
+ "sha256": "55ce26d1721c7e5260fc7e64f60dcbdd3ce7419fcc6af6442b5d20d6ded73e76",
+ "score": 50,
+ "grade": "B",
+ "params": 20,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

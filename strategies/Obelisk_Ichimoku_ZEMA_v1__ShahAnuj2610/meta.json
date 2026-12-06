@@ -1,0 +1,17 @@
+{
+ "name": "Obelisk_Ichimoku_ZEMA_v1",
+ "file": "Obelisk_Ichimoku_ZEMA_v1.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/Obelisk_Ichimoku_ZEMA_v1.py",
+ "sha256": "275da95e2e4afd2c6bebf10ce7897cafc667eb10615f70a685e6b132858c02b1",
+ "score": 43,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

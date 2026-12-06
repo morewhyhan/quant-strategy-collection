@@ -1,0 +1,20 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "ipqhjjybj/trade_strategy",
+ "url": "https://github.com/ipqhjjybj/trade_strategy",
+ "commit": "b560f6b414922284dcc58b1b355ed129c2a6285e",
+ "path": "tumbler/template/freqcode_template/interface.py",
+ "sha256": "6e4209cca11547244b1c7f5bef7c5af937f4406d25b68092a534b6b1baac3d68",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "tumbler"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

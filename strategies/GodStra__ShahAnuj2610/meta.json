@@ -1,0 +1,17 @@
+{
+ "name": "GodStra",
+ "file": "GodStra.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/GodStra.py",
+ "sha256": "dc5ea5d3ea64d18f799291363003b851f7952d67cc91ba2a15858588fb4708a2",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "MacdZeroCrossStrategy",
+ "file": "MacdZeroCrossStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/MacdZeroCrossStrategy.py",
+ "sha256": "d96ffc2dee4c0f4da9e8d7a50b02c2e17595760d58a6afb1ec0bc8760952c488",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

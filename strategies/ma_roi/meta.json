@@ -1,0 +1,17 @@
+{
+ "name": "ma_roi",
+ "file": "ma_roi.py",
+ "repo": "ckelsel/freqtrade_result",
+ "url": "https://github.com/ckelsel/freqtrade_result",
+ "commit": "702af048775c9805e2b60d50833cee9b0921b4ca",
+ "path": "strategies/ma_roi.py",
+ "sha256": "95ce7d1159f292c963e046e7cdb6ba06df070c26ef75b868fe84840ddb9565ee",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

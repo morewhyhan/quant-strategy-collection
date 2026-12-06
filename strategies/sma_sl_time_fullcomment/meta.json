@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_time_fullcomment",
+ "file": "sma_sl_time_fullcomment.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_time_fullcomment.py",
+ "sha256": "a20a9f6de4c15eaceb7f034ee82d508732a87b0e5f90dc4e52e0909dd39a0d6d",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

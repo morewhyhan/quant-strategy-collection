@@ -1,0 +1,17 @@
+{
+ "name": "ClucMay72018",
+ "file": "clucMay.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/clucMay.py",
+ "sha256": "4b55cbd3d569b3ea991ab9ecdbc4e0d27d9b16a2f3012bed693030a72eb3f40c",
+ "score": 55,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

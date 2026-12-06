@@ -1,0 +1,19 @@
+{
+ "name": "LLMFunctionStrategy",
+ "file": "LLMFunctionStrategy.py",
+ "repo": "6Kmfi6HP/ft-userdata-llm-share",
+ "url": "https://github.com/6Kmfi6HP/ft-userdata-llm-share",
+ "commit": "1da35c3e91021396f8b9b5bbc7badc8b84461a14",
+ "path": "user_data/strategies/LLMFunctionStrategy.py",
+ "sha256": "8bbfadcc80631a87b6f56c4bb382e59e019ef9359f79dcfddee58f94b6ea8eb4",
+ "score": 33,
+ "grade": "C",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [
+  "llm_modules"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

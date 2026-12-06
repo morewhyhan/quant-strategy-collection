@@ -1,0 +1,17 @@
+{
+ "name": "BuyAllSellAllStrategy",
+ "file": "buysell.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "buysell.py",
+ "sha256": "6b2b7a1e83e92103b18a2f5fa8627b41b8dc75676513c642c88fbfcbe2723317",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

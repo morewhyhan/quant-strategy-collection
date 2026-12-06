@@ -1,0 +1,17 @@
+{
+ "name": "Momentum",
+ "file": "momentum.py",
+ "repo": "Black-J08/freqtrade-config-strategies",
+ "url": "https://github.com/Black-J08/freqtrade-config-strategies",
+ "commit": "c3ef1d4c2574ba7606dc36ac2de08983c12cee34",
+ "path": "user_data/strategies/momentum.py",
+ "sha256": "de295b069f4ca8c1f02370ff93c2f292dfc782f5b37a3e43f3d4d30974fca9be",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

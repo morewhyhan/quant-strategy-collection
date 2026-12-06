@@ -1,0 +1,17 @@
+{
+ "name": "BigZ0407HO",
+ "file": "BigZ0407HO.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BigZ0407HO.py",
+ "sha256": "d5d4fc34118e94421e57b0cba6c59c54a5bb24bdeb3512a51a901e13b2bd87d4",
+ "score": 43,
+ "grade": "B",
+ "params": 212,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

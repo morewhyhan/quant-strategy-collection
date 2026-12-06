@@ -1,0 +1,21 @@
+{
+ "name": "OBOnlyWSv2",
+ "file": "OBOnlyWSv2_volume.py",
+ "repo": "TomtomEh/freqtrade-stuffs",
+ "url": "https://github.com/TomtomEh/freqtrade-stuffs",
+ "commit": "e214d01a265f77e6044379bbb1f060a98638be8e",
+ "path": "user_data/strategies/OBOnlyWSv2_volume.py",
+ "sha256": "e0817a7a3a3dc2b38e62fbc974bd8ab4bd0289bc741f11b2fb142e012419d18e",
+ "score": 5,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "binance",
+  "talipp",
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

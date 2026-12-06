@@ -1,0 +1,17 @@
+{
+ "name": "STRATEGY_RSI_BB_CROSS",
+ "file": "STRATEGY_RSI_BB_CROSS.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "STRATEGY_RSI_BB_CROSS.py",
+ "sha256": "cdde6f56585477e51d022e027b61e9ae1d985bcfad9cc73985a2873f77c60a77",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

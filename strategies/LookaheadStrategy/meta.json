@@ -1,0 +1,17 @@
+{
+ "name": "LookaheadStrategy",
+ "file": "LookaheadStrategy.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "LookaheadStrategy.py",
+ "sha256": "a34df9abb5efb84716e4b59c84f1d40692a7a2c32bb301c9ee981f4e0f2c8115",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

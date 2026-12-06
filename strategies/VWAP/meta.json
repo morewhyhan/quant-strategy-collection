@@ -1,0 +1,17 @@
+{
+ "name": "VWAP",
+ "file": "VWAP.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "VWAP.py",
+ "sha256": "22c03a360e06d99b62c661df17d785223604de4b1d4da40a567c540d5aad7614",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

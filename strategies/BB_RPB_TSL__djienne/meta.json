@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL",
+ "file": "BB_RPB_TSL.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/BB_RPB_TSL/user_data/strategies/BB_RPB_TSL.py",
+ "sha256": "60c2b4cb0062edcb702c586775673f09cd64cbd4bec79d4f83a0a66ff617606d",
+ "score": 57,
+ "grade": "A",
+ "params": 71,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

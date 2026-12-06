@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndCluc",
+ "file": "CombinedBinHAndCluc.py",
+ "repo": "michael-fourie/freqtrade_bot",
+ "url": "https://github.com/michael-fourie/freqtrade_bot",
+ "commit": "84d14453d662aa8bdebdeaa624961a70e1bd8b4f",
+ "path": "CombinedBinHAndCluc_BTC/CombinedBinHAndCluc.py",
+ "sha256": "f1125c6e4a6288536a6e15fc5aff2defc3c8fef4f03cf35c2317298bb3279c8b",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

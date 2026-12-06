@@ -1,0 +1,17 @@
+{
+ "name": "Supertrend",
+ "file": "Supertrend.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/Supertrend.py",
+ "sha256": "cddfce16781765ecf3648d33d99a6ceae15a36108148600ec71a242c62ba88e5",
+ "score": 43,
+ "grade": "B",
+ "params": 17,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

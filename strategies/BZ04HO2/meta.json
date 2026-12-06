@@ -1,0 +1,17 @@
+{
+ "name": "BZ04HO2",
+ "file": "bz04ho2.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/bz04ho2.py",
+ "sha256": "e0055ab3906b93b2bc8e30ff7e098db3942c0d4aa843b75cb4f20e6fc893667f",
+ "score": 44,
+ "grade": "A",
+ "params": 42,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

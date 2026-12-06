@@ -1,0 +1,17 @@
+{
+ "name": "SignalParityFuturesStrategy",
+ "file": "SignalParityFuturesStrategy.py",
+ "repo": "HanGuWon/binance-crypto-scanning-bot",
+ "url": "https://github.com/HanGuWon/binance-crypto-scanning-bot",
+ "commit": "9d96d222485ba050930deaaa0281388af6fb6e34",
+ "path": "integrations/freqtrade/user_data/strategies/SignalParityFuturesStrategy.py",
+ "sha256": "ed696b8b7638b46c0311c37fb6fc1d520cc7c42c8654799b996e065c5550b228",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

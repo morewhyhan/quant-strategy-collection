@@ -1,0 +1,17 @@
+{
+ "name": "Comb_ho4_7_H9",
+ "file": "Comb_ho4_7_H9.py",
+ "repo": "trapatsas/freqtrade_stuff",
+ "url": "https://github.com/trapatsas/freqtrade_stuff",
+ "commit": "d1b6de4189ce43cabdb69c77bbba6a994d33f6d3",
+ "path": "user_data/strategies/Comb_ho4_7_H9.py",
+ "sha256": "71bbc4e6a6698870bf176e3937dfb768b245b86c8a971f3b43ffe7dfdfe947e6",
+ "score": 43,
+ "grade": "B",
+ "params": 837,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

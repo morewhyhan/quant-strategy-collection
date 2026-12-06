@@ -1,0 +1,17 @@
+{
+ "name": "MyStratV1",
+ "file": "test.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-stuff/test.py",
+ "sha256": "9d0629e3e4300c2dc003d4ee8832565a39e6b90fd5d8649d02bb2083358fa3e4",
+ "score": 43,
+ "grade": "B",
+ "params": 809,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

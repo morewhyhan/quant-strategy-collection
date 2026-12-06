@@ -1,0 +1,17 @@
+{
+ "name": "MessageTestStrategy",
+ "file": "MessageTestStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.MessageTest/MessageTestStrategy.py",
+ "sha256": "7bef36b0c5c4a9d42210cdf04252ef80733790437f88bdf17c885009c0ab901d",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Cenderawasih_2",
+ "file": "Cenderawasih_2.py",
+ "repo": "stash86/MultiMA_TSL",
+ "url": "https://github.com/stash86/MultiMA_TSL",
+ "commit": "07265bb3707e1a75526c84a2dc7f910861789b5f",
+ "path": "user_data/strategies/Cenderawasih/Cenderawasih_2.py",
+ "sha256": "f27ae8d2d5f335e521c3567e7318dce42cf83488cc6b9962db1a64803f086cc5",
+ "score": 64,
+ "grade": "C",
+ "params": 24,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

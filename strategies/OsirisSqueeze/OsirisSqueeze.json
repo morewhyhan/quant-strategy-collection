@@ -1,0 +1,35 @@
+{
+  "strategy_name": "OsirisSqueeze",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.06
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "atr_sma_period": 2,
+      "ema_fast": 0,
+      "ema_slow": 1,
+      "ema_trend": 0,
+      "rsi_max": 50,
+      "squeeze_factor": 0.7
+    },
+    "sell": {
+      "max_hold_hours": 48,
+      "sl_atr_mult": 2.0,
+      "tp_atr_mult": 12.0
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-28 13:06:29.101125+00:00"
+}

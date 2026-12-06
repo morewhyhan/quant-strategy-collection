@@ -1,0 +1,20 @@
+{
+ "name": "OBOnlyWSnext",
+ "file": "OBOnlyWSnext.py",
+ "repo": "TomtomEh/freqtrade-stuffs",
+ "url": "https://github.com/TomtomEh/freqtrade-stuffs",
+ "commit": "e214d01a265f77e6044379bbb1f060a98638be8e",
+ "path": "user_data/strategies/OBOnlyWSnext.py",
+ "sha256": "51ec0e1212d23bffea6504a985c44de9f58a97c0a70b32a99d56bd7687e9b13e",
+ "score": 2,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "binance",
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

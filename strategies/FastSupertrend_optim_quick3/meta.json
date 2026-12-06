@@ -1,0 +1,17 @@
+{
+ "name": "FastSupertrend_optim_quick3",
+ "file": "FastSupertrend_optim_quick3.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/fastsupertrend/FastSupertrend_optim_quick3.py",
+ "sha256": "6151e3a56c95c6c6b73826e96b14a230eea872f3431178898e15b275d2e3b56a",
+ "score": 51,
+ "grade": "A",
+ "params": 8,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

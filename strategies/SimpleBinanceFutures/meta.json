@@ -1,0 +1,17 @@
+{
+ "name": "SimpleBinanceFutures",
+ "file": "SimpleBinanceFutures.py",
+ "repo": "taina0407/simple_binance_futures",
+ "url": "https://github.com/taina0407/simple_binance_futures",
+ "commit": "1c7a023b3265bc192effbb0b680a14043f30b4e6",
+ "path": "user_data/strategies/SimpleBinanceFutures.py",
+ "sha256": "3dca8263361515e90b529645246039e21903e355ef3c13bf52f045ae62d95479",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

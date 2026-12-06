@@ -1,0 +1,17 @@
+{
+ "name": "BollingerSqueezeScalpStrategy",
+ "file": "BollingerSqueezeScalpStrategy.py",
+ "repo": "marcosrioj/cryptotrader",
+ "url": "https://github.com/marcosrioj/cryptotrader",
+ "commit": "3760b3457dcc3a323c182526d85d4dfa32d85b54",
+ "path": "user_data/strategies/BollingerSqueezeScalpStrategy.py",
+ "sha256": "ecc9fe6b48f4c2ffade830e5b8ed3f0c3d57cb412b983a38f2da10630800038d",
+ "score": 64,
+ "grade": "A",
+ "params": 9,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

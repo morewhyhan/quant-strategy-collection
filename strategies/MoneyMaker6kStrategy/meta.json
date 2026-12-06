@@ -1,0 +1,17 @@
+{
+ "name": "MoneyMaker6kStrategy",
+ "file": "mm6k_strategy.py",
+ "repo": "selskas/mm6k",
+ "url": "https://github.com/selskas/mm6k",
+ "commit": "65ccc62e1562c3b10230d46190082c6719cbfb99",
+ "path": "user_data/strategies/mm6k_strategy.py",
+ "sha256": "7982adfda67bd0d08a1231c9997ea54d53d2e7606ef84c7493e0677cac355afb",
+ "score": 36,
+ "grade": "B",
+ "params": 4,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

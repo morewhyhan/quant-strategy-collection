@@ -1,0 +1,17 @@
+{
+ "name": "BuyAllSellAllStrategy",
+ "file": "BuyAllSellAllStrategy.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/BuyAllSellAllStrategy.py",
+ "sha256": "26ef4042d8ca097aa8e2925716eb308e43e1515313b058b7953fdc8873e2320f",
+ "score": 20,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

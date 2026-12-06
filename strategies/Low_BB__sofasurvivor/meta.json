@@ -1,0 +1,17 @@
+{
+ "name": "Low_BB",
+ "file": "Low_BB.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/berlinguyinca/Low_BB.py",
+ "sha256": "36e058d11b438beeab017d293558d06976e950542b6568b2207b7f42940ff63b",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

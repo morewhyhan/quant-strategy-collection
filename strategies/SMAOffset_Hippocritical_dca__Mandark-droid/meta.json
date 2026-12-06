@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffset_Hippocritical_dca",
+ "file": "SMAOffset_Hippocritical_dca.py",
+ "repo": "Mandark-droid/EverGetChandelierExit",
+ "url": "https://github.com/Mandark-droid/EverGetChandelierExit",
+ "commit": "9f6a39db6065d55f50ed898cb0b8f9f5ed4db187",
+ "path": "user_data/strategies/SMAOffset_Hippocritical_dca.py",
+ "sha256": "78660a68cd217330c6a4468840d6ea45df0c9dbad547c59be4626f4032a2e565",
+ "score": 47,
+ "grade": "A",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

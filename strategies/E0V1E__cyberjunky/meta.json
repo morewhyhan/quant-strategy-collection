@@ -1,0 +1,17 @@
+{
+ "name": "E0V1E",
+ "file": "E0V1E.py",
+ "repo": "cyberjunky/freqtrade_strategy",
+ "url": "https://github.com/cyberjunky/freqtrade_strategy",
+ "commit": "a533274c4daa2448d2f7c21d2129702da44d6a0b",
+ "path": "strategies/E0V1E.py",
+ "sha256": "8ccd333675d24372a0818276d04b5d28f1305df6ad971e02e4fb7b21f1dec6ba",
+ "score": 46,
+ "grade": "A",
+ "params": 8,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

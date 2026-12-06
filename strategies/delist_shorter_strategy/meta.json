@@ -1,0 +1,17 @@
+{
+ "name": "delist_shorter_strategy",
+ "file": "delist_shorter_strategy.py",
+ "repo": "hippocritical/delist_scraper",
+ "url": "https://github.com/hippocritical/delist_scraper",
+ "commit": "632edad52ef94498c71a3e24fe231145ba90bf5a",
+ "path": "delist_shorter_strategy.py",
+ "sha256": "545afd48a816823e22ea629aa37cc33508f853c13e933aa7c6a9a3b80f155ab5",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

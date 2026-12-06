@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext_ChangeToTower_V5_2",
+ "file": "NostalgiaForInfinityNext_ChangeToTower_V5_2.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "NostalgiaForInfinityNext_ChangeToTower_V5_2.py",
+ "sha256": "643bcf9401bc2ed06382beccd991f798a8e35e6741e14b5093e255e733349933",
+ "score": 45,
+ "grade": "C",
+ "params": 495,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

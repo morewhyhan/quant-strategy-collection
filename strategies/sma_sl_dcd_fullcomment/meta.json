@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_dcd_fullcomment",
+ "file": "sma_sl_dcd_fullcomment.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_dcd_fullcomment.py",
+ "sha256": "d5bae062edf7b381f127e2366ae0cd4178d69247689a3bcc43d287112e42cce0",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BBlower",
+ "file": "BBlower.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BBlower.py",
+ "sha256": "ef24be71cd83d2dede30f20e2bfd257b89ebb46a1ea97b1321245427ee66de5a",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

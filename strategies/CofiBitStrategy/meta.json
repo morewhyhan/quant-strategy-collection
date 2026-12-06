@@ -1,0 +1,17 @@
+{
+ "name": "CofiBitStrategy",
+ "file": "CofiBitStrategy.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/CofiBitStrategy.py",
+ "sha256": "0f557cafd8127bf692a0b0f8e6cd893d671956dbbe4a4e574f65f11807c4eef8",
+ "score": 47,
+ "grade": "B",
+ "params": 3,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

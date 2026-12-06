@@ -1,0 +1,17 @@
+{
+ "name": "MyStrategy",
+ "file": "my_strategy.py",
+ "repo": "ckelsel/freqtrade_result",
+ "url": "https://github.com/ckelsel/freqtrade_result",
+ "commit": "702af048775c9805e2b60d50833cee9b0921b4ca",
+ "path": "strategies/my_strategy.py",
+ "sha256": "362d9a2a4849bac7ff7dfd0ea0ba243ac2b7c155f3180ba9c7d21da9a321db7a",
+ "score": 54,
+ "grade": "A",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

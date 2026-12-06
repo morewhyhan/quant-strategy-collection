@@ -1,0 +1,17 @@
+{
+ "name": "MultiMa",
+ "file": "MultiMa.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/MultiMa.py",
+ "sha256": "f3e04a6d17fba1fb21bdd40abb04dfce9b01295a5cb6a6f09aa0d3ed1fcd29ef",
+ "score": 43,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

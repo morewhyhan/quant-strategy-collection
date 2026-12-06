@@ -1,0 +1,17 @@
+{
+ "name": "hmadown",
+ "file": "hma_down.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "hma_down.py",
+ "sha256": "b7c9b2c39d1e5983a95787fe8325290dc53204b20f5d29a73d7594b6c024558d",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

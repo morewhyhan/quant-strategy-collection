@@ -1,0 +1,20 @@
+{
+ "name": "OsirisNexusStrategy",
+ "file": "OsirisNexusStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisNexusStrategy.py",
+ "sha256": "81b40f8b224288f671aa7f9ed8c71834a5158d222711c48d9d035019ae169bc9",
+ "score": 56,
+ "grade": "A",
+ "params": 18,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisNexusStrategy.json",
+  "OsirisNexusStrategy.json"
+ ]
+}

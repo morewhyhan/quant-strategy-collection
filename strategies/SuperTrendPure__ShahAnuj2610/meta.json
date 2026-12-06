@@ -1,0 +1,17 @@
+{
+ "name": "SuperTrendPure",
+ "file": "SuperTrendPure.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/SuperTrendPure.py",
+ "sha256": "8be865c629a99f6d7cf9ecb018ce80b6d06e2cc80c2c30262e6d655be41a6e17",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

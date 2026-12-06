@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHClucAndMADV6",
+ "file": "CombinedBinHClucAndMADV6.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "CombinedBinHClucAndMADV6.py",
+ "sha256": "ea37685507baa1f8652921350722c0f432cc993c9da0d1e5f247d0f8617abb2e",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

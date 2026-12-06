@@ -1,0 +1,17 @@
+{
+ "name": "TimeframeBreakoutFullHistoryStrategy",
+ "file": "TimeframeBreakoutFullHistoryStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/TimeframeBreakoutFullHistoryStrategy.py",
+ "sha256": "964a9f0ba2b0a778db7cf5145551f1d12ad04ab42042b9516cae78cca907015c",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

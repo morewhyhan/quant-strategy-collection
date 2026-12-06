@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL",
+ "file": "BB_RPB_TSL.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "BB_RPB_TSL.py",
+ "sha256": "f2c920db663b028062ba7ad3af5f42c9cdfc2765e4a99168ad7f0e5da42960bf",
+ "score": 43,
+ "grade": "B",
+ "params": 71,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

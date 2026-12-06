@@ -1,0 +1,17 @@
+{
+ "name": "V8ichi",
+ "file": "V8ichi.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ynstf_Good-Freqtrade-Strategies/V8ichi.py",
+ "sha256": "cd03e496b59e08b2b851fe05db34b1c6e04aed3c942e89229c1b750fa458f2ba",
+ "score": 40,
+ "grade": "A",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "FreqAIHybridStrategy",
+ "file": "FreqAIHybridStrategy.py",
+ "repo": "vaskosmihaylov/freqtrade-strategy-lab",
+ "url": "https://github.com/vaskosmihaylov/freqtrade-strategy-lab",
+ "commit": "eec93c7b89c35cbc4901b0429d4a48a925abea47",
+ "path": "FreqAIHybridStrategy.py/FreqAIHybridStrategy.py",
+ "sha256": "338bc43e72caa7ace3c1b29ae9ee53df9f0a569a6f238fcbb0e3ff2c065f2041",
+ "score": 49,
+ "grade": "C",
+ "params": 8,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [
+  "monitoring"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

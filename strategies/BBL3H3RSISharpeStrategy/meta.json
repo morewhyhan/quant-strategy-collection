@@ -1,0 +1,17 @@
+{
+ "name": "BBL3H3RSISharpeStrategy",
+ "file": "bbl3h3rsisharpe.py",
+ "repo": "weaver-viii/freqtrade-1",
+ "url": "https://github.com/weaver-viii/freqtrade-1",
+ "commit": "7c3c417a95bdf9008b88a7369f42e7858d95b6de",
+ "path": "user_data/strategies/bbl3h3rsisharpe.py",
+ "sha256": "7a617cc5221653d4d45bd36e08fe46cfa2f46a336bf586deeae0e922a038c940",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

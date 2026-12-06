@@ -1,0 +1,17 @@
+{
+ "name": "Ichi",
+ "file": "ichi.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "ichi.py",
+ "sha256": "ec46a9e5754cc34e189f3047ec3957171b58b31fd906d5d07ea6b7f41bebc701",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "IndicatorMix",
+ "file": "indicator_mix.py",
+ "repo": "raphant/freqtrade-strategies",
+ "url": "https://github.com/raphant/freqtrade-strategies",
+ "commit": "7871b64f7dc45d5a713db8fa834c4f422dec8dda",
+ "path": "user_data/strategies/indicator_mix.py",
+ "sha256": "ef6b00d9a93a83af1189528bf4a0c021390459b79b777edc6ad94844001c6214",
+ "score": 4,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "indicatormix"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

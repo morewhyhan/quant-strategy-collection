@@ -1,0 +1,19 @@
+{
+ "name": "tbedit",
+ "file": "tbedit.py",
+ "repo": "ShahAnuj2610/my-freqtrade-nfi-nextgen",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade-nfi-nextgen",
+ "commit": "879392464b980db990485cddc99ff17388e2d0f0",
+ "path": "user_data/strategies/tbedit.py",
+ "sha256": "3f9c07be3fec505edbe5aece1d5e70c772f114b2ca345fe4e53bf19142358440",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

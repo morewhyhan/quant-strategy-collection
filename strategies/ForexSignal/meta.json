@@ -1,0 +1,17 @@
+{
+ "name": "ForexSignal",
+ "file": "ForexSignal.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ForexSignal.py",
+ "sha256": "9af1e2be0a3655a6a1d067b1665567a2a3bc8c58883891bd6f8a3ed5bab0e5cb",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

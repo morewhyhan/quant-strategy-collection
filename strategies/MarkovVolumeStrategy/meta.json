@@ -1,0 +1,17 @@
+{
+ "name": "MarkovVolumeStrategy",
+ "file": "MarkovVolumeStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.MarkovVolume/MarkovVolumeStrategy.py",
+ "sha256": "4ea79742d5698f9bc35794e4a49cefc11968819760c059bf189bbcab4577c1d4",
+ "score": 44,
+ "grade": "A",
+ "params": 13,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

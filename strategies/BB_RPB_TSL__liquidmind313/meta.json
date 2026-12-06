@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL",
+ "file": "BB_RPB_TSL.py",
+ "repo": "liquidmind313/freqtrade-algos",
+ "url": "https://github.com/liquidmind313/freqtrade-algos",
+ "commit": "34b2240e20e7a27cc394b75b81d36c01cf5c8b9b",
+ "path": "BB_RPB_TSL.py",
+ "sha256": "b087722d3b94b94cf7e342b41d2f414a0e476af5d6b244c53c107b2ab6c36271",
+ "score": 60,
+ "grade": "B",
+ "params": 67,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

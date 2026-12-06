@@ -1,0 +1,17 @@
+{
+ "name": "CCIStrategy",
+ "file": "CCIStrategy.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "CCIStrategy.py",
+ "sha256": "c3b1f8b57850d12a1e1b4e1ec42e92b842b2384f439e177f9e711bd20d698aad",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

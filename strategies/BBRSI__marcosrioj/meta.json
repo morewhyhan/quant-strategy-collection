@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI",
+ "file": "BBRSI.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-stuff/BBRSI.py",
+ "sha256": "401702ec6f0523bd52be6736e262e70024876f202142276adfd75c2c5f5db3ac",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

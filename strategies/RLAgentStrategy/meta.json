@@ -1,0 +1,17 @@
+{
+ "name": "RLAgentStrategy",
+ "file": "RLAgentStrategy.py",
+ "repo": "coffeecloudgit/freqai-strategies",
+ "url": "https://github.com/coffeecloudgit/freqai-strategies",
+ "commit": "0dc2daadd6b3715c5bb450eba341c95d46a73041",
+ "path": "ReforceXY/user_data/strategies/RLAgentStrategy.py",
+ "sha256": "650d9ff91032c3f64f6faaa26701aac4df764b9dfde2a0112b129e363bde51af",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

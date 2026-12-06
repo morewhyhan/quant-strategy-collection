@@ -1,0 +1,20 @@
+{
+ "name": "RSIStrategy",
+ "file": "RSIStrategy.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/RSIStrategy.py",
+ "sha256": "896cbb4a0da7a491e37d262906e905df30781fa718850b1df6112d5c34ec3c9c",
+ "score": 33,
+ "grade": "B",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "RSIStrategy.json",
+  "RSIStrategy.json"
+ ]
+}

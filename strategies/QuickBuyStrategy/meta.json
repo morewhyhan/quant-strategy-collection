@@ -1,0 +1,17 @@
+{
+ "name": "QuickBuyStrategy",
+ "file": "QuickBuyStrategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "QuickBuyStrategy.py",
+ "sha256": "7ff610b1bed5a8fefe87455d43fb86afa97fe6644a21899ca32024f974ce108d",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

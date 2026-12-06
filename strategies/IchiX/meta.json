@@ -1,0 +1,17 @@
+{
+ "name": "IchiX",
+ "file": "ichix.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/ichix.py",
+ "sha256": "ac666f27c3206b7b6841fb17676d9f096a0d71c8d20726fe2f64b729feda8da2",
+ "score": 39,
+ "grade": "A",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

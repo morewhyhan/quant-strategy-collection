@@ -1,0 +1,17 @@
+{
+ "name": "OsirisElliottStrategy",
+ "file": "OsirisElliottStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisElliottStrategy.py",
+ "sha256": "9cb8d224e55ebc8c345e13f21fb379a68722b0ee943bdc987675e22c2bc68635",
+ "score": 54,
+ "grade": "A",
+ "params": 14,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

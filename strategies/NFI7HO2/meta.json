@@ -1,0 +1,17 @@
+{
+ "name": "NFI7HO2",
+ "file": "NFI7HO2.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NFI7HO2.py",
+ "sha256": "bb70aa6196beb442d61d79f5dc58574994c22f022d05f9b23609e3165859f691",
+ "score": 43,
+ "grade": "B",
+ "params": 749,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

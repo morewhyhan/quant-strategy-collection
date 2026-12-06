@@ -1,0 +1,17 @@
+{
+ "name": "TillsonT3Strategy",
+ "file": "TillsonT3Strategy.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "TillsonT3Strategy.py",
+ "sha256": "13c9246714fc9fc807bfc7b6b0f0237cbb91c2a4c0f2cf22a335038c250037e7",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

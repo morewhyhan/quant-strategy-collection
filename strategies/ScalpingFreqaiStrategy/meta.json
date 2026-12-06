@@ -1,0 +1,17 @@
+{
+ "name": "ScalpingFreqaiStrategy",
+ "file": "ScalpingFreqaiStrategy.py",
+ "repo": "stophobia/crypto-quant-lab",
+ "url": "https://github.com/stophobia/crypto-quant-lab",
+ "commit": "fac1161953e8fd1fe948f225b1eae248eaa1877a",
+ "path": "user_data/strategies/ScalpingFreqaiStrategy.py",
+ "sha256": "d25a4ff48478d2d9c6aaa1977e2bc6c31832c5a3deec33dc222d157e7ac7cb37",
+ "score": 42,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

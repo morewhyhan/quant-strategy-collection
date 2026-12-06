@@ -1,0 +1,17 @@
+{
+ "name": "S10_LFT_Aggressive_RegimeSwitch_Trend",
+ "file": "S10_LFT_Aggressive_RegimeSwitch_Trend.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S10_LFT_Aggressive_RegimeSwitch_Trend.py",
+ "sha256": "859564a4bd9dc9bf7afd93f872ceb2da9797ed598d441ffffe7f826019f3463b",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "ImpulseV1",
+ "file": "ImpulseV1.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "ImpulseV1.py",
+ "sha256": "ebaa7c304e04f2b7309f45199470c0ee08c68eb5fe9db21b11541edbb325ba38",
+ "score": 37,
+ "grade": "A",
+ "params": 17,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ImpulseV1.json",
+  "ImpulseV1.json"
+ ]
+}

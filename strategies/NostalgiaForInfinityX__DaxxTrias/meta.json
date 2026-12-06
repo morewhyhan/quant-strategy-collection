@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NostalgiaForInfinityX.py",
+ "repo": "DaxxTrias/NFI_FQ",
+ "url": "https://github.com/DaxxTrias/NFI_FQ",
+ "commit": "4f6b9a3f831ace10d07628fd50fbe0c17b93f724",
+ "path": "user_data/strategies/NostalgiaForInfinityX.py",
+ "sha256": "8dd0fad392886eba26623b267a51b84e2572d9864eda03880dec05909cfcbe27",
+ "score": 42,
+ "grade": "C",
+ "params": 0,
+ "indicators": 16,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

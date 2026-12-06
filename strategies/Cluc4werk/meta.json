@@ -1,0 +1,17 @@
+{
+ "name": "Cluc4werk",
+ "file": "Cluc4werk.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Cluc4werk.py",
+ "sha256": "9f4e7aaa40846e3c79b5dd4de309f60ab600cd8cf2e0e826b4e8e600acce9b51",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

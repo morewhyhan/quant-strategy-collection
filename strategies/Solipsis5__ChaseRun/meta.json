@@ -1,0 +1,20 @@
+{
+ "name": "Solipsis5",
+ "file": "Solipsis_v5.py",
+ "repo": "ChaseRun/trading-bot",
+ "url": "https://github.com/ChaseRun/trading-bot",
+ "commit": "622b408617c65218271996cf2d1b7e55dbbb74af",
+ "path": "user_data/strategies/Solipsis_v5.py",
+ "sha256": "ad29c610dda21b51ec85112d251042b7985924c61fa14186123b2d3ea8a4733f",
+ "score": 42,
+ "grade": "C",
+ "params": 25,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "custom_indicators"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

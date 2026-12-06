@@ -1,0 +1,17 @@
+{
+ "name": "x_strat",
+ "file": "bollinger_talib-keep.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "bb_riding/bollinger_talib-keep.py",
+ "sha256": "e4626061a3e60188c98c96c050e755bedb7da0d45ab6e4b6e18427db5d095e5b",
+ "score": 55,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

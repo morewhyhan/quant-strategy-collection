@@ -1,0 +1,17 @@
+{
+ "name": "EMA200StrongCross",
+ "file": "EMA200StrongCross.py",
+ "repo": "LuaySakr/zahma",
+ "url": "https://github.com/LuaySakr/zahma",
+ "commit": "ab34d520ce6b78861cd4d5bc5b1f301bb89c086b",
+ "path": "freqtrade/strategies/EMA200StrongCross.py",
+ "sha256": "b81725e3cde98cb0bd281ddce7eb594ff18893a1cb68fa9eb1957b9b03f717bb",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

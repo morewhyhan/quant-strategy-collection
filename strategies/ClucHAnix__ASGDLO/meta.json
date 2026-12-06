@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix",
+ "file": "ClucHAnix2.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "ClucHAnix2.py",
+ "sha256": "f15270e3c624a81683a6b6222a3424ac2341f4289df41ec3936cd0e2e72dcab0",
+ "score": 31,
+ "grade": "C",
+ "params": 5,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

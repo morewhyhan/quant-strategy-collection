@@ -1,0 +1,19 @@
+{
+ "name": "S1TrendFollow",
+ "file": "S1TrendFollow.py",
+ "repo": "toolazytoname/Sentinel",
+ "url": "https://github.com/toolazytoname/Sentinel",
+ "commit": "76edc3ad7718d38dbcdcb72dbb238065ee3f5a80",
+ "path": "deploy/user_data/strategies/S1TrendFollow.py",
+ "sha256": "5b5ce8b4c2be693004b3aa3330a921f96c05bff829bed23002cffe3662729519",
+ "score": 66,
+ "grade": "A",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base.py"
+ ]
+}

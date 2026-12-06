@@ -1,0 +1,17 @@
+{
+ "name": "Miku_PP_v3",
+ "file": "Miku_PP_v3.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Miku_PP_v3.py",
+ "sha256": "798d69d7631fb90c448ac09bb01f8c4c073f2dc8e58f080c361cdc1d57902057",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "BigWill",
+ "file": "BigWill.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/BigWill/user_data/strategies/BigWill.py",
+ "sha256": "c246949c3f1bfa20025d1b46d7f8342f872b3a4d88f816f03d05990f1c114b3c",
+ "score": 54,
+ "grade": "A",
+ "params": 12,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "BigWill.json",
+  "BigWill.json"
+ ]
+}

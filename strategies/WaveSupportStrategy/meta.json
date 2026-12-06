@@ -1,0 +1,17 @@
+{
+ "name": "WaveSupportStrategy",
+ "file": "WaveSupportStrategy.py",
+ "repo": "MBWu/learn_wave_trade",
+ "url": "https://github.com/MBWu/learn_wave_trade",
+ "commit": "8d376fcf7f16321d9808dc383fea87b66c4e2c89",
+ "path": "strategies/freqtrade/WaveSupportStrategy.py",
+ "sha256": "db324ba0c0c50f86280ec9d5a419a82b778e78f27d847a169c56db323c340cbf",
+ "score": 61,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

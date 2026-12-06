@@ -1,0 +1,17 @@
+{
+ "name": "botbaby",
+ "file": "botbaby.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "botbaby.py",
+ "sha256": "bbcb0677274e84852a35cc72b0f4972b30292696332cd1ec1010332d406ecd18",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

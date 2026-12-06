@@ -1,0 +1,20 @@
+{
+ "name": "SuperReversal_mtf",
+ "file": "SuperReversal_mtf.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/SuperReversal/user_data/strategies/SuperReversal_mtf.py",
+ "sha256": "eefd54ade79381f248e433121169481a6addb04251d542374b610a13299eaf89",
+ "score": 43,
+ "grade": "A",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SuperReversal_mtf.json",
+  "SuperReversal_mtf.json"
+ ]
+}

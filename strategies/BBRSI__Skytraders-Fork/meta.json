@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI",
+ "file": "bbrsi.py",
+ "repo": "Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "url": "https://github.com/Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "commit": "8b8fa1778691cf758f2a00c655b378d74abfb792",
+ "path": "strategies/bbrsi.py",
+ "sha256": "355b613f7b3e68e8055c1d8c9a806628d37f831849735058b0651c6227bc00dd",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

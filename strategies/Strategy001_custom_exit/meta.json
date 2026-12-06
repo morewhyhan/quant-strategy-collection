@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001_custom_exit",
+ "file": "Strategy001_custom_exit.py",
+ "repo": "alisalavati/freq",
+ "url": "https://github.com/alisalavati/freq",
+ "commit": "3e2e02c1ad04c0615440588910bea799d5999cf4",
+ "path": "user_data/strategies/Strategy001_custom_exit.py",
+ "sha256": "29fe29faee74daa565dc365389bf16891dbe41d8be8cc2d72bfb4ad9fd3bc750",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

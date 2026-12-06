@@ -1,0 +1,19 @@
+{
+ "name": "Ichimoku",
+ "file": "IchimokuStrat.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/Ichimoku/user_data/strategies/IchimokuStrat.py",
+ "sha256": "5321b42ee6559e27e22deb97315d9b1a0e113508fd79495fc0070a620f3c694d",
+ "score": 47,
+ "grade": "A",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "IchimokuStrat.json"
+ ]
+}

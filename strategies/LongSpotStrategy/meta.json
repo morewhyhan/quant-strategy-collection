@@ -1,0 +1,19 @@
+{
+ "name": "LongSpotStrategy",
+ "file": "LongSpotStrat.py",
+ "repo": "wtriantis/freqtrade_user_data",
+ "url": "https://github.com/wtriantis/freqtrade_user_data",
+ "commit": "e9c782a77ca9b6b9beb5869992e388a688f51205",
+ "path": "strategies/LongSpotStrat.py",
+ "sha256": "18510057bb48064daa853f710571c9624372b6f0f53eee40943cdab71c092d4e",
+ "score": 34,
+ "grade": "A",
+ "params": 3,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "LongSpotStrat.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Saturn5",
+ "file": "Saturn5.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Saturn5.py",
+ "sha256": "916824f746d7448d3f9817f23129003b6eb16099375aaa86faff761a3fa54ddd",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

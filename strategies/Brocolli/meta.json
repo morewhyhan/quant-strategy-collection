@@ -1,0 +1,17 @@
+{
+ "name": "Brocolli",
+ "file": "BrocolliV1.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Tsapu_T41-ML-brocolli/BrocolliV1.py",
+ "sha256": "1841b623e31c468e03c884f36dff82cdc90221e05a19b0e516902bff000f15ba",
+ "score": 21,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Strato",
+ "file": "strato.py",
+ "repo": "angrywatermelon69/Strato",
+ "url": "https://github.com/angrywatermelon69/Strato",
+ "commit": "08d4e4ecf283cdeaee1683c25cf3ccdb87cf3758",
+ "path": "strato.py",
+ "sha256": "4563c3014d4a84ee29a90db0b7cd17b871bfa1a3b8f809b0f4d8c5c04aaa41e7",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "template",
+ "file": "template.py",
+ "repo": "stash86/MultiMA_TSL",
+ "url": "https://github.com/stash86/MultiMA_TSL",
+ "commit": "07265bb3707e1a75526c84a2dc7f910861789b5f",
+ "path": "user_data/strategies/template.py",
+ "sha256": "3736ada2076495e0ad687c8547e46d496e60c5c68255ee3038c9e39d67d6c6ad",
+ "score": 70,
+ "grade": "A",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

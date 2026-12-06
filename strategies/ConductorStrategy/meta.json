@@ -1,0 +1,19 @@
+{
+ "name": "ConductorStrategy",
+ "file": "conductor.py",
+ "repo": "raphant/freqtrade-strategies",
+ "url": "https://github.com/raphant/freqtrade-strategies",
+ "commit": "7871b64f7dc45d5a713db8fa834c4f422dec8dda",
+ "path": "user_data/strategies/conductor/conductor.py",
+ "sha256": "50a05305a145802b8d144273f88179af8cec4bf152cdfb5debdcbb8eb79624ef",
+ "score": 21,
+ "grade": "C",
+ "params": 6,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

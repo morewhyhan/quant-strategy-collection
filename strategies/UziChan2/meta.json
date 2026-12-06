@@ -1,0 +1,17 @@
+{
+ "name": "UziChan2",
+ "file": "UziChan2.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "UziChan2.py",
+ "sha256": "5f1019bffeebbf082fc28cc16c1ccef36af950804e80db0293747fce77c755e7",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

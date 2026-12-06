@@ -1,0 +1,17 @@
+{
+ "name": "TDSequentialStrategy",
+ "file": "TDSequentialStrategy.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/berlinguyinca/TDSequentialStrategy.py",
+ "sha256": "1aa8a6ddca709036f865c61f073d4509a1ddee508e1a492145fe1e11aa0c8dfa",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

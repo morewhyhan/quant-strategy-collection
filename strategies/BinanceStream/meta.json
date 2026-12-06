@@ -1,0 +1,20 @@
+{
+ "name": "BinanceStream",
+ "file": "BinanceStream.py",
+ "repo": "TomtomEh/freqtrade-websocket",
+ "url": "https://github.com/TomtomEh/freqtrade-websocket",
+ "commit": "5374e15766b271a8b82a2ca22d9904f3ec3f8f24",
+ "path": "user_data/strategies/BinanceStream.py",
+ "sha256": "1872b20475b7cb76d6cb0382b76e4516fbc56f96be49d581a98e290327c20f85",
+ "score": 10,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "binance",
+  "talipp"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

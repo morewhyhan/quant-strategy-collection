@@ -1,0 +1,20 @@
+{
+ "name": "OsirisDNA",
+ "file": "OsirisDNA.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisDNA.py",
+ "sha256": "e6ef0f42d219e263f8feb0b1318a7a3680e17ae40878fc4170bdefa1e8f9d522",
+ "score": 49,
+ "grade": "A",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisDNA.json",
+  "OsirisDNA.json"
+ ]
+}

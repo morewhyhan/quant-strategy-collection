@@ -1,0 +1,20 @@
+{
+ "name": "CTIBS",
+ "file": "CTIBS.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "CTIBS.py",
+ "sha256": "986fd13cd6297f243db60b9f8ceb2fcb695867e3aa48af1d676841e74ca2c274",
+ "score": 37,
+ "grade": "A",
+ "params": 95,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "CTIBS.json",
+  "CTIBS.json"
+ ]
+}

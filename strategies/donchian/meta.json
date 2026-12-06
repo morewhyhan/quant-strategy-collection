@@ -1,0 +1,22 @@
+{
+ "name": "donchian",
+ "file": "donchian.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/Donchian/user_data/strategies/donchian.py",
+ "sha256": "5d2955c481bbc1005dfddc650d3f6ad1d04179c24efa45a73d751cfe457ebe8d",
+ "score": 24,
+ "grade": "C",
+ "params": 1,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "yfinance"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "donchian.json",
+  "donchian.json"
+ ]
+}

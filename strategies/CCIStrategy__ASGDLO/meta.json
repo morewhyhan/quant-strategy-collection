@@ -1,0 +1,17 @@
+{
+ "name": "CCIStrategy",
+ "file": "CCIStrategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "CCIStrategy.py",
+ "sha256": "b0c297deb3216a1a708150f784bd57808d3297ab79daceec6035fbd7bfc469f7",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

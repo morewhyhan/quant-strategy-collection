@@ -1,0 +1,17 @@
+{
+ "name": "S5_LFT_Conservative_MTF_TrendReversal",
+ "file": "S5_LFT_Conservative_MTF_TrendReversal.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S5_LFT_Conservative_MTF_TrendReversal.py",
+ "sha256": "fae7e5ac2312ccb7fc6190d194669c5986895743bd24b7c5cc75b9d2c33277b2",
+ "score": 50,
+ "grade": "A",
+ "params": 4,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

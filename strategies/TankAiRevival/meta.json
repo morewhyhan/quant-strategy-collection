@@ -1,0 +1,17 @@
+{
+ "name": "TankAiRevival",
+ "file": "TankAiRevivalFuturesNew.py",
+ "repo": "metinbarut/lstm",
+ "url": "https://github.com/metinbarut/lstm",
+ "commit": "243349a45f8bb2927af3889902f4ba0b55d093ee",
+ "path": "tankai_rev_lstm/user_data/strategies/TankAiRevivalFuturesNew.py",
+ "sha256": "361676c7238afa3d10ebe0bb8da3acc8735c7f52063c794cec736fcbaf484270",
+ "score": 57,
+ "grade": "A",
+ "params": 27,
+ "indicators": 11,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

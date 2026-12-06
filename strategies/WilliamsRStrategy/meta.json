@@ -1,0 +1,17 @@
+{
+ "name": "WilliamsRStrategy",
+ "file": "WilliamsRStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/WilliamsRStrategy.py",
+ "sha256": "5f5a66542bb7292a9b8f146e01cf4ac8b4a7ea8e23dd8b5967a33d714ce8af38",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

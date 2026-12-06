@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV56",
+ "file": "NostalgiaForInfinityV56.py",
+ "repo": "sparkitup88/FQ_NFI",
+ "url": "https://github.com/sparkitup88/FQ_NFI",
+ "commit": "173a9d7ee97f575bb73b58a6abc8ef08ee528614",
+ "path": "NostalgiaForInfinityV56.py",
+ "sha256": "7e7f41e1393e4901da0980c89c44632094c42038b9091af3c3ee517f9dfbbfe5",
+ "score": 69,
+ "grade": "A",
+ "params": 9,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001",
+ "file": "Strategy001.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/Strategy001.py",
+ "sha256": "9b014eaf9a8ba611fc2bf2200d13a463aa200540e17034e16ade41010abd3cbe",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 4,
+ "siblings": []
+}

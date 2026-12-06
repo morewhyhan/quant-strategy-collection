@@ -1,0 +1,19 @@
+{
+ "name": "MyStrategy",
+ "file": "freqtrade_strategy.py",
+ "repo": "ipqhjjybj/trade_strategy",
+ "url": "https://github.com/ipqhjjybj/trade_strategy",
+ "commit": "b560f6b414922284dcc58b1b355ed129c2a6285e",
+ "path": "tumbler/template/freqtrade_strategy.py",
+ "sha256": "a3452a63d190e885d0d34fe8eb1a61d71c875df01055d8b3bee78dc11569d60b",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "tumbler"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

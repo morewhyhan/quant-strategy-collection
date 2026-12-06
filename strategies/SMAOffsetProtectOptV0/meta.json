@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffsetProtectOptV0",
+ "file": "SMAOffsetProtectOptV0.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/SMAOffsetProtectOptV0.py",
+ "sha256": "ba358abb0b7bbcc16603229516ff04563b20e1519fe1b6c7e061b748ad6fa948",
+ "score": 46,
+ "grade": "B",
+ "params": 11,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

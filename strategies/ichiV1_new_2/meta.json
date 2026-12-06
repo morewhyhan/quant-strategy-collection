@@ -1,0 +1,17 @@
+{
+ "name": "ichiV1_new_2",
+ "file": "ichi_v1-new-2.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/ichi_v1-new-2.py",
+ "sha256": "3952bde30fe37b59c9d5d3229677cdb86a80b0213ffdfc0edd948e9a22ac63f5",
+ "score": 51,
+ "grade": "B",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

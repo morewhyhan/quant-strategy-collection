@@ -1,0 +1,17 @@
+{
+ "name": "WaveTrend",
+ "file": "wavetrend.py",
+ "repo": "adevrent/freqtrade_custom_strats",
+ "url": "https://github.com/adevrent/freqtrade_custom_strats",
+ "commit": "37058c4d7da343ba59e8d0b6b6d84a95024789b0",
+ "path": "strats/wavetrend.py",
+ "sha256": "87e4dcbb8940491a815bf8c1ebb7ee38eaea53a67d8abb06bd5b8de644fbe0e6",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

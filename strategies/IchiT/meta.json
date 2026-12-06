@@ -1,0 +1,17 @@
+{
+ "name": "IchiT",
+ "file": "ichit.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/ichit.py",
+ "sha256": "d52766c88517af50d9f5b18c745de607ddc0cdac136fe53fd8c65dd5b029d00f",
+ "score": 37,
+ "grade": "A",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

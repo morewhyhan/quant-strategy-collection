@@ -1,0 +1,17 @@
+{
+ "name": "E0V1E_53_Sharpe",
+ "file": "E0V1E_53_Sharpe.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ynstf_Good-Freqtrade-Strategies/E0V1E_53_Sharpe.py",
+ "sha256": "3625ca744f94d00284876ac4060a68c50a4aff255f4dae1e0fe5d1fd12831e78",
+ "score": 46,
+ "grade": "A",
+ "params": 7,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

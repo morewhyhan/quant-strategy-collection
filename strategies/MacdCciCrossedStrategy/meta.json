@@ -1,0 +1,17 @@
+{
+ "name": "MacdCciCrossedStrategy",
+ "file": "MacdCciCrossedStrategy.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/MacdCciCrossedStrategy.py",
+ "sha256": "8f5f21b550504c5217d1c465eb00212084f05d59f7e432147a0712d13bff5292",
+ "score": 37,
+ "grade": "B",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

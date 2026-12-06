@@ -1,0 +1,17 @@
+{
+ "name": "Minmax",
+ "file": "MinmaxF.py",
+ "repo": "GeorgeMurAlkh/freqtrade-stuff",
+ "url": "https://github.com/GeorgeMurAlkh/freqtrade-stuff",
+ "commit": "c9dc4bc74738080d643009bb31d57c3920904176",
+ "path": "user_data/strategies/MinmaxF.py",
+ "sha256": "b69e76191caee9b44a2f0bc47bc583e59568d90a4838b35c62c10b219b9ef52c",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

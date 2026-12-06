@@ -1,0 +1,17 @@
+{
+ "name": "FrayStratBTC",
+ "file": "FRAYSTRAT-BTCUSDT-1H.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "FRAYSTRAT-BTCUSDT-1H.py",
+ "sha256": "16634765d8c524b856809e7ed8a75801ef5c8e4a0176909449085a267d4bc0ce",
+ "score": 42,
+ "grade": "B",
+ "params": 5,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

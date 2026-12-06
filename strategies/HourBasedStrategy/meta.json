@@ -1,0 +1,17 @@
+{
+ "name": "HourBasedStrategy",
+ "file": "HourBasedStrategy.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/HourBasedStrategy.py",
+ "sha256": "5ab04deba5278afea3dcabea0ba370c9528c57dfa91ad916259a5c1bba6c5111",
+ "score": 39,
+ "grade": "B",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

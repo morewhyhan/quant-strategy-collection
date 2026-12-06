@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_stepped_fullcomment",
+ "file": "sma_sl_stepped_fullcomment.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_stepped_fullcomment.py",
+ "sha256": "3dadf9460fda3d063473e10c14b77c217122814e53a5978a80282b1ecb625279",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

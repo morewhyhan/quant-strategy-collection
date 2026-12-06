@@ -1,0 +1,17 @@
+{
+ "name": "QQESupertrendStrategy",
+ "file": "QQESupertrendStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/QQESupertrendStrategy.py",
+ "sha256": "f6863706541b5a98bc8528500c159bb8799f35d6ef51714eba22bd14f1ecdad2",
+ "score": 47,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

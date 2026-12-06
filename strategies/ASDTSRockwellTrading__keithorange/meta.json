@@ -1,0 +1,17 @@
+{
+ "name": "ASDTSRockwellTrading",
+ "file": "ASDTSRockwellTrading.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ASDTSRockwellTrading.py",
+ "sha256": "58ee823e52dbf7def502c7cf069c4bca56d8198eb5037fc007856d27529e8968",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

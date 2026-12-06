@@ -1,0 +1,17 @@
+{
+ "name": "XSMomentumStrategy_V01",
+ "file": "XSMomentumStrategy_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/XSMomentumStrategy_V01.py",
+ "sha256": "458ff0cfe6f0a871061b40c922997621a96d4ca28fec970268bbc9cc5d1f1d8e",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Divergences",
+ "file": "divergences.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/divergences.py",
+ "sha256": "3a3a37e7f67d3e3bee213bf0626d57f59e53ba73382580572ad1d25c6eeb9f6c",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

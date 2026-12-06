@@ -1,0 +1,17 @@
+{
+ "name": "E0V1E",
+ "file": "E0V1E.py",
+ "repo": "skeep83/CryptoScript",
+ "url": "https://github.com/skeep83/CryptoScript",
+ "commit": "28b0db04f742cb42e6e9eee60c81ad25e6dba846",
+ "path": "strategies/E0V1E.py",
+ "sha256": "6021cefd7d45b5cdce537fdabe950acbc29ac7a11b1351b61b9e375eda1f922d",
+ "score": 47,
+ "grade": "A",
+ "params": 16,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

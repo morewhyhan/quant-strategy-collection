@@ -1,0 +1,19 @@
+{
+ "name": "NFIX_BB_RPB",
+ "file": "NFIX_BB_RPB.py",
+ "repo": "jilv220/BB_RPB_TSL",
+ "url": "https://github.com/jilv220/BB_RPB_TSL",
+ "commit": "33f83596e23ca214ef12352802aa798cb986b236",
+ "path": "NFIX_BB_RPB.py",
+ "sha256": "57427c3aa590bd20c5788239bb1d12d44b5029d3e35a5fb5e2364bf7cca79a00",
+ "score": 38,
+ "grade": "C",
+ "params": 0,
+ "indicators": 16,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

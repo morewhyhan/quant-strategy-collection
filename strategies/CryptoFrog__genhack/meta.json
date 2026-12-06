@@ -1,0 +1,23 @@
+{
+ "name": "CryptoFrog",
+ "file": "ce.py",
+ "repo": "genhack/ft_my",
+ "url": "https://github.com/genhack/ft_my",
+ "commit": "1f583dc75b2081c9c261211952916733a98e8617",
+ "path": "ce.py",
+ "sha256": "940b5358efcc99e84f897bc149057b80743c5badb60200a441391bd69cd693bb",
+ "score": 35,
+ "grade": "C",
+ "params": 30,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "CryptoFrog.json"
+ ]
+}

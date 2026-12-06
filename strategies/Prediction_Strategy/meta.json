@@ -1,0 +1,19 @@
+{
+ "name": "Prediction_Strategy",
+ "file": "Prediction_Strategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Prediction_Strategy.py",
+ "sha256": "cb4c9523b5b38a9bc87112156d573affc87b23cdeadc328bbd33071c10d2d55b",
+ "score": 4,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "catboost"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

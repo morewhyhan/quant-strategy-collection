@@ -1,0 +1,17 @@
+{
+ "name": "glassnodeBooleanStrategy",
+ "file": "glassnodeStrat.py",
+ "repo": "wtriantis/freqtrade_user_data",
+ "url": "https://github.com/wtriantis/freqtrade_user_data",
+ "commit": "e9c782a77ca9b6b9beb5869992e388a688f51205",
+ "path": "strategies/glassnodeStrat.py",
+ "sha256": "2c9677c254fabdb9a443dbdd8034baca8bda06495dd50bf723309eb35d0392fd",
+ "score": 40,
+ "grade": "A",
+ "params": 40,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

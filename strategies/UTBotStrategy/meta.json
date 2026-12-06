@@ -1,0 +1,17 @@
+{
+ "name": "UTBotStrategy",
+ "file": "UT_BOT_Strategy.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "archieved/UT_BOT_Strategy.py",
+ "sha256": "7a684519f5017a5b210e5c4953411da9be0d98704f4ed64f36f78f48dc11b04c",
+ "score": 42,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BcmbigzV1",
+ "file": "BcmbigzV1.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BcmbigzV1.py",
+ "sha256": "bdf457464be5b1b864c0964a89c3ea78ed6b008a1b5c8b15d21aa339cfa43c04",
+ "score": 40,
+ "grade": "B",
+ "params": 30,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

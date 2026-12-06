@@ -1,0 +1,17 @@
+{
+ "name": "Supertrend",
+ "file": "Supertrend_commented.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "supertrend-soriano/Supertrend_commented.py",
+ "sha256": "7ce893f948ad2a830abd83de1d4ea666cf414ea04c06cd852f31f1a76c836312",
+ "score": 66,
+ "grade": "B",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

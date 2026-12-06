@@ -1,0 +1,17 @@
+{
+ "name": "Cenderawasih_3",
+ "file": "cavendish.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/cavendish.py",
+ "sha256": "024fba4982f6b1a3bc96346dfaa1a33225f9a3648aefb7fdc162932658f30a70",
+ "score": 67,
+ "grade": "A",
+ "params": 14,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

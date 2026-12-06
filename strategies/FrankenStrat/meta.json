@@ -1,0 +1,17 @@
+{
+ "name": "FrankenStrat",
+ "file": "FrankenStrat.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/FrankenStrat.py",
+ "sha256": "52f8bcaf5112ff2bf37b055f470588ea1acf94a757925b87de34b745eacab7bd",
+ "score": 51,
+ "grade": "B",
+ "params": 5,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Helkin",
+ "file": "helkin.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/helkin.py",
+ "sha256": "2e7154f486dc1a88d80f6bcdc8afafd661e9958a865f7e80ed7fba44c665e8f6",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

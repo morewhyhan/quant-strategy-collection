@@ -1,0 +1,17 @@
+{
+ "name": "Low_BBHO2",
+ "file": "Low_BBHO2.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/Low_BBHO2.py",
+ "sha256": "7e0a0897377d666767a1401844b9f307a9f1d025f46c00cb7719b28a88ed42e9",
+ "score": 21,
+ "grade": "B",
+ "params": 1,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

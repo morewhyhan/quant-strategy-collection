@@ -1,0 +1,17 @@
+{
+ "name": "EmaEnsemble",
+ "file": "EmaEnsemble.py",
+ "repo": "Chshjohnnyhappy119/btc-strategy-lab",
+ "url": "https://github.com/Chshjohnnyhappy119/btc-strategy-lab",
+ "commit": "b68a5518b4a3eba2fde1733160d7d7de356023b5",
+ "path": "user_data/strategies/EmaEnsemble.py",
+ "sha256": "8635f1310444f2da045b8871d065ecf064e7a7f7ab0e39461c444436d841efbb",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

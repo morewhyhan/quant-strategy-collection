@@ -1,0 +1,17 @@
+{
+ "name": "KNNStrategy",
+ "file": "knn_strategy.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "archieved/knn_strategy.py",
+ "sha256": "d87ddd0d3688e5a2f21b8d104e915537c5e6cdb48a597aacc26ba9675717136f",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

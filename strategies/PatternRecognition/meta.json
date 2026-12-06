@@ -1,0 +1,17 @@
+{
+ "name": "PatternRecognition",
+ "file": "PatternRecognition.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "PatternRecognition.py",
+ "sha256": "cce61e4af8ed3cb8e78a5d9713aba7891ec08d1bdb1da9911c3f550424db795d",
+ "score": 35,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

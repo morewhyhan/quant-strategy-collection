@@ -1,0 +1,17 @@
+{
+ "name": "OsirisFunnelV3",
+ "file": "OsirisFunnelV3.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisFunnelV3.py",
+ "sha256": "42f7c17dd07b64d8d6ef1990f4eb8895b7cd181cec5fa35dc975d9df472a2d1c",
+ "score": 42,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

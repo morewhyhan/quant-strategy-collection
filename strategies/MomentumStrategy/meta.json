@@ -1,0 +1,17 @@
+{
+ "name": "MomentumStrategy",
+ "file": "MomentumStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/MomentumStrategy.py",
+ "sha256": "840cb92b6a718449d449db3d43830b80b7f39c037bb533f4e7bafc7b7bfa2948",
+ "score": 84,
+ "grade": "A",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

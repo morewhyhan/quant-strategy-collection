@@ -1,0 +1,17 @@
+{
+ "name": "AroonTrendStrategy",
+ "file": "AroonTrendStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/AroonTrendStrategy.py",
+ "sha256": "41791b31b534faa633b6429ac7d360b8342b7fb62d9d6fccb542d5d8bec7ae56",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "ClucCrypROI",
+ "file": "ClucCrypROI.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "ClucCrypROI.py",
+ "sha256": "34f2adcd1b6cf7bc31d4113c4abb83a077bf1ba98409669681271e3525da3508",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

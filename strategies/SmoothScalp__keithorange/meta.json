@@ -1,0 +1,17 @@
+{
+ "name": "SmoothScalp",
+ "file": "SmoothScalp.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "SmoothScalp.py",
+ "sha256": "e32a8f758d8d57876210d479576e7e415ff924400b8d037bb0f30799cd801a5b",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

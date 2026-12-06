@@ -1,0 +1,41 @@
+{
+  "strategy_name": "OsirisFlow",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "buy_aggression": 2.621,
+      "buy_big_imbalance": 0.053,
+      "buy_buy_ratio": 0.738,
+      "buy_delta_zscore": 1.697,
+      "buy_score_min": 10,
+      "buy_vol_spike": 1.592,
+      "sell_aggression": 0.804,
+      "sell_big_imbalance": -0.17,
+      "sell_buy_ratio": 0.401,
+      "sell_delta_zscore": 1.388
+    },
+    "sell": {
+      "exit_absorption_thr": 3.626,
+      "exit_delta_reversal": 2.401
+    },
+    "roi": {
+      "0": 0.08,
+      "25": 0.049,
+      "61": 0.038,
+      "140": 0
+    },
+    "stoploss": {
+      "stoploss": -0.137
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.248,
+      "trailing_stop_positive_offset": 0.302,
+      "trailing_only_offset_is_reached": true
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-27 21:18:31.869148+00:00"
+}

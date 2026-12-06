@@ -1,0 +1,17 @@
+{
+ "name": "UltimateMomentumIndicator",
+ "file": "UltimateMomentumIndicator.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "UltimateMomentumIndicator.py",
+ "sha256": "9b3eeaf6f377fa6e9bf0e3745e98e57abf17b32de0c429e0233370e48f4ca66b",
+ "score": 38,
+ "grade": "B",
+ "params": 6,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

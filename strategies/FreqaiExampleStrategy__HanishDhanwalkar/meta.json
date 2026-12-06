@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiExampleStrategy",
+ "file": "FreqaiExampleStrategy.py",
+ "repo": "HanishDhanwalkar/VisionTrade",
+ "url": "https://github.com/HanishDhanwalkar/VisionTrade",
+ "commit": "11dcd4856a70fb38b834570821941be46d9dabfd",
+ "path": "fretrade_templates/FreqaiExampleStrategy.py",
+ "sha256": "1400bea7d9ab374af6c7945c8039b58015f561748e3e5f15594a8273e75f710e",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

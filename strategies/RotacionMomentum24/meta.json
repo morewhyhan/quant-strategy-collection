@@ -1,0 +1,19 @@
+{
+ "name": "RotacionMomentum24",
+ "file": "rotacion_momentum.py",
+ "repo": "Artesania-Honuras/OpenBB",
+ "url": "https://github.com/Artesania-Honuras/OpenBB",
+ "commit": "1fb5e784ce4657e71d6fcbd4ede0170275073998",
+ "path": "strategies/rotacion_momentum.py",
+ "sha256": "ce11d443032b7ef5a8c12492e96ee6bf5cb82aac7aa7a6fa2506aa6a49e83560",
+ "score": 39,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "rotacion_nucleo.py"
+ ]
+}

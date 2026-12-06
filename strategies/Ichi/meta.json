@@ -1,0 +1,17 @@
+{
+ "name": "Ichi",
+ "file": "ichi.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/ichi.py",
+ "sha256": "ad47662e9286887d2c2b47939c74907360dd03f95402249c1708723225ab7bc4",
+ "score": 39,
+ "grade": "A",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

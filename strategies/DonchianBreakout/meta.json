@@ -1,0 +1,17 @@
+{
+ "name": "DonchianBreakout",
+ "file": "DonchianBreakout.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/DonchianBreakout.py",
+ "sha256": "a12c7567e5f9cf996ecf091c2f017cf0a3d66196e4bdf574896ed26bbd339ac5",
+ "score": 60,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

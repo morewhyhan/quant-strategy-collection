@@ -1,0 +1,19 @@
+{
+ "name": "SMAOffset_Hippocritical_dca",
+ "file": "SMAOffset_Hippocritical_dca.py",
+ "repo": "samgermain/thothmind-flask-server",
+ "url": "https://github.com/samgermain/thothmind-flask-server",
+ "commit": "307174b730d6eea6bbb4b47d7626e07b8af4b434",
+ "path": "SMAOffset_Hippocritical_dca.py",
+ "sha256": "a4dea0da037a76596a22800da476aa9c29d3eed79b5aa3f02f1682faf348dc70",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "freqtrade_parameters.py"
+ ]
+}

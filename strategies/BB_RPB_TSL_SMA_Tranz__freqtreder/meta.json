@@ -1,0 +1,21 @@
+{
+ "name": "BB_RPB_TSL_SMA_Tranz",
+ "file": "BB_RPB_TSL_SMA_Tranz_1_5_2_MAIN.py",
+ "repo": "freqtreder/githiv",
+ "url": "https://github.com/freqtreder/githiv",
+ "commit": "5c9faa0ddd737ebdf2844ef94439717824bf2a00",
+ "path": "BB_RPB_TSL_SMA_Tranz_1_5_2_MAIN.py",
+ "sha256": "75c4338b4569d379f2d7a4009732b3071601da98630779bcb80f444e436ec4ab",
+ "score": 35,
+ "grade": "C",
+ "params": 547,
+ "indicators": 16,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta",
+  "rapidjson",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

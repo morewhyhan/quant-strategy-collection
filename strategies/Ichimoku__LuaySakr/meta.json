@@ -1,0 +1,17 @@
+{
+ "name": "Ichimoku",
+ "file": "ichimoku.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/ichimoku.py",
+ "sha256": "c4b8555a4f00f995172ea107effa44d591329fa3001be316aa581cbe7a42f5a0",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

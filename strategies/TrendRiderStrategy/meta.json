@@ -1,0 +1,17 @@
+{
+ "name": "TrendRiderStrategy",
+ "file": "TrendRiderStrategy.py",
+ "repo": "darkvolg/Trading",
+ "url": "https://github.com/darkvolg/Trading",
+ "commit": "88756b47c35381bc3e58bd8cb0adb97ff96fe773",
+ "path": "FreqtradeBot/user_data/strategies/TrendRiderStrategy.py",
+ "sha256": "6426ed903d6d4644f4fb037069399c7c379c17947052858dc1e33f8fdb11315d",
+ "score": 87,
+ "grade": "A",
+ "params": 9,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

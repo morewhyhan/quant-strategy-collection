@@ -1,0 +1,17 @@
+{
+ "name": "lambotest",
+ "file": "lambo_testing.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "lambo_testing.py",
+ "sha256": "1478e1bd438c9a135c2b1d8d4b7de805b620c0e0e513cd59c7646e27e769c989",
+ "score": 43,
+ "grade": "B",
+ "params": 8,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

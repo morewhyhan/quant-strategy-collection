@@ -1,0 +1,17 @@
+{
+ "name": "Cluc5werk",
+ "file": "Cluc5werk.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Cluc5werk.py",
+ "sha256": "177d8129f4219afa755c5564398eae4385f679ef66a3627c31e22281ab1dd66d",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

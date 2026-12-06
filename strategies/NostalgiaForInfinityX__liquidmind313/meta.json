@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NFIXMod1.3_TraNz.py",
+ "repo": "liquidmind313/freqtrade-algos",
+ "url": "https://github.com/liquidmind313/freqtrade-algos",
+ "commit": "34b2240e20e7a27cc394b75b81d36c01cf5c8b9b",
+ "path": "NFIXMod1.3_TraNz.py",
+ "sha256": "126788382bdf1295d309491e704625296924df833186aae89a1803de831b4b58",
+ "score": 38,
+ "grade": "C",
+ "params": 0,
+ "indicators": 16,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

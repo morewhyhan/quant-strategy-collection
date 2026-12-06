@@ -1,0 +1,20 @@
+{
+ "name": "AIAgentTradingStrategy",
+ "file": "AIAgentTradingStrategy_MultiTimeframe.py",
+ "repo": "cyberjunky/AI-Agent-Trading-System",
+ "url": "https://github.com/cyberjunky/AI-Agent-Trading-System",
+ "commit": "c1d6531fab5517be4243cd0b276d45b55d9735f9",
+ "path": "strategies/AIAgentTradingStrategy_MultiTimeframe.py",
+ "sha256": "c5e074781621d9a242a6dfea48fec378d57a656490af103fc53f0bdad23df8a6",
+ "score": 41,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "ai_agent",
+  "dotenv"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

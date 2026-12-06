@@ -1,0 +1,17 @@
+{
+ "name": "TestSt",
+ "file": "FadxSmaStrategy.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "archieved/FadxSmaStrategy.py",
+ "sha256": "fbca83c9c83d74b83e001de820dd2742ea718066de4749b87a121c80b5fd5c6f",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

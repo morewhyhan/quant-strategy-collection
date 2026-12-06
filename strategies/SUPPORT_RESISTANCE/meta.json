@@ -1,0 +1,20 @@
+{
+ "name": "SUPPORT_RESISTANCE",
+ "file": "SUPPORT_RESISTANCE.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Experiences/SUPPORT_RESISTANCE/user_data/strategies/SUPPORT_RESISTANCE.py",
+ "sha256": "853541d9aef5aad161d94de249bb50f816e8e323f072d162c6e5c42815e757de",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SUPPORT_RESISTANCE.json",
+  "SUPPORT_RESISTANCE.json"
+ ]
+}

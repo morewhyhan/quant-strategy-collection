@@ -1,0 +1,17 @@
+{
+ "name": "NFI5MO",
+ "file": "nfi5mo.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/nfi5mo.py",
+ "sha256": "44fd7912942190c36270f94b12b26081ecbc95b1124520cc62d54e0f3e03f644",
+ "score": 46,
+ "grade": "A",
+ "params": 146,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

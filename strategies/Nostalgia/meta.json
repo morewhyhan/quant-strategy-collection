@@ -1,0 +1,19 @@
+{
+ "name": "Nostalgia",
+ "file": "Nostalgia.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "Nostalgia.py",
+ "sha256": "4e500046baac4b41e7c5cdef6d5270f6f3e10576c53c9a8fbbe80128fe898ca0",
+ "score": 45,
+ "grade": "C",
+ "params": 962,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

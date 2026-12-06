@@ -1,0 +1,17 @@
+{
+ "name": "Macddema",
+ "file": "Macddema.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "Macddema.py",
+ "sha256": "1e9d075dad8f77207aa7bde85c6d8e7ba0e454e583426d68243b713d19d4889c",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

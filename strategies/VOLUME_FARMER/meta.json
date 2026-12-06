@@ -1,0 +1,20 @@
+{
+ "name": "VOLUME_FARMER",
+ "file": "VOLUME_FARMER.py",
+ "repo": "djienne/VOLUME_FARMER_HL",
+ "url": "https://github.com/djienne/VOLUME_FARMER_HL",
+ "commit": "58658c99f5e697ccf5f9b16df73b7b73caea0583",
+ "path": "user_data/strategies/VOLUME_FARMER.py",
+ "sha256": "2a3c4874c2bc7683f4f2e04b2d303f1b9955297e9331b494a4b8cb8ee46c7f6f",
+ "score": 18,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "eth_account",
+  "hyperliquid"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

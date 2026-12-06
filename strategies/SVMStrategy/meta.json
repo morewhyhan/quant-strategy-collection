@@ -1,0 +1,17 @@
+{
+ "name": "SVMStrategy",
+ "file": "SVMStrategy.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "archieved/SVMStrategy.py",
+ "sha256": "fd079b2552ce1fe8c671f89f617c03d361de5655b26858f0ab14e970ef17a9f4",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

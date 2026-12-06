@@ -1,0 +1,17 @@
+{
+ "name": "BB_RTR",
+ "file": "BB_RTR.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/BB_RTR.py",
+ "sha256": "cb984e5d3d0777596de5a88223faa966412a49e47f312c38b136092e41a4f31d",
+ "score": 53,
+ "grade": "B",
+ "params": 64,
+ "indicators": 13,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

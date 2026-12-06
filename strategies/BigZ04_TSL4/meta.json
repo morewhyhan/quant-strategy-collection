@@ -1,0 +1,17 @@
+{
+ "name": "BigZ04_TSL4",
+ "file": "BigZ04_TSL4.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "BigZ04_TSL4.py",
+ "sha256": "98169a55d041b30e0c9647999629f6cbaab01797947c51c9fdff32ecd3616c93",
+ "score": 53,
+ "grade": "B",
+ "params": 45,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

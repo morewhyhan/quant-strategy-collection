@@ -1,0 +1,17 @@
+{
+ "name": "S6_LFT_Progressive_Momentum_Rotation",
+ "file": "S6_LFT_Progressive_Momentum_Rotation.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S6_LFT_Progressive_Momentum_Rotation.py",
+ "sha256": "67544c0fe16159bc5a6e25df195d813a272abf10d21f46acf437adac287459b6",
+ "score": 44,
+ "grade": "A",
+ "params": 3,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

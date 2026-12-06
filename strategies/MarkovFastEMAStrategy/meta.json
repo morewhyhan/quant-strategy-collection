@@ -1,0 +1,17 @@
+{
+ "name": "MarkovFastEMAStrategy",
+ "file": "MarkovFastEMAStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.MarkovFastEMA/MarkovFastEMAStrategy.py",
+ "sha256": "0ec1fd05f44695199cde207a00bc65be97db6d0140407c432db17db3edcc33ab",
+ "score": 44,
+ "grade": "A",
+ "params": 13,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

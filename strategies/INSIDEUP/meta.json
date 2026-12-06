@@ -1,0 +1,19 @@
+{
+ "name": "INSIDEUP",
+ "file": "INSIDEUP.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "INSIDEUP.py",
+ "sha256": "2dabf714aff9458d658dfbbcd8665b8f534c1ea46c4331ba7b3e4c056b40211d",
+ "score": 11,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

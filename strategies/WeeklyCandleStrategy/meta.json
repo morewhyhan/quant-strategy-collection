@@ -1,0 +1,17 @@
+{
+ "name": "WeeklyCandleStrategy",
+ "file": "bullish_week_strategy.py",
+ "repo": "henryle97/freqtrade_strategy",
+ "url": "https://github.com/henryle97/freqtrade_strategy",
+ "commit": "d7eab093755c4f8dfaff009fe9861938ac0b1372",
+ "path": "user_data_weekly/strategies/bullish_week_strategy.py",
+ "sha256": "20abb0f18a237eeb1a29f74fb601185d8f6ea7d82f23acb7908adb591b39b19d",
+ "score": 31,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

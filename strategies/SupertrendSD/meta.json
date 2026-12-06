@@ -1,0 +1,17 @@
+{
+ "name": "SupertrendSD",
+ "file": "SupertrendSD.py",
+ "repo": "teguh11/botbot2",
+ "url": "https://github.com/teguh11/botbot2",
+ "commit": "b6a117c10497dc2f567d40f8f5054691a76b4665",
+ "path": "user_data/strategies/SupertrendSD.py",
+ "sha256": "943650ebc695e3a747749e5cd8f62fa8946d0f1c128db40555a053f19e98d042",
+ "score": 55,
+ "grade": "A",
+ "params": 5,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

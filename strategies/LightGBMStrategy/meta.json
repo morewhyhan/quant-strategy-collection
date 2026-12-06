@@ -1,0 +1,19 @@
+{
+ "name": "LightGBMStrategy",
+ "file": "LightGBMStrategy.py",
+ "repo": "djienne/ML_Trading_Strategy_Crypto_BTC_LightGBM_Jansen",
+ "url": "https://github.com/djienne/ML_Trading_Strategy_Crypto_BTC_LightGBM_Jansen",
+ "commit": "1274eac3f8e02ddce6be7ff3b48887a971932f35",
+ "path": "freqtrade_live/user_data/strategies/LightGBMStrategy.py",
+ "sha256": "8d1b3b4cf2865525bc6ed32e34d8bc650390610c030aa3bfb86ba4fd5dc1c7fb",
+ "score": 45,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [
+  "src"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "KamaWeeklyStrategy",
+ "file": "kama_weekly_strategy.py",
+ "repo": "redace85/freq_trader_research",
+ "url": "https://github.com/redace85/freq_trader_research",
+ "commit": "200fcc949aa17d8f6986d3260116438168a2b01b",
+ "path": "user_data/strategies/kama_weekly_strategy.py",
+ "sha256": "124a82650d9bfb137af6d307a44da0cdb04f766371b03d270251122fea1bd3fb",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

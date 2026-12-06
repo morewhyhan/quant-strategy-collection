@@ -1,0 +1,19 @@
+{
+ "name": "DollneiTestStrategy",
+ "file": "dollnei_test_strategy.py",
+ "repo": "dollin/freq_trade_strategies",
+ "url": "https://github.com/dollin/freq_trade_strategies",
+ "commit": "12ca48450fa0329b4b13eff41479c5d120f6bf64",
+ "path": "strategies/dollnei_test_strategy.py",
+ "sha256": "c54b80d0fa29c1cd55cbde3e8512f0b545147e9409b302a46057722a7b92480c",
+ "score": 11,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base_strategy.py"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "FAdxSmaStrategy",
+ "file": "FAdxSmaStrategy.py",
+ "repo": "alisalavati/freq",
+ "url": "https://github.com/alisalavati/freq",
+ "commit": "3e2e02c1ad04c0615440588910bea799d5999cf4",
+ "path": "user_data/strategies/futures/FAdxSmaStrategy.py",
+ "sha256": "1f42a590e915604f8df35be6623543873f7f2e1481adc66955546630d3a92ffb",
+ "score": 49,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

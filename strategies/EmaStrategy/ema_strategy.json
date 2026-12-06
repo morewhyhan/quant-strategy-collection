@@ -1,0 +1,31 @@
+{
+  "strategy_name": "EmaStrategy",
+  "params": {
+    "roi": {
+      "0": 0.2
+    },
+    "stoploss": {
+      "stoploss": -0.15
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "adx_period": 16,
+      "adx_threshold": 24.8,
+      "atr_mult": 5.8,
+      "atr_period": 13,
+      "ema_fast": 61,
+      "ema_slow": 171,
+      "risk_pct": 0.016
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-06-05 08:42:56.979102+00:00"
+}

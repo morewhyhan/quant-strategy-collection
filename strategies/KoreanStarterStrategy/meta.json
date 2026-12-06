@@ -1,0 +1,17 @@
+{
+ "name": "KoreanStarterStrategy",
+ "file": "KoreanStarterStrategy.py",
+ "repo": "CattonNyan/freqtrade-vibe-strategies",
+ "url": "https://github.com/CattonNyan/freqtrade-vibe-strategies",
+ "commit": "8aefdc36d4982a290d849edf9283d849f7900d36",
+ "path": "strategies/KoreanStarterStrategy.py",
+ "sha256": "a8aed0525bb0b57603160e54cc26209ec8c3eb707984d2cc337f1285d04b4b8a",
+ "score": 44,
+ "grade": "A",
+ "params": 3,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

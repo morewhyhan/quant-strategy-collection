@@ -1,0 +1,17 @@
+{
+ "name": "TwoCandle",
+ "file": "TwoCandle.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TwoCandle.py",
+ "sha256": "56ce92afb5fbda27f380b1b2f974b1ba2bb179c9555d4276fe80718f8bb917b2",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

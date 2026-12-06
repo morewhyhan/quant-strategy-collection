@@ -1,0 +1,17 @@
+{
+ "name": "HmaOrn",
+ "file": "hmaorn.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "hmaorn.py",
+ "sha256": "242837c910c338a90ef6b124868ebf55cda42425ee19a4b6b794fd7c8dc44e2e",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

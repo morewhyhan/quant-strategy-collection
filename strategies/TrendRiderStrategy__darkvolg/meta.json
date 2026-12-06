@@ -1,0 +1,17 @@
+{
+ "name": "TrendRiderStrategy",
+ "file": "TrendRiderStrategy.py",
+ "repo": "darkvolg/trendrider-strategy",
+ "url": "https://github.com/darkvolg/trendrider-strategy",
+ "commit": "621b0c866d531e5ad6f7e8541f0cf2648f755e30",
+ "path": "TrendRiderStrategy.py",
+ "sha256": "0a6b33dac33dc7578f790331fe19e1e5bc647eee49d13d672597fd566c891c43",
+ "score": 77,
+ "grade": "A",
+ "params": 9,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

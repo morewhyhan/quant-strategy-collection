@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL3b",
+ "file": "3b.py",
+ "repo": "genhack/ft_my",
+ "url": "https://github.com/genhack/ft_my",
+ "commit": "1f583dc75b2081c9c261211952916733a98e8617",
+ "path": "3b.py",
+ "sha256": "f75d7e0e66d5f66f23b77ab5384e3cf3292bd8b698f19502e11c5ca58626021b",
+ "score": 43,
+ "grade": "B",
+ "params": 41,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

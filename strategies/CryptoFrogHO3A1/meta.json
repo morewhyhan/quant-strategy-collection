@@ -1,0 +1,21 @@
+{
+ "name": "CryptoFrogHO3A1",
+ "file": "CryptoFrogHO3A1.py",
+ "repo": "jorgerance/freqtrade_strategies",
+ "url": "https://github.com/jorgerance/freqtrade_strategies",
+ "commit": "7c3aae9f6bd8fe5764ef7da740c89b359f7b1417",
+ "path": "CryptoFrogHO3A1.py",
+ "sha256": "0797316a9dd6bfc80a99378258074403cbe73477a64e374d8c01812a8db7288d",
+ "score": 45,
+ "grade": "C",
+ "params": 8,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 4,
+ "siblings": []
+}

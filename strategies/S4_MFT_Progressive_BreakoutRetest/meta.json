@@ -1,0 +1,17 @@
+{
+ "name": "S4_MFT_Progressive_BreakoutRetest",
+ "file": "S4_MFT_Progressive_BreakoutRetest.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S4_MFT_Progressive_BreakoutRetest.py",
+ "sha256": "dac679b1ed6baddc9bde4cbeeac54ce05479ec507b9a7d64d2109f2bc6850354",
+ "score": 50,
+ "grade": "A",
+ "params": 6,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

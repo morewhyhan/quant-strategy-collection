@@ -1,0 +1,17 @@
+{
+ "name": "HourBasedStrategy",
+ "file": "HourBasedStrategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "HourBasedStrategy.py",
+ "sha256": "e5b07aa38e7a1c4ab62fab23b3492f6570ea75f73706cc270a72909a89328846",
+ "score": 22,
+ "grade": "B",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "AlexBattleTankKillerV40H",
+ "file": "AlexBattleTankKillerV4H.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "AlexBattleTankKillerV4H.py",
+ "sha256": "b668671b9acfd06a018f6dfae5ccd4afed86804181ba4e9acb4388ab2c43f9bd",
+ "score": 39,
+ "grade": "C",
+ "params": 97,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [
+  "hurst"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

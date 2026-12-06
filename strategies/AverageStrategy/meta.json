@@ -1,0 +1,17 @@
+{
+ "name": "AverageStrategy",
+ "file": "AverageStrategy.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/AverageStrategy.py",
+ "sha256": "3a4cca8f1e680e601358647847cfe6654fdad918929ac30d4486de1871693ac3",
+ "score": 38,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

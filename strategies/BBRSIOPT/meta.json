@@ -1,0 +1,19 @@
+{
+ "name": "BBRSIOPT",
+ "file": "bbrsi_opt.py",
+ "repo": "fukit0/trade-bot-freqtrade",
+ "url": "https://github.com/fukit0/trade-bot-freqtrade",
+ "commit": "0e3350b30c151ae3f24a1dcea2bacf13dd229122",
+ "path": "user_data/hyperopts/bbrsi_opt.py",
+ "sha256": "3938814e596eede5fb347d876ead317dfdce3c4c418eb16eaa98e63782c8f348",
+ "score": 19,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

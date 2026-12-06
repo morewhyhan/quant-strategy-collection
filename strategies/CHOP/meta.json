@@ -1,0 +1,17 @@
+{
+ "name": "CHOP",
+ "file": "CHOP.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "CHOP.py",
+ "sha256": "102a46471094fb544ce04ed6ca22b3cd8b3e301de24641f206b4453386f80e84",
+ "score": 21,
+ "grade": "A",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

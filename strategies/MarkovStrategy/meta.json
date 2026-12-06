@@ -1,0 +1,17 @@
+{
+ "name": "MarkovStrategy",
+ "file": "MarkovStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.Markov/MarkovStrategy.py",
+ "sha256": "fd4a2e30548f9dadcc0c6a1f24bc7b573d2e036123b29d1676e350c308443a5f",
+ "score": 44,
+ "grade": "A",
+ "params": 11,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

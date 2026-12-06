@@ -1,0 +1,17 @@
+{
+ "name": "SignalTestStrategy",
+ "file": "SignalTestStrategy.py",
+ "repo": "ryjiangx/public",
+ "url": "https://github.com/ryjiangx/public",
+ "commit": "1194b179911713861ac73141a17fc494a9edb487",
+ "path": "SignalTestStrategy.py",
+ "sha256": "58984f1d0bb3c183c5aea7a99f6daeee9c2c366e74faeffc142a6cc128cc1a21",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

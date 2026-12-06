@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffsetStrategy",
+ "file": "NotAnotherSMAOffsetStrategy.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NotAnotherSMAOffsetStrategy.py",
+ "sha256": "983962a8ffeed1bc88656435fe95b78370765ddc0c479f9a050d3a3996d2d095",
+ "score": 36,
+ "grade": "B",
+ "params": 10,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "GodStraNew",
+ "file": "GodStraNew.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/GodStraNew.py",
+ "sha256": "573a9b6d6bd6b2386197fb07a1f49f84ecf12e12f30da374b513058a18f14f84",
+ "score": 73,
+ "grade": "A",
+ "params": 24,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

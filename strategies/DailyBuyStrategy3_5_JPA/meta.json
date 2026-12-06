@@ -1,0 +1,19 @@
+{
+ "name": "DailyBuyStrategy3_5_JPA",
+ "file": "DailyBuyStrategy3_5_JPA_TEMPLATE.py",
+ "repo": "mkajnar/FreqAI_DAILY",
+ "url": "https://github.com/mkajnar/FreqAI_DAILY",
+ "commit": "1f2570853a2ccb9b10a83fd10547da7477a8444c",
+ "path": "DailyBuyStrategy3_5_JPA_TEMPLATE.py",
+ "sha256": "489e96e5155dfef8ec0eea902ec3eab2658ad0be5968fdf6a292ab900ffea6b1",
+ "score": 69,
+ "grade": "A",
+ "params": 14,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "DailyBuyStrategy3_5_JPA.json"
+ ]
+}

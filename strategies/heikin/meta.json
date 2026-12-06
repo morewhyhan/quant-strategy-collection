@@ -1,0 +1,17 @@
+{
+ "name": "heikin",
+ "file": "heikin.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "heikin.py",
+ "sha256": "a27f25863486f56b11be42c62004169120d9e5511341f8c3d7a6c4845c188c28",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

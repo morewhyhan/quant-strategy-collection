@@ -1,0 +1,17 @@
+{
+ "name": "GKD_HurstExponent",
+ "file": "GKD_HurstExponent.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GKD_HurstExponent.py",
+ "sha256": "60c026513bd774491ac399060b7579b3444794e91b73f3374493ce58947d0fe5",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

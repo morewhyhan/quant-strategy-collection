@@ -1,0 +1,20 @@
+{
+ "name": "NFIRefactorStrategy",
+ "file": "NFIRefactorStrategy.py",
+ "repo": "wangc-joker/nfi-alpha-strategy",
+ "url": "https://github.com/wangc-joker/nfi-alpha-strategy",
+ "commit": "2de857169a64a720c83ba176fb0dadaa3841aad7",
+ "path": "strategies/NFIRefactorStrategy.py",
+ "sha256": "d35887776ffd79f4796d289f111db751f67137005a9bcc999b24379b432e4b97",
+ "score": 46,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "NostalgiaForInfinityX7",
+  "nfi_refactor"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

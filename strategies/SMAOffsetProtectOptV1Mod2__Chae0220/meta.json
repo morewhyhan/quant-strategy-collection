@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffsetProtectOptV1Mod2",
+ "file": "SMAOffsetProtectOptV1Mod2.py",
+ "repo": "Chae0220/txt_file2",
+ "url": "https://github.com/Chae0220/txt_file2",
+ "commit": "c310e8b40032ca5a6ca70be7b224744c479eed97",
+ "path": "SMAOffsetProtectOptV1Mod2.py",
+ "sha256": "4ae4eadab3ef1c6ceee23879234617ea7e767e5b0cfbb74ef9f425f885e2b45f",
+ "score": 33,
+ "grade": "B",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

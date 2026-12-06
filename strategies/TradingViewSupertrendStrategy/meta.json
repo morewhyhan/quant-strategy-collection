@@ -1,0 +1,17 @@
+{
+ "name": "TradingViewSupertrendStrategy",
+ "file": "TradingViewSupertrendStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/TradingViewSupertrendStrategy.py",
+ "sha256": "2ced4d2beedd71aaad30cd6b8b1e2fa2d9312c50825428761b59f7d7643dfee4",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

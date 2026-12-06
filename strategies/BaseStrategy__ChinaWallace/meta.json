@@ -1,0 +1,19 @@
+{
+ "name": "BaseStrategy",
+ "file": "base_strategy.py",
+ "repo": "ChinaWallace/transaction_push",
+ "url": "https://github.com/ChinaWallace/transaction_push",
+ "commit": "6359782699e4f4eee4f24a1857aafb145e13ee6d",
+ "path": "app/strategies/base_strategy.py",
+ "sha256": "bded747beec61fbfeea254b9feb35167ad64fbed6a8c36d816382bfcccee593b",
+ "score": 11,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "app"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "hyperstrato",
+ "file": "hyperstrato.py",
+ "repo": "angrywatermelon69/Strato",
+ "url": "https://github.com/angrywatermelon69/Strato",
+ "commit": "08d4e4ecf283cdeaee1683c25cf3ccdb87cf3758",
+ "path": "hyperstrato.py",
+ "sha256": "9f3e24ef479a7bd3c0a56bca5534607b31dc6ad544f12172d587e187bc8b383d",
+ "score": 9,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

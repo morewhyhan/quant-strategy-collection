@@ -1,0 +1,20 @@
+{
+ "name": "macd",
+ "file": "macd.py",
+ "repo": "wisarmy/exbot",
+ "url": "https://github.com/wisarmy/exbot",
+ "commit": "75f9463b90a43aaf8ceadbacdd90634a79a55726",
+ "path": "exbot-py/strategies/macd.py",
+ "sha256": "91383014aafcd91bd80f0ef78ee60f1b8d96738731033aaed99c59ed3fe48268",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "core",
+  "strategies"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "VPA80",
+ "file": "VPA80.py",
+ "repo": "n5trhmstc7-collab/freqtrade-vpa80",
+ "url": "https://github.com/n5trhmstc7-collab/freqtrade-vpa80",
+ "commit": "da29651974c233c08786e41c3c243437beca238a",
+ "path": "strategies/VPA80.py",
+ "sha256": "8cb5ef1a98a49b435124cdee5da15ac0d5637ddcc03022f0ca048f6f4d507a01",
+ "score": 42,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Apollo11",
+ "file": "Apollo11.py",
+ "repo": "MunkeyBalls/goddard",
+ "url": "https://github.com/MunkeyBalls/goddard",
+ "commit": "96f37342e9e0863d5c79c3373a292bfb406b6fb8",
+ "path": "Apollo11.py",
+ "sha256": "2077320b1b7dec58ae4cff7b1fce47f1f76935bdc39c88f069be96b4a8e64add",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

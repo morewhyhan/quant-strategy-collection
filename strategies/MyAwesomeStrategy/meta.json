@@ -1,0 +1,17 @@
+{
+ "name": "MyAwesomeStrategy",
+ "file": "MyAwesomeStrategy.py",
+ "repo": "DutchCryptoDad/FreqtradeHyperoptGuide",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeHyperoptGuide",
+ "commit": "4eaf0a8baced6a2833d7b1e24e9356505c3959d2",
+ "path": "MyAwesomeStrategy.py",
+ "sha256": "1d6d13b68f91cd90930bc6def68a407168bfc8cfd5e1067b3bc8d4f8118c0e0a",
+ "score": 35,
+ "grade": "B",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

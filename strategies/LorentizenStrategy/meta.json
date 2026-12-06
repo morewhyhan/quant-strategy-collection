@@ -1,0 +1,19 @@
+{
+ "name": "LorentizenStrategy",
+ "file": "lorentizen_classification_strategy.py",
+ "repo": "PyaeHeinTun/beta_bot",
+ "url": "https://github.com/PyaeHeinTun/beta_bot",
+ "commit": "c5a44c0cb5531765eae970390a9f34b58e068d1f",
+ "path": "beta_bot/strategy/lorentizen_classification_strategy.py",
+ "sha256": "d2fe25f9b4b1f356f60fb0a7db4f5569f9b41c56bffc1a372ef685fa5aa3b40f",
+ "score": 24,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ml_helper.py"
+ ]
+}

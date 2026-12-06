@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX4",
+ "file": "NostalgiaForInfinityX4.py",
+ "repo": "cyberjunky/freqtrade_strategy",
+ "url": "https://github.com/cyberjunky/freqtrade_strategy",
+ "commit": "a533274c4daa2448d2f7c21d2129702da44d6a0b",
+ "path": "strategies/NostalgiaForInfinityX4.py",
+ "sha256": "e9631ccce24d232296f0746eb42baa018a2727f4e6cc106abc189f341af08ddc",
+ "score": 37,
+ "grade": "C",
+ "params": 912,
+ "indicators": 11,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

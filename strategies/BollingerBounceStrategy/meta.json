@@ -1,0 +1,17 @@
+{
+ "name": "BollingerBounceStrategy",
+ "file": "BollingerBounceStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/BollingerBounceStrategy.py",
+ "sha256": "09feb92177b4124ca5d7952da0c72e70c1119e1068c08cffea939acee3e2fd92",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

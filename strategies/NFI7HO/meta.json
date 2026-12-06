@@ -1,0 +1,17 @@
+{
+ "name": "NFI7HO",
+ "file": "NFI7HO.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/NFI7HO.py",
+ "sha256": "7c2264c3596751e63a5033a41d4a87d61415c1801772769f67356d05bd132b4c",
+ "score": 43,
+ "grade": "B",
+ "params": 837,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

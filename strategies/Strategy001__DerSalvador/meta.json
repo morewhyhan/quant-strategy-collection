@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001",
+ "file": "Strategy001.py",
+ "repo": "DerSalvador/freqtrade-k8s-helm-chart",
+ "url": "https://github.com/DerSalvador/freqtrade-k8s-helm-chart",
+ "commit": "caed8f40fbf9f2583ced4e253be32b358d1e4e81",
+ "path": "strategies/Strategy001.py",
+ "sha256": "957e7e87927b32246652593b4e463de4a5a7f5542643c9748bf9d4be3534a515",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

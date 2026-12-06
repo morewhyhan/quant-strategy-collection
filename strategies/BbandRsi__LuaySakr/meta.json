@@ -1,0 +1,17 @@
+{
+ "name": "BbandRsi",
+ "file": "bband-rsi.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/bband-rsi.py",
+ "sha256": "70dbbcdefd1fd6048c04ca31447bcc0dcd35d3662bf819cb632ca0e5008edb11",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

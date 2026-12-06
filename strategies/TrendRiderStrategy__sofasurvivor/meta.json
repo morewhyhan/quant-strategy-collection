@@ -1,0 +1,17 @@
+{
+ "name": "TrendRiderStrategy",
+ "file": "TrendRiderStrategy.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/TrendRiderStrategy.py",
+ "sha256": "84ec4f1f00bbac46cf9a7ad6f38e1de6fe5ca83cfd9aa810c334b1a7e3c803ba",
+ "score": 60,
+ "grade": "A",
+ "params": 9,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

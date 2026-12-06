@@ -1,0 +1,17 @@
+{
+ "name": "BinHV45",
+ "file": "BinHV45.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/BinHV45.py",
+ "sha256": "1eb054a9ee3d6ca50567d51a45f5a80d101204730bf7c60225ce6aaf05466303",
+ "score": 23,
+ "grade": "B",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

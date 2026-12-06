@@ -1,0 +1,19 @@
+{
+ "name": "smamacdcrossover",
+ "file": "sma-macd-crossover.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "sma-macd-crossover/sma-macd-crossover.py",
+ "sha256": "cc64889b753d97d7a2d7351791fb9c1c6a8aaab8c415a1923ea3abdeeb6e0662",
+ "score": 54,
+ "grade": "B",
+ "params": 1,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "sma-macd-crossover.json"
+ ]
+}

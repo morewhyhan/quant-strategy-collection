@@ -1,0 +1,17 @@
+{
+ "name": "ROCR100",
+ "file": "ROCR100.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "ROCR100.py",
+ "sha256": "ed6baabf5b3d17808c431f5bdab6f8c7955c470cedff9d1234c655f3b35b0553",
+ "score": 36,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

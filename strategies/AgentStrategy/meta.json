@@ -1,0 +1,17 @@
+{
+ "name": "AgentStrategy",
+ "file": "AgentStrategy.py",
+ "repo": "olcayozz/crypto_trading_bot",
+ "url": "https://github.com/olcayozz/crypto_trading_bot",
+ "commit": "3d01862df1dbeec61364d5e644f6a97e6fecbe14",
+ "path": "services/freqtrade/user_data/strategies/AgentStrategy.py",
+ "sha256": "8986fae559bb6552ff52743c719956e7764dedf51278f720553baa0156e39a8d",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

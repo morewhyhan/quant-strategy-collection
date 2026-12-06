@@ -1,0 +1,17 @@
+{
+ "name": "EMAVWAPStrategy_V01",
+ "file": "EMAVWAPStrategy_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/EMAVWAPStrategy_V01.py",
+ "sha256": "b438f4725be264b1dc92323b1edd90cda4976bf31d1104c441397efb4111439d",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "keltnerhopt",
+ "file": "keltnerchannel-rsi.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "keltnerchannel-rsi/keltnerchannel-rsi.py",
+ "sha256": "7f833c862ce8e11ab1237e5631e49146877dfb5e8a85cb1ffd4cc98015aac203",
+ "score": 60,
+ "grade": "B",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "keltnerchannel-rsi.json"
+ ]
+}

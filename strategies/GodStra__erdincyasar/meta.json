@@ -1,0 +1,17 @@
+{
+ "name": "GodStra",
+ "file": "GodStra.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "GodStra.py",
+ "sha256": "e17a47debba89e6e827926b761ac6d3cf9e909250b6eb5b363e5f130caee0e9b",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

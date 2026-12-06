@@ -1,0 +1,17 @@
+{
+ "name": "QuantTrend",
+ "file": "QuantTrend.py",
+ "repo": "teguh11/botbot2",
+ "url": "https://github.com/teguh11/botbot2",
+ "commit": "b6a117c10497dc2f567d40f8f5054691a76b4665",
+ "path": "user_data/strategies/QuantTrend.py",
+ "sha256": "fa2a60c24e7a41ef6f7ec57c7671045b07c3d6177b9c5c118fc57785cf8046d1",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

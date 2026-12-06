@@ -1,0 +1,19 @@
+{
+ "name": "NFI731_BUSD",
+ "file": "NFI731_BUSD.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "NFI731_BUSD.py",
+ "sha256": "c8880e4daf5c83a458a1448546195ae8fa23c80ce6fcae09eb79cf16d80bc8d8",
+ "score": 35,
+ "grade": "C",
+ "params": 1179,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

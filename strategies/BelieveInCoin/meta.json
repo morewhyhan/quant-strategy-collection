@@ -1,0 +1,17 @@
+{
+ "name": "BelieveInCoin",
+ "file": "BelieveInCoin.py",
+ "repo": "ntsd/freqtrade-configs",
+ "url": "https://github.com/ntsd/freqtrade-configs",
+ "commit": "2461d67a7b084a650ed9462112ec828b17b13ebd",
+ "path": "strategies/BelieveInCoin.py",
+ "sha256": "7b7ec8743cd02c819ae1fbe8101d762e74dc553a77c0d795bcc2ac1594a5cec4",
+ "score": 54,
+ "grade": "A",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

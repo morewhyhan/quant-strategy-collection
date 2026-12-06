@@ -1,0 +1,19 @@
+{
+ "name": "COPY_HL",
+ "file": "COPY_HL.py",
+ "repo": "djienne/COPY_WALLET_HYPERLIQUID",
+ "url": "https://github.com/djienne/COPY_WALLET_HYPERLIQUID",
+ "commit": "3940909f8381c701319baabca8ffe9f18ff9c2f5",
+ "path": "user_data/strategies/COPY_HL.py",
+ "sha256": "8c0a5d05fe62b8efd4a0e3cf173907a7b1f07a87e48a403fe031a84f6decb1d0",
+ "score": 29,
+ "grade": "A",
+ "params": 1,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "copy_core.py"
+ ]
+}

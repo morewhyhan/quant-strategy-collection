@@ -1,0 +1,17 @@
+{
+ "name": "BBRSIS",
+ "file": "BBRSIS.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BBRSIS.py",
+ "sha256": "079209670aab96e032ab2418a03fed40f26d41b506fbe9595b96d7062da162c7",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "thetank4TV",
+ "file": "thetank4TV.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "thetank4TV.py",
+ "sha256": "e93841b85546d1061cb09554e6fb172f1b56f58308f904c01d6d95b1948e2995",
+ "score": 40,
+ "grade": "A",
+ "params": 26,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

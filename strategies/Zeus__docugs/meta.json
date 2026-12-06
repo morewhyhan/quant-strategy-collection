@@ -1,0 +1,17 @@
+{
+ "name": "Zeus",
+ "file": "Zeus.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/Zeus.py",
+ "sha256": "743f420321e029663c71454f0a25a3616311b1ded0c661aaf10cdfb2f3da919e",
+ "score": 36,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

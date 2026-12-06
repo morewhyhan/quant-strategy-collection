@@ -1,0 +1,17 @@
+{
+ "name": "NASOSRv6_private_Reinuvader_20211121",
+ "file": "NASOSRv6_private_Reinuvader_20211121.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/NASOSRv6_private_Reinuvader_20211121.py",
+ "sha256": "6caeec863ac06b2cf1f85099f66de4b2d860838919c08a4c2299cd5b43d5ce8c",
+ "score": 53,
+ "grade": "B",
+ "params": 70,
+ "indicators": 17,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

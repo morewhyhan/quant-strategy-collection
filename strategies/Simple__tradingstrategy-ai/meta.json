@@ -1,0 +1,17 @@
+{
+ "name": "Simple",
+ "file": "Simple.py",
+ "repo": "tradingstrategy-ai/gmx-ccxt-freqtrade",
+ "url": "https://github.com/tradingstrategy-ai/gmx-ccxt-freqtrade",
+ "commit": "02862089423b39c363f06e030c2b2aa69a3d8058",
+ "path": "user_data/strategies/Simple.py",
+ "sha256": "aac4630ecdd37790d5a2a1fd0353b3d4b3eb784e1182dde0edca3ae03c7c81aa",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

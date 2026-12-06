@@ -1,0 +1,17 @@
+{
+ "name": "Diamond",
+ "file": "diamond.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Tsapu_T41-ML-brocolli/diamond.py",
+ "sha256": "9908dc8f9da9fa5199bc8db40f83a1aee0aaf3d99fea77d63751e09f0a341ea9",
+ "score": 30,
+ "grade": "A",
+ "params": 8,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EMAScalpingStrategy",
+ "file": "EMAScalpingStrategy.py",
+ "repo": "marcosrioj/cryptotrader",
+ "url": "https://github.com/marcosrioj/cryptotrader",
+ "commit": "3760b3457dcc3a323c182526d85d4dfa32d85b54",
+ "path": "user_data/strategies/EMAScalpingStrategy.py",
+ "sha256": "75d943e416a57858b63708b928d99bf5670991def6f6b7ab3577c037c4a4ac4a",
+ "score": 63,
+ "grade": "A",
+ "params": 8,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

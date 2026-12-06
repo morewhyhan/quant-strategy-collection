@@ -1,0 +1,19 @@
+{
+ "name": "SmoothScalp",
+ "file": "smoothscalp.py",
+ "repo": "vrhom90/FTstrategy",
+ "url": "https://github.com/vrhom90/FTstrategy",
+ "commit": "ad422715ed2f9838f7f1bfd380bae3ceedf30632",
+ "path": "smoothscalp.py",
+ "sha256": "58579377d6b1632bf08ff6252e6c486ec42f3b155f7896efd499ae18da7607bf",
+ "score": 54,
+ "grade": "C",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "hyperopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

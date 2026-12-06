@@ -1,0 +1,17 @@
+{
+ "name": "wtc",
+ "file": "wtc.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/wtc.py",
+ "sha256": "219f9e2cb9bd35e868a9cf29f7858310938d4e8584f397d580c56d2cf0488912",
+ "score": 80,
+ "grade": "A",
+ "params": 12,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

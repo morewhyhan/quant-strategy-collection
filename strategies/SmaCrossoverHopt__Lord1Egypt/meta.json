@@ -1,0 +1,17 @@
+{
+ "name": "SmaCrossoverHopt",
+ "file": "SmaCrossoverHopt.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ken2190_freqtrade-strategies-4/SmaCrossoverHopt.py",
+ "sha256": "ba794f24e20a6198b24f51c2c26fca30aaa1758b33c42c9e4c0b459b371c9c0f",
+ "score": 21,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

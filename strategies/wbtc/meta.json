@@ -1,0 +1,17 @@
+{
+ "name": "wbtc",
+ "file": "abydon-wbtc-ver1.0.py",
+ "repo": "abydongroup/abydon-strategies",
+ "url": "https://github.com/abydongroup/abydon-strategies",
+ "commit": "2db90f54cbeaef80df64bfc3b13d9543190869c1",
+ "path": "abydon-wbtc-ver1.0.py",
+ "sha256": "e6434dd4825f55d2c9e3455576029a3839630465fe3f8782da7531edde576383",
+ "score": 37,
+ "grade": "B",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

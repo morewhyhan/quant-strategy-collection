@@ -1,0 +1,17 @@
+{
+ "name": "M3FundingShort",
+ "file": "M3FundingShort.py",
+ "repo": "t734070824/m3_freqtrade_deepseek_crypto_top",
+ "url": "https://github.com/t734070824/m3_freqtrade_deepseek_crypto_top",
+ "commit": "0c00da515496df0e4ac7a6ac494e8eb146ac0502",
+ "path": "freqtrade/user_data/strategies/M3FundingShort.py",
+ "sha256": "0073d8cd8ffd35ecb6074de4386883dbbc6694ddcf9a16ce2c6d999549dfe0a3",
+ "score": 60,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

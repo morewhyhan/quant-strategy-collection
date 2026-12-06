@@ -1,0 +1,17 @@
+{
+ "name": "GPR",
+ "file": "GPR.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GPR.py",
+ "sha256": "c3864663c291b7d8415e3f55c4277d40474b338e77c71b8aa6ca109b5eddecee",
+ "score": 46,
+ "grade": "A",
+ "params": 6,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

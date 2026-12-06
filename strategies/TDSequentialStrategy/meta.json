@@ -1,0 +1,20 @@
+{
+ "name": "TDSequentialStrategy",
+ "file": "TDSequentialStrategy.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "tdsequential-berlinguyinca/TDSequentialStrategy.py",
+ "sha256": "18c8e9e537d1855db07ecbb50a1cf56c3813015228f81f3140503ef7fad6c254",
+ "score": 45,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "TDSequentialStrategy.json",
+  "TDSequentialStrategy.json"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "SupertrendAtr",
+ "file": "SupertrendAtr.py",
+ "repo": "riddo9906/niblit-lean-algos",
+ "url": "https://github.com/riddo9906/niblit-lean-algos",
+ "commit": "cc56727dcebe73a7a6bded3590e5c5e1e5669e97",
+ "path": "freqtrade_strategies/SupertrendAtr.py",
+ "sha256": "50aee268c66096f015a26379e01b7b38c1524eeae7aafd40d708f0959f6a39ef",
+ "score": 45,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NiblitSignalMixin.py"
+ ]
+}

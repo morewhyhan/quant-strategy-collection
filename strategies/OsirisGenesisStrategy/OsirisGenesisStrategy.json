@@ -1,0 +1,41 @@
+{
+  "strategy_name": "OsirisGenesisStrategy",
+  "params": {
+    "buy": {
+      "buy_aeof_max": 0.77,
+      "buy_alt_min": 0,
+      "buy_catalyst_min": 2,
+      "buy_hib_min": 1.0,
+      "buy_lpw_min": 0.5,
+      "buy_max_hours": 24,
+      "buy_mdw_max": 0.9,
+      "buy_quality_min": 3,
+      "buy_rda_min": 0.08,
+      "buy_regime_adx": 35,
+      "buy_rr_target": 0.5,
+      "buy_rsi_floor": 54,
+      "buy_sce_min": 4.3,
+      "buy_stop_atr": 2.0,
+      "buy_tvc_min": 4,
+      "buy_waf_min": 2.9,
+      "buy_wrd_min": 0.2
+    },
+    "sell": {
+      "sell_rsi_exit": 77,
+      "sell_score_min": 7
+    },
+    "roi": {
+      "0": 0.50,
+      "1440": 0.001
+    },
+    "stoploss": {
+      "stoploss": -0.05
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": 0.0,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    }
+  }
+}

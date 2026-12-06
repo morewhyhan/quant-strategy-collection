@@ -1,0 +1,17 @@
+{
+ "name": "SmaRsiStrategy",
+ "file": "SmaRsiStrategy.py",
+ "repo": "DutchCryptoDad/FreqtradePlotting",
+ "url": "https://github.com/DutchCryptoDad/FreqtradePlotting",
+ "commit": "29de14b7425c3813db6f59e1dad01413090de0a6",
+ "path": "SmaRsiStrategy.py",
+ "sha256": "dad8692f1811b3173a6e011d40ec6db4ee6896b73296434fbb07a2d57530f68c",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

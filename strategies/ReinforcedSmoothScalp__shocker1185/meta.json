@@ -1,0 +1,17 @@
+{
+ "name": "ReinforcedSmoothScalp",
+ "file": "ReinforcedSmoothScalp.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/ReinforcedSmoothScalp.py",
+ "sha256": "f6b79c5c7ce33582aeacc5cda5806151e39544584f77cdfc1f87ac2c1cb6774f",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

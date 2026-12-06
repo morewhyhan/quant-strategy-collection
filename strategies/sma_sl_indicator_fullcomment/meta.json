@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_indicator_fullcomment",
+ "file": "sma_sl_indicator_fullcomment.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_indicator_fullcomment.py",
+ "sha256": "c1f048eb381e3a92eea1ced903868fcf0e86327b355ca0761bd84e43f29f1e7f",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

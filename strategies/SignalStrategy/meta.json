@@ -1,0 +1,17 @@
+{
+ "name": "SignalStrategy",
+ "file": "SignalStrategy.py",
+ "repo": "gejandco-cyber/geja",
+ "url": "https://github.com/gejandco-cyber/geja",
+ "commit": "0b516fc6d38596fe6591db2e118ac107de3979a0",
+ "path": "user_data/strategies/SignalStrategy.py",
+ "sha256": "c982ab9848bc3bc7c5831a4c6cf6537f0f8174ebc09ac943d3bfe6e7253a92e6",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

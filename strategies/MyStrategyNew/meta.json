@@ -1,0 +1,20 @@
+{
+ "name": "MyStrategyNew",
+ "file": "MyStrategyNew.py",
+ "repo": "ntsd/freqtrade-configs",
+ "url": "https://github.com/ntsd/freqtrade-configs",
+ "commit": "2461d67a7b084a650ed9462112ec828b17b13ebd",
+ "path": "legacy/usdt/MyStrategyNew/MyStrategyNew.py",
+ "sha256": "da5ec6ccfca2903de87840b8c762f2fb04f7aa9fb89fc7701b221dc3a7bdbcd8",
+ "score": 43,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 10,
+ "siblings": [
+  "MyStrategyNew.json",
+  "MyStrategyNew.json"
+ ]
+}

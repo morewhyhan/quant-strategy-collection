@@ -1,0 +1,47 @@
+{
+  "strategy_name": "OsirisNexusStrategy",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 10
+    },
+    "buy": {
+      "buy_acc_min": 0.14,
+      "buy_allow_meanrev": false,
+      "buy_ema_filter": false,
+      "buy_epd_max": 1.0,
+      "buy_fer_min": 0.3,
+      "buy_max_hours": 15,
+      "buy_mnr_min": 1.4,
+      "buy_rr_target": 2.5,
+      "buy_rsi_max": 67,
+      "buy_rsi_min": 25,
+      "buy_score_min": 16,
+      "buy_stop_atr": 1.8,
+      "buy_vpin_min": 0.62,
+      "buy_vr_dev": 0.5,
+      "buy_vsi_min": 2.7,
+      "buy_vvp_min": 1.1
+    },
+    "sell": {
+      "sell_rsi_exit": 65,
+      "sell_score_min": 2
+    },
+    "roi": {
+      "0": 0.096,
+      "34": 0.047,
+      "92": 0.03,
+      "191": 0
+    },
+    "stoploss": {
+      "stoploss": -0.183
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.132,
+      "trailing_stop_positive_offset": 0.208,
+      "trailing_only_offset_is_reached": true
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-18 23:57:07.510002+00:00"
+}

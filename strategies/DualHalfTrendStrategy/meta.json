@@ -1,0 +1,17 @@
+{
+ "name": "DualHalfTrendStrategy",
+ "file": "backtest-result-2026-02-16_09-43-13_DualHalfTrendStrategy.py",
+ "repo": "Jason767445898/Atrade",
+ "url": "https://github.com/Jason767445898/Atrade",
+ "commit": "dfebd21a0dd47a4079f0e7f14d9064f4db641f7d",
+ "path": "user_data/backtest_results/backtest-result-2026-02-16_09-43-13/backtest-result-2026-02-16_09-43-13_DualHalfTrendStrategy.py",
+ "sha256": "b2d100702877a74e0b7347de153cf0b6700c8eabba9b17018580e44aeb75509a",
+ "score": 66,
+ "grade": "A",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

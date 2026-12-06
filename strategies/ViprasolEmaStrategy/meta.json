@@ -1,0 +1,17 @@
+{
+ "name": "ViprasolEmaStrategy",
+ "file": "ViprasolEmaStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Viprasol-Tech_freqtrade-strategy/ViprasolEmaStrategy.py",
+ "sha256": "1e83c551bd36a4b113198f1cdb0aab859d48f954cdf5429ca4fe482eaf505bb2",
+ "score": 46,
+ "grade": "A",
+ "params": 13,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

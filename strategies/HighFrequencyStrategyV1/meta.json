@@ -1,0 +1,17 @@
+{
+ "name": "HighFrequencyStrategyV1",
+ "file": "HighFrequencyStrategyV1.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/HighFrequencyStrategyV1.py",
+ "sha256": "9f3b46b2d3138ced24a1119239db5d84225ae270b45b0ba14361e029a91ac0d0",
+ "score": 90,
+ "grade": "A",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

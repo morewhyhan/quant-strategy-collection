@@ -1,0 +1,17 @@
+{
+ "name": "HourBasedStrategy",
+ "file": "HourBasedStrategy.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/HourBasedStrategy.py",
+ "sha256": "7cb893e02b9cf9715f69e38bfba8b4c55e3b7732e6cf8d90795255c355aa8838",
+ "score": 32,
+ "grade": "B",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

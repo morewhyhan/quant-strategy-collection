@@ -1,0 +1,17 @@
+{
+ "name": "SupertrendFuturesStrategyV4",
+ "file": "SupertrendFuturesStrategyV4.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "strategies/SupertrendFuturesStrategyV4.py",
+ "sha256": "65373b2da3ed3e29042f9e865724d12cf2fe094c6faa4276f2f9075cbc4aa59a",
+ "score": 99,
+ "grade": "A",
+ "params": 6,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 17,
+ "siblings": []
+}

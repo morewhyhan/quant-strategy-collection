@@ -1,0 +1,17 @@
+{
+ "name": "RSIEMA50Strategy",
+ "file": "RSIEMA50Strategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.RSIEMA50/RSIEMA50Strategy.py",
+ "sha256": "32b84bb68145e58ba32bc82cfe5e1c73129dd91764141e91a3f3c053eb90bf5c",
+ "score": 37,
+ "grade": "A",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

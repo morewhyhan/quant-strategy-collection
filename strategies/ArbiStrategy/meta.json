@@ -1,0 +1,17 @@
+{
+ "name": "ArbiStrategy",
+ "file": "ArbiStrategy.py",
+ "repo": "yili1992/stablecoin_arbi",
+ "url": "https://github.com/yili1992/stablecoin_arbi",
+ "commit": "6c3d7a3ef8821a334c774e9f982fa5ccf323540a",
+ "path": "reference/ArbiStrategy.py",
+ "sha256": "7c52394ecaa3b6f08a371dd1b1aed9df4f44eb6ef738284f9f248c1ca0f1acc4",
+ "score": 24,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "RSITrend",
+ "file": "RSITrend.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/RSITrend.py",
+ "sha256": "7850a2beebdbbdc5f1182de37db5dfa6a9b5bb924e08adde887a298babc025ca",
+ "score": 63,
+ "grade": "A",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

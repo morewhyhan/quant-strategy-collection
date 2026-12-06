@@ -1,0 +1,17 @@
+{
+ "name": "MACDStrategy",
+ "file": "MACDStrategy.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/MACDStrategy.py",
+ "sha256": "490cf57faec876c36644d0bb7341961427038b93b1189b5c14466f263b5ac4c5",
+ "score": 41,
+ "grade": "B",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

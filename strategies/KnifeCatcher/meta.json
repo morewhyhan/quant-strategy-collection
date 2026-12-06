@@ -1,0 +1,17 @@
+{
+ "name": "KnifeCatcher",
+ "file": "knifecatcher.py",
+ "repo": "adevrent/freqtrade_custom_strats",
+ "url": "https://github.com/adevrent/freqtrade_custom_strats",
+ "commit": "37058c4d7da343ba59e8d0b6b6d84a95024789b0",
+ "path": "strats/knifecatcher.py",
+ "sha256": "2d32475957420f699d1f20626376df7f3690fa4a98c104c75bf7b88d9f8b77cb",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "LongBreakout60Exit30V1",
+ "file": "long_breakout_60_exit_30.py",
+ "repo": "Bachhsunkid/agent-to-earn",
+ "url": "https://github.com/Bachhsunkid/agent-to-earn",
+ "commit": "09d31f6bb77e42a0922ae7883bc7f2bc14116d2f",
+ "path": "user_data/strategies/live/long_breakout_60_exit_30.py",
+ "sha256": "7a9908f436d3abf533d25d0657466541952a9d582de1af052e4942593195e363",
+ "score": 39,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NASOS",
+ "file": "nasos.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/nasos.py",
+ "sha256": "9a7f7f9ddf38d532bcc50d067e02637cb17daea6b4940cc665ce0577020cbe1c",
+ "score": 46,
+ "grade": "B",
+ "params": 14,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

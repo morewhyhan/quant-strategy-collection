@@ -1,0 +1,17 @@
+{
+ "name": "Scalp",
+ "file": "Scalp.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/Scalp.py",
+ "sha256": "7ccca500f022c74c6d69491294763065e24ebd746d88b400f5cd64c72fe10e74",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

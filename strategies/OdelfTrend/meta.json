@@ -1,0 +1,17 @@
+{
+ "name": "OdelfTrend",
+ "file": "OdelfTrend.py",
+ "repo": "Odelf18/odelf-bot",
+ "url": "https://github.com/Odelf18/odelf-bot",
+ "commit": "05e911c6aa77246843f84cc3f411a8d6743ef089",
+ "path": "bot/user_data/strategies/OdelfTrend.py",
+ "sha256": "9db3d1ff60877096f5f43420f73d442ebab2711e5de90e01852ab81e00ceaea5",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

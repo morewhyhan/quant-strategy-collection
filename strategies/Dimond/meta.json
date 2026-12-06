@@ -1,0 +1,17 @@
+{
+ "name": "Dimond",
+ "file": "Dimond.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/Dimond.py",
+ "sha256": "36d476b4e3e23a40cb7952a1c193214cf457c1bfcad8dafa905bc7c508cecc8f",
+ "score": 39,
+ "grade": "B",
+ "params": 8,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

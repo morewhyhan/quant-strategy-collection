@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiExampleHybridStrategy",
+ "file": "FreqaiExampleHybridStrategy.py",
+ "repo": "HanishDhanwalkar/VisionTrade",
+ "url": "https://github.com/HanishDhanwalkar/VisionTrade",
+ "commit": "11dcd4856a70fb38b834570821941be46d9dabfd",
+ "path": "fretrade_templates/FreqaiExampleHybridStrategy.py",
+ "sha256": "0bbd926787f3602d684d3ea293897505b85d36ab59bec37097c42020123683b1",
+ "score": 43,
+ "grade": "A",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

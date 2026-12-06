@@ -1,0 +1,17 @@
+{
+ "name": "BBStrategy",
+ "file": "BBStrategy.py",
+ "repo": "shahidfoy/freqtrade-bot-demo",
+ "url": "https://github.com/shahidfoy/freqtrade-bot-demo",
+ "commit": "7d767050c746ff44ea1ddbc807c25127fc5ac82b",
+ "path": "ft_userdata/user_data/strategies/BBStrategy.py",
+ "sha256": "e93cf642a351cf085a1d792e836453789f258f06667093f5d9efa7a66bd2348e",
+ "score": 46,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

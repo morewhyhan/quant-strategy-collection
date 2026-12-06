@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiExampleStrategy",
+ "file": "FreqaiExampleStrategy.py",
+ "repo": "wangc-joker/frq_ai",
+ "url": "https://github.com/wangc-joker/frq_ai",
+ "commit": "8534b12db472a13987afb4f193708cfe272fceae",
+ "path": "user_data/strategies/FreqaiExampleStrategy.py",
+ "sha256": "be0603a2b980b5f5e3f758aaa726d00ca58126fbfb9794c077ab9de4781cbbe8",
+ "score": 50,
+ "grade": "A",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

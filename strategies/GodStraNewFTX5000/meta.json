@@ -1,0 +1,17 @@
+{
+ "name": "GodStraNewFTX5000",
+ "file": "GodStraNewFTX5000.py",
+ "repo": "jadhad/helm-charts",
+ "url": "https://github.com/jadhad/helm-charts",
+ "commit": "48cbc8797076fa57d31eeca8cbb0ddc7091df262",
+ "path": "charts/Binance-Bot/strategies/GodStraNewFTX5000.py",
+ "sha256": "bf324e5cd6c2397ac5b47e5870db2652c9efda73a808b9e7a6352d65f8ed276d",
+ "score": 29,
+ "grade": "B",
+ "params": 24,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

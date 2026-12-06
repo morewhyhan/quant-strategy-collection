@@ -1,0 +1,17 @@
+{
+ "name": "MoniGoMani",
+ "file": "MoniGoManiHyperStrategy.py",
+ "repo": "selskas/Freqtrade-configs",
+ "url": "https://github.com/selskas/Freqtrade-configs",
+ "commit": "f1527b402bcd5b599d295e879b27e259e345394f",
+ "path": "user_data/strategies/MoniGoManiHyperStrategy.py",
+ "sha256": "5a2f83ff43492bf32c245684cb067c245476377bb9ecc1ad1ecb2529fd1c60a7",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

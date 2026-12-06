@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix",
+ "file": "ClucHAnix.py",
+ "repo": "liquidmind313/freqtrade_set",
+ "url": "https://github.com/liquidmind313/freqtrade_set",
+ "commit": "50808881294d46ce19e47e40b81ee9cb335c541b",
+ "path": "Clucha E01VE/ClucHAnix.py",
+ "sha256": "a679bf0a9d36ac9c2b21e10f843cb9f7e1b7873105f184cf3d50b060c9201b66",
+ "score": 48,
+ "grade": "C",
+ "params": 5,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

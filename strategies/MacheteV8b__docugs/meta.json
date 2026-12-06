@@ -1,0 +1,21 @@
+{
+ "name": "MacheteV8b",
+ "file": "MacheteV8b.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/MacheteV8b.py",
+ "sha256": "b56a43bedfffd69e024f1853efaa05c3b82df0a528810bd8923a5d0dea1daaab",
+ "score": 45,
+ "grade": "C",
+ "params": 29,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

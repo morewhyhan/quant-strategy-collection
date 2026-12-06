@@ -1,0 +1,17 @@
+{
+ "name": "PandasPivots",
+ "file": "pandaspivots.py",
+ "repo": "adevrent/freqtrade_custom_strats",
+ "url": "https://github.com/adevrent/freqtrade_custom_strats",
+ "commit": "37058c4d7da343ba59e8d0b6b6d84a95024789b0",
+ "path": "strats/pandaspivots.py",
+ "sha256": "c01e9f62a2e470e98c352b8044d2833500e8e78d80a3d1adf27b2182911c8f13",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

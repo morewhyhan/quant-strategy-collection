@@ -1,0 +1,17 @@
+{
+ "name": "ZaratustraV31",
+ "file": "ZaratustraV31.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/remiotore/ZaratustraV31.py",
+ "sha256": "2860cc0ae18f5d1e8d8857275c0646a1bba53598ae01be4262a1f62df071e205",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Strategy004",
+ "file": "Strategy004.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/Strategy004.py",
+ "sha256": "eb099a2ebd6d56c8a3959909ce5ec3b50ac871279bd9ec1a2ad6c10ac0074e7f",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

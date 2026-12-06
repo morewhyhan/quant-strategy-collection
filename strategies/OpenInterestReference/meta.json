@@ -1,0 +1,17 @@
+{
+ "name": "OpenInterestReference",
+ "file": "example_strategy.py",
+ "repo": "EdgeLuck/freqtrade-open-interest",
+ "url": "https://github.com/EdgeLuck/freqtrade-open-interest",
+ "commit": "37a8ed8682b79ba29b6bfbc67fff2a696e388826",
+ "path": "example_strategy.py",
+ "sha256": "1a8b680d090acddbe98a02a70c0f4ec1c828ecb32eed25b854ca68992ab047c8",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

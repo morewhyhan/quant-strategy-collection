@@ -1,0 +1,17 @@
+{
+ "name": "MultiIndicatorAdaptiveStrategy",
+ "file": "MultiIndicatorAdaptiveStrategy.py",
+ "repo": "896779967/Hands-Deep-Freq",
+ "url": "https://github.com/896779967/Hands-Deep-Freq",
+ "commit": "97b9aa3d01fd96ab95da9d4c09cc0a5b5608a71b",
+ "path": "strategies/MultiIndicatorAdaptiveStrategy.py",
+ "sha256": "97b06a333a5d295285ddeecfce5df9209b9ea79492f43838a709591aeaf6cfdd",
+ "score": 50,
+ "grade": "A",
+ "params": 14,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

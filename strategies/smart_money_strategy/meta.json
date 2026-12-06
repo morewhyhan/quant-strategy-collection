@@ -1,0 +1,17 @@
+{
+ "name": "smart_money_strategy",
+ "file": "smart_money_strategy.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/smart_money_strategy.py",
+ "sha256": "a14b0b70a27f88b163aa904f9e4339385f5f3c4250bf2eac454b57c1c052bebe",
+ "score": 43,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "FailureToReturnStrategy",
+ "file": "FailureToReturnStrategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.FailureToReturn/FailureToReturnStrategy.py",
+ "sha256": "1edfd3f659dfd4cdd555a513e7c93b979ccb40eef60a4e9dec2c6f2e2336150e",
+ "score": 37,
+ "grade": "A",
+ "params": 16,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

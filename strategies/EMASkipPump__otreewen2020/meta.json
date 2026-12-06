@@ -1,0 +1,17 @@
+{
+ "name": "EMASkipPump",
+ "file": "EMASkipPump.py",
+ "repo": "otreewen2020/freqtrade-stragies-nw",
+ "url": "https://github.com/otreewen2020/freqtrade-stragies-nw",
+ "commit": "09dafacb5d0cc8b76876919dc12345a346b644f7",
+ "path": "EMASkipPump.py",
+ "sha256": "9493300ff13a989d8e6b9ebec2aa840494fd2f096edd87f14af3f662ccdeedf1",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

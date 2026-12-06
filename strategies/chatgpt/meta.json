@@ -1,0 +1,20 @@
+{
+ "name": "chatgpt",
+ "file": "chatgpt.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/chatgpt/user_data/strategies/chatgpt.py",
+ "sha256": "538d0daf80dfc94331d980ea7e4fc3cee83fc8de628c46a02ee06c34850189d1",
+ "score": 47,
+ "grade": "A",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "chatgpt.json",
+  "chatgpt.json"
+ ]
+}

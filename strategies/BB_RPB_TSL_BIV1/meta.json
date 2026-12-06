@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL_BIV1",
+ "file": "BB_RPB_TSL_BI-v4_EWO2-v3.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "BB_RPB_TSL_BI-v4_EWO2-v3.py",
+ "sha256": "5e14ed9f575eaedc02eb7e3d7de43f28e7c8a604676a376b1e080fe8604a2b39",
+ "score": 43,
+ "grade": "B",
+ "params": 62,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

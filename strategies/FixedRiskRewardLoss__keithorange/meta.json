@@ -1,0 +1,17 @@
+{
+ "name": "FixedRiskRewardLoss",
+ "file": "FixedRiskRewardLoss.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "FixedRiskRewardLoss.py",
+ "sha256": "ccdb79bd301098e2cf62cfadd38789006be47d305d1ce1063f8db802c980211d",
+ "score": 17,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "BitcoinMLStrategy",
+ "file": "BitcoinMLStrategy.py",
+ "repo": "vaskosmihaylov/freqtrade-strategy-lab",
+ "url": "https://github.com/vaskosmihaylov/freqtrade-strategy-lab",
+ "commit": "eec93c7b89c35cbc4901b0429d4a48a925abea47",
+ "path": "BitcoinMLStrategy/BitcoinMLStrategy.py",
+ "sha256": "dd042d45ddc48a709990c8556b2d950eff36adbdcac29745b4757e53d5fb7fb9",
+ "score": 18,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "local_ml"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

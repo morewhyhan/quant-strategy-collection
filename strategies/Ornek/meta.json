@@ -1,0 +1,17 @@
+{
+ "name": "Ornek",
+ "file": "Ornek.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "Ornek.py",
+ "sha256": "1a8dfa014bcf7bdeaf6e7778229e3c3d5ae0360905a37e453e19bd73ba96256d",
+ "score": 34,
+ "grade": "B",
+ "params": 2,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

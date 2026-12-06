@@ -1,0 +1,19 @@
+{
+ "name": "TemplateStrategy",
+ "file": "template_strategy.py",
+ "repo": "dollin/freq_trade_strategies",
+ "url": "https://github.com/dollin/freq_trade_strategies",
+ "commit": "12ca48450fa0329b4b13eff41479c5d120f6bf64",
+ "path": "strategies/template_strategy.py",
+ "sha256": "7e5b006eaaac970e96700d46fa3120ca0567321badcd5ec8f1fa3c4122191c7c",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "template_strategy.py"
+ ]
+}

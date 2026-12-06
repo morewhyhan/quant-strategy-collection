@@ -1,0 +1,17 @@
+{
+ "name": "BtcHybrid",
+ "file": "BtcHybrid.py",
+ "repo": "Chshjohnnyhappy119/btc-strategy-lab",
+ "url": "https://github.com/Chshjohnnyhappy119/btc-strategy-lab",
+ "commit": "b68a5518b4a3eba2fde1733160d7d7de356023b5",
+ "path": "user_data/strategies/BtcHybrid.py",
+ "sha256": "4f1053346fbdf5c83076f472264a118ab2c36f62e2bd4729edd0a574835f40ef",
+ "score": 55,
+ "grade": "A",
+ "params": 5,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Pineapple",
+ "file": "Pineapple.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/Pineapple.py",
+ "sha256": "e1c9e57d7b1769222aa11debdf4e2acf2a77621a5214019956f1791522430241",
+ "score": 38,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

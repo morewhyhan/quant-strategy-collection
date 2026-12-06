@@ -1,0 +1,20 @@
+{
+ "name": "cryptotankV2",
+ "file": "cryptotankV2.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "cryptotankV2.py",
+ "sha256": "6a3199e5ab34ff0908cc0872fba8bc1536215c746e0ebbec7314b7bfbfdde6fa",
+ "score": 40,
+ "grade": "A",
+ "params": 30,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": [
+  "cryptotankV2.json",
+  "cryptotankV2.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_openprice_fullcomment",
+ "file": "sma_sl_openprice_fullcomment.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_openprice_fullcomment.py",
+ "sha256": "d7845833581b596a33f98e15d8d855c70850386fe528e9f824da8f3249874688",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BinClucMadSMADevelop",
+ "file": "BinClucMadSMADevelop.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/MMR-19_freqtrade-strategies/BinClucMadSMADevelop.py",
+ "sha256": "0123b3dc1fb24e46a18710106009176b86569f7393ff5caf759a359a7598a159",
+ "score": 43,
+ "grade": "B",
+ "params": 82,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

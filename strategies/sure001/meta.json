@@ -1,0 +1,19 @@
+{
+ "name": "sure001",
+ "file": "sure001.py",
+ "repo": "botum/sure-indicator",
+ "url": "https://github.com/botum/sure-indicator",
+ "commit": "ebe4c06337014a7c932fc6908695785a264f2e27",
+ "path": "user_data/strategies/sure001.py",
+ "sha256": "68bc9780b503b10b716128e678cac269f9193023c9fa44833b9c0c1ad93b823f",
+ "score": 4,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

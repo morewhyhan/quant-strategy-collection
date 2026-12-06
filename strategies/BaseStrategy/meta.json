@@ -1,0 +1,17 @@
+{
+ "name": "BaseStrategy",
+ "file": "base_strategy.py",
+ "repo": "cyberjunky/freqtrade-cyber-bots",
+ "url": "https://github.com/cyberjunky/freqtrade-cyber-bots",
+ "commit": "6f80fae88bf992123d83d3aca812de804bdc8c2a",
+ "path": "base_strategy.py",
+ "sha256": "4538a1726be2b981f8d5bb04d1ad312b564035f7e5df951ec8c5d97fe275102a",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

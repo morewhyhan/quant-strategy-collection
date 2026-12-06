@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucV2",
+ "file": "CombinedBinHAndClucV2.py",
+ "repo": "GeorgeMurAlkh/freqtrade-stuff",
+ "url": "https://github.com/GeorgeMurAlkh/freqtrade-stuff",
+ "commit": "c9dc4bc74738080d643009bb31d57c3920904176",
+ "path": "user_data/strategies/CombinedBinHAndClucV2.py",
+ "sha256": "df6a01ba2c9a56db7efba13ecae0e224fb93cc8c90f5798b471cd18fb1d63d76",
+ "score": 28,
+ "grade": "B",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

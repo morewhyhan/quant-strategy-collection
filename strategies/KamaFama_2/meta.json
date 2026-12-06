@@ -1,0 +1,17 @@
+{
+ "name": "KamaFama_2",
+ "file": "KamaFama_2.py",
+ "repo": "14790897/my-strategies",
+ "url": "https://github.com/14790897/my-strategies",
+ "commit": "02d3466caba339cc3fa5e603feac7fc613b9a96b",
+ "path": "negative example/kamafama/KamaFama_2.py",
+ "sha256": "54368fdaf6c09c96c7b17818e79b9c886addfb3bfa1431cdfb55bbbcdb5a06cc",
+ "score": 42,
+ "grade": "A",
+ "params": 1,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

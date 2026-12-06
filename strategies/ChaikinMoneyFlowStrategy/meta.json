@@ -1,0 +1,17 @@
+{
+ "name": "ChaikinMoneyFlowStrategy",
+ "file": "ChaikinMoneyFlowStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/ChaikinMoneyFlowStrategy.py",
+ "sha256": "4071e868b74e40b0eb99913c3bbf85c2657f991265cb6dc35d256b8db8838aed",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

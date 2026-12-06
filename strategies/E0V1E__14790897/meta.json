@@ -1,0 +1,20 @@
+{
+ "name": "E0V1E",
+ "file": "E0V1E.py",
+ "repo": "14790897/my-strategies",
+ "url": "https://github.com/14790897/my-strategies",
+ "commit": "02d3466caba339cc3fa5e603feac7fc613b9a96b",
+ "path": "E0V1E/E0V1E.py",
+ "sha256": "2e03708eb89852e801348c8d4619f3c0d463a8b89a7226f470b503da088176e6",
+ "score": 56,
+ "grade": "A",
+ "params": 11,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "E0V1E.json",
+  "E0V1E.json"
+ ]
+}

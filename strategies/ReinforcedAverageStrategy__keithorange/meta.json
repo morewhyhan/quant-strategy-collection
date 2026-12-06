@@ -1,0 +1,17 @@
+{
+ "name": "ReinforcedAverageStrategy",
+ "file": "ReinforcedAverageStrategy.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ReinforcedAverageStrategy.py",
+ "sha256": "50c8e88441ffead38fd1e1b3d49b151a001068f5eff01a23c10178b1f2c87e38",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

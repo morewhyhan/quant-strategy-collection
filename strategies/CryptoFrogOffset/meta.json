@@ -1,0 +1,21 @@
+{
+ "name": "CryptoFrogOffset",
+ "file": "CryptoFrogOffset.py",
+ "repo": "jorgerance/freqtrade_strategies",
+ "url": "https://github.com/jorgerance/freqtrade_strategies",
+ "commit": "7c3aae9f6bd8fe5764ef7da740c89b359f7b1417",
+ "path": "CryptoFrogOffset.py",
+ "sha256": "8c5a7ed49aa3e2c40c76ac7bd9f6cfe78e082d4e54f5ea9863ca8dee8a4a6d65",
+ "score": 45,
+ "grade": "C",
+ "params": 656,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

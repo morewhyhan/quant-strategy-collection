@@ -1,0 +1,19 @@
+{
+ "name": "MACDStrategy_hyperopt",
+ "file": "MACDStrategy_hyperopt.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "hyperopts/MACDStrategy_hyperopt.py",
+ "sha256": "46d732ba47026a6b6ee876dd6e2b041009f6ea017b71f142f52fed3ca0f0c903",
+ "score": 7,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "TheSimpleStrategy",
+ "file": "TheSimpleStrategy.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/TheSimpleStrategy.py",
+ "sha256": "7101606f89cfc8898eaadb3e21b1ab359689b3c13db3e3fafcd5cc54d84cb5a2",
+ "score": 46,
+ "grade": "B",
+ "params": 6,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

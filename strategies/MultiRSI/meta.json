@@ -1,0 +1,17 @@
+{
+ "name": "MultiRSI",
+ "file": "MultiRSI.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/MultiRSI.py",
+ "sha256": "7d77e2e144594bb355d031c25717716941d759b4e8454fed4cacc25e221a2883",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

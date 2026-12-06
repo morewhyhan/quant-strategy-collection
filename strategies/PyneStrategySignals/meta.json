@@ -1,0 +1,19 @@
+{
+ "name": "PyneStrategySignals",
+ "file": "strategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/PyneSys_pynecore-examples/strategy.py",
+ "sha256": "a46081252ff7b47b2b19a7b7f92d31bee0eeb8e8b0c6149f7042063e5f449adb",
+ "score": 8,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "pynecore_bridge"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

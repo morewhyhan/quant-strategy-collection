@@ -1,0 +1,17 @@
+{
+ "name": "RLAgentStrategy",
+ "file": "RLAgentStrategy.py",
+ "repo": "vaskosmihaylov/freqai-foundry-strategies",
+ "url": "https://github.com/vaskosmihaylov/freqai-foundry-strategies",
+ "commit": "7c5445f64c3f61ee99c51ee843cb8f51005c4e8c",
+ "path": "ReforceXY/user_data/strategies/RLAgentStrategy.py",
+ "sha256": "2636efa51e88c57b9c53449967fb35c63fa29bca52971204bfd8d5390f600fdc",
+ "score": 22,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

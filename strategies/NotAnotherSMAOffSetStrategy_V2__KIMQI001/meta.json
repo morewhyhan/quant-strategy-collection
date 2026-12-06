@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffSetStrategy_V2",
+ "file": "SMAOffSetStrategy.py",
+ "repo": "KIMQI001/trend_zone",
+ "url": "https://github.com/KIMQI001/trend_zone",
+ "commit": "d1560262e24e40e51c64e758adbb93b85c6d8594",
+ "path": "SMAOffSetStrategy.py",
+ "sha256": "25e968e6873835193c0df914e919f4429c0997afe5dd09274b70d342fb2d5838",
+ "score": 46,
+ "grade": "B",
+ "params": 10,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

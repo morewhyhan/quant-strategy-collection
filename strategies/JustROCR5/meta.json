@@ -1,0 +1,17 @@
+{
+ "name": "JustROCR5",
+ "file": "JustROCR5.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "JustROCR5.py",
+ "sha256": "11ef8b25279a56cafaa0ad1ce534f0a407f1ab7516b78248d11a08f81ae30760",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

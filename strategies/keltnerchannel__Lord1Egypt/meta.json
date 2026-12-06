@@ -1,0 +1,17 @@
+{
+ "name": "keltnerchannel",
+ "file": "keltnerchannel.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ken2190_freqtrade-strategies-4/keltnerchannel.py",
+ "sha256": "7281fff8ad735b797aee841cb6821bbf012224e187180fb6199d82371d1c26ba",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

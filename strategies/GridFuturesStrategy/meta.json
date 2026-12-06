@@ -1,0 +1,17 @@
+{
+ "name": "GridFuturesStrategy",
+ "file": "GridFuturesStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/GridFuturesStrategy.py",
+ "sha256": "6df81952233461e1ad215150ab9d7a81ea8622e867287cdad3aef2df8a57baee",
+ "score": 84,
+ "grade": "A",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

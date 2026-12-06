@@ -1,0 +1,17 @@
+{
+ "name": "bbrsi",
+ "file": "bbrsi.py",
+ "repo": "TreborNamor/freqtrade_strategies",
+ "url": "https://github.com/TreborNamor/freqtrade_strategies",
+ "commit": "e37dfa5147823eecb338d7337ce21f665f69cb76",
+ "path": "strategies/bbrsi.py",
+ "sha256": "2770410bd7c884ff1d2d0a5bbd5c5a11b43d676a43b27d185b4875b0748501af",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

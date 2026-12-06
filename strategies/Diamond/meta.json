@@ -1,0 +1,17 @@
+{
+ "name": "Diamond",
+ "file": "Diamond.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/Diamond.py",
+ "sha256": "8831713121c0f96d2a8f49a19e3335ccc55c94e08105da906f3bcd6ad6ea9b14",
+ "score": 43,
+ "grade": "B",
+ "params": 8,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

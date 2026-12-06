@@ -1,0 +1,17 @@
+{
+ "name": "ExternalDecisionStrategy",
+ "file": "ExternalDecisionStrategy.py",
+ "repo": "Kyle-Kao2023/p1-overdrive-ns",
+ "url": "https://github.com/Kyle-Kao2023/p1-overdrive-ns",
+ "commit": "14b3ea499840d07c3e82978232875aed8e331b41",
+ "path": "adapters/freqtrade/ExternalDecisionStrategy.py",
+ "sha256": "47d754fe10135acc3966e8392e4884fa8dfc08b21b35b3741e94a690172b283e",
+ "score": 42,
+ "grade": "A",
+ "params": 1,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

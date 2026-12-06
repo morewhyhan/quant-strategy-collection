@@ -1,0 +1,20 @@
+{
+ "name": "dualwave",
+ "file": "dualwave.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "dualwave.py",
+ "sha256": "f88981d4b4b02f81c37c31ca694eaebbe9038224f897cd96741e2b0eb9e1bad7",
+ "score": 44,
+ "grade": "A",
+ "params": 67,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "dualwave.json",
+  "dualwave.json"
+ ]
+}

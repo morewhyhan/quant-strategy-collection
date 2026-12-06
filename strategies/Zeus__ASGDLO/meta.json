@@ -1,0 +1,17 @@
+{
+ "name": "Zeus",
+ "file": "Zeus_HO (1).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Zeus_HO (1).py",
+ "sha256": "23662b687769f48d45f4a8702651b5322f3e34bc796f965d3e71952cb1dee042",
+ "score": 26,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

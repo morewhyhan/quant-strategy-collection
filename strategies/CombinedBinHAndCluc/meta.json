@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndCluc",
+ "file": "CombinedBinHAndCluc.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/CombinedBinHAndCluc.py",
+ "sha256": "ad10a43ea6ee3cb864699f579c7edc37e5b9db74925eebf2335b04e51a3f008d",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

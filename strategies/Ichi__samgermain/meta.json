@@ -1,0 +1,19 @@
+{
+ "name": "Ichi",
+ "file": "Ichi.py",
+ "repo": "samgermain/thothmind-flask-server",
+ "url": "https://github.com/samgermain/thothmind-flask-server",
+ "commit": "307174b730d6eea6bbb4b47d7626e07b8af4b434",
+ "path": "Ichi.py",
+ "sha256": "1ab1023bd7942c394ef9ba232c5c234ccad733e4c54b62cab7daa5bd5191261a",
+ "score": 39,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "qtpylib.py"
+ ]
+}

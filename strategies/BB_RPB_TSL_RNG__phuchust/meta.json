@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL_RNG",
+ "file": "BB_RPB_TSL_RNG.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "BB_RPB_TSL_RNG.py",
+ "sha256": "d1ed0e5f0707c2cddb248b73c3b5ac3fa59358b13f076c6897ce06fdd6f0d991",
+ "score": 53,
+ "grade": "B",
+ "params": 36,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

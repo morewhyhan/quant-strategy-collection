@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NostalgiaForInfinityX.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Tsapu_T41-ML-brocolli/NostalgiaForInfinityX.py",
+ "sha256": "03f8b57d129c5d7c1c6c3bd02c3eddecd74507e4ef24985724e596f3626622dd",
+ "score": 25,
+ "grade": "C",
+ "params": 0,
+ "indicators": 16,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

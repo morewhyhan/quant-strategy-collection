@@ -1,0 +1,17 @@
+{
+ "name": "MyIchimoku2",
+ "file": "MyIchimoku2.py",
+ "repo": "vhphan/freqtrade_user_data",
+ "url": "https://github.com/vhphan/freqtrade_user_data",
+ "commit": "c4f7b58f877bda2596adcddc7ceead185740b21c",
+ "path": "strategies/MyIchimoku2.py",
+ "sha256": "d9b5bdf8ebe23617264e7ab92cbfc0ac68c42042c1ae65e5a8090b0e55fca8ca",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

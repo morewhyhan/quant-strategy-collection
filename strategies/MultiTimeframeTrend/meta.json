@@ -1,0 +1,17 @@
+{
+ "name": "MultiTimeframeTrend",
+ "file": "MultiTimeframeTrend.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/MultiTimeframeTrend.py",
+ "sha256": "75730eb43defd3f303c6923582fb5a1c209be4f6d45db3ed400a2d0807f1fc69",
+ "score": 67,
+ "grade": "A",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

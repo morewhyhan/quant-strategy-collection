@@ -1,0 +1,17 @@
+{
+ "name": "BinHV27",
+ "file": "BinHV27.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/BinHV27.py",
+ "sha256": "62b8250f065c4767b639e129bbb7e778db8715558db6b0a8bb5570bf4a00ae25",
+ "score": 43,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

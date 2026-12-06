@@ -1,0 +1,20 @@
+{
+ "name": "powerxhopt",
+ "file": "powerxhopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "rsi-stoch-macd/powerxhopt.py",
+ "sha256": "40171574dc5f7d766298303dadfb855df9edda3112bc8c07919bc35a953c092d",
+ "score": 64,
+ "grade": "B",
+ "params": 2,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "powerxhopt.json",
+  "powerxhopt.json"
+ ]
+}

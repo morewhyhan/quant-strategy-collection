@@ -1,0 +1,19 @@
+{
+ "name": "Astro",
+ "file": "Astro.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "Astro.py",
+ "sha256": "1024775e1ceeb23f4dd8157b035d84d8aace1429d4d4d0ec69caf46298dbd18e",
+ "score": 32,
+ "grade": "C",
+ "params": 16,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [
+  "ephem"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

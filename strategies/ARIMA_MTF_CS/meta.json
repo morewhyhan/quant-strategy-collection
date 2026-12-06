@@ -1,0 +1,19 @@
+{
+ "name": "ARIMA_MTF_CS",
+ "file": "ARIMA_MTF_CS.py",
+ "repo": "HANSAFUNC/freqtrade_strategies",
+ "url": "https://github.com/HANSAFUNC/freqtrade_strategies",
+ "commit": "db437c7d4f80817b5164f1c5d4b631ec6a93d04d",
+ "path": "strategies/ARIMA_MTF_CS.py",
+ "sha256": "1b7b98a4e3c2c1f32391503f0751fe302041f41cfb7d0b4eb51d93e71334d435",
+ "score": 44,
+ "grade": "C",
+ "params": 26,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [
+  "pmdarima"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

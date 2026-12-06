@@ -1,0 +1,17 @@
+{
+ "name": "Apollo11",
+ "file": "Apollo11.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "Apollo11.py",
+ "sha256": "94be9ac12c9e1004b38301dad4a84cf236700a81a7df96a0992c0262c943ba69",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NostalgiaForInfinityX.py",
+ "repo": "obseries/freqtrade-strategy-reinforcedquickie",
+ "url": "https://github.com/obseries/freqtrade-strategy-reinforcedquickie",
+ "commit": "15ee068985c3dfa0c7250856cbb8394ec5ed84c6",
+ "path": "NostalgiaForInfinityX.py",
+ "sha256": "61042daca5cada0369adab42dbbcfbb52a8a6f12a93183d835c5fca0e725699e",
+ "score": 28,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

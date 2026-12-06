@@ -1,0 +1,19 @@
+{
+ "name": "NFIX_BB_RPB",
+ "file": "NFIX_BB_RPB.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/NFIX_BB_RPB.py",
+ "sha256": "1dd152d02075a4cc53159b4b20b667668bc5a3185b4f7032d284110f14890e05",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 16,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "eltoro1_4",
+ "file": "eltoro1_4.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "eltoro1_4.py",
+ "sha256": "74d16376f2a011989b394b8f1e0c06b479ffe720c8e7d5327612d69f10595ea9",
+ "score": 44,
+ "grade": "A",
+ "params": 72,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "eltoro1_4.json",
+  "eltoro1_4.json"
+ ]
+}

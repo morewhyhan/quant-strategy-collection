@@ -1,0 +1,19 @@
+{
+ "name": "MoonDevTopMovers",
+ "file": "MoonDevTopMovers.py",
+ "repo": "mfaupel95/OmniMAKS",
+ "url": "https://github.com/mfaupel95/OmniMAKS",
+ "commit": "fac1f32dfa77c8bbb3d1f10709591aa1ddafe4fe",
+ "path": "Agenten/Handel/freqtrade/user_data/strategies/MoonDevTopMovers.py",
+ "sha256": "9e090a0ef35109f4299e710b28e5b6b1e594b4208fbf2aa50e6d607658ee96b8",
+ "score": 50,
+ "grade": "A",
+ "params": 3,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "moondev_basis.py"
+ ]
+}

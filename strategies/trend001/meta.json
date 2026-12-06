@@ -1,0 +1,19 @@
+{
+ "name": "trend001",
+ "file": "trend001.py",
+ "repo": "botum/trendline-indicator",
+ "url": "https://github.com/botum/trendline-indicator",
+ "commit": "cb92456deebb3fcc6422094296bc1813909195ec",
+ "path": "user_data/strategies/trend001.py",
+ "sha256": "57b98fca5db78d133efd36d5b40ccd2fed444152907801f514866deb91285629",
+ "score": 4,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

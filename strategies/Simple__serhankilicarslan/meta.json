@@ -1,0 +1,17 @@
+{
+ "name": "Simple",
+ "file": "Simple.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/Simple.py",
+ "sha256": "94180c92536515ed957b297fe6cae74ca4ad4c2128b36d91d6b8bd5c312c5b83",
+ "score": 39,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

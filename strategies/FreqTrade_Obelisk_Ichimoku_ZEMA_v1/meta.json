@@ -1,0 +1,20 @@
+{
+ "name": "FreqTrade_Obelisk_Ichimoku_ZEMA_v1",
+ "file": "Obelisk_Ichimoku_ZEMA_v1.py",
+ "repo": "abhi1010/backtrader-strategies-compendium",
+ "url": "https://github.com/abhi1010/backtrader-strategies-compendium",
+ "commit": "7c0d6d132fe68fb37cc58042c91a31605d4be00f",
+ "path": "strategies/Obelisk_Ichimoku_ZEMA_v1.py",
+ "sha256": "b6189dc40e20ca300d17dd48f7dcd35328b727ab215561f95cd0276e3beb9743",
+ "score": 25,
+ "grade": "C",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [
+  "backtrader",
+  "utils"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

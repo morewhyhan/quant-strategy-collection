@@ -1,0 +1,17 @@
+{
+ "name": "tripple_supertrend_1d",
+ "file": "tripple_supertrend_1d.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "supertrend-soriano/tripple_supertrend_1d.py",
+ "sha256": "389b819c25dd038d0e62b55362c2b765822f68a6295e6eb06dcc35d9ead8d514",
+ "score": 46,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

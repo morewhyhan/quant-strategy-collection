@@ -1,0 +1,19 @@
+{
+ "name": "FreqGymRScaler",
+ "file": "FreqGym_rscaler.py",
+ "repo": "raphant/cnn_gaf",
+ "url": "https://github.com/raphant/cnn_gaf",
+ "commit": "48f9feb397d24ae948df25ba84646acd901546b5",
+ "path": "user_data/strategies/FreqGym_rscaler.py",
+ "sha256": "7efabd7911a9faf3c9f59ccb44d741cdaab49abfcb2c75c94a246ebeb718d529",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [
+  "stable_baselines3"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "SimplePortfolio",
+ "file": "SimplePortfolio.py",
+ "repo": "kevenbazile/booki",
+ "url": "https://github.com/kevenbazile/booki",
+ "commit": "2efed871714f578d717bc4dacb9a7aeaedacb2e0",
+ "path": "SimplePortfolio.py",
+ "sha256": "553d5c3371178665f31e2260eb5ebc00f3305c53a521cb8ae40b48fc03bba2d3",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

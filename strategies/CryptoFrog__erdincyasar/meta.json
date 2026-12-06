@@ -1,0 +1,21 @@
+{
+ "name": "CryptoFrog",
+ "file": "cfrog.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "cfrog.py",
+ "sha256": "a53d2311ca113a0225125f1a1067d40d08c04f35626a297e74e5faad4bed2e47",
+ "score": 35,
+ "grade": "C",
+ "params": 8,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

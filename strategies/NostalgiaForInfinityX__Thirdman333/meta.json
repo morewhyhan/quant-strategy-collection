@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NostalgiaForInfinityX.py",
+ "repo": "Thirdman333/ft_userdata",
+ "url": "https://github.com/Thirdman333/ft_userdata",
+ "commit": "1d857122dc1dda3a361817d392f06884d7b0bc99",
+ "path": "user_data/strategies/NostalgiaForInfinityX.py",
+ "sha256": "dfc4b69cbb4c715469cb23ffd58f7b177d17770bbcb6776ed5c4795c68041f66",
+ "score": 38,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

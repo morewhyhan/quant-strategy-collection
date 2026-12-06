@@ -1,0 +1,17 @@
+{
+ "name": "ONUR",
+ "file": "ONUR.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ONUR.py",
+ "sha256": "9f8513da455c78b71e76581be1dfe41ed480cf174a0dc99303d213f1cf34d68e",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

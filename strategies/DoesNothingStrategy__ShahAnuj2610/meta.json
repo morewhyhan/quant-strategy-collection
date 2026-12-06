@@ -1,0 +1,17 @@
+{
+ "name": "DoesNothingStrategy",
+ "file": "DoesNothingStrategy.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/DoesNothingStrategy.py",
+ "sha256": "253f1425ab63376086f72e374c7e9b191ef5ec82554269f9280a1f71fc947015",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

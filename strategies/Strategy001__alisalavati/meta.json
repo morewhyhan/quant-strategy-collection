@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001",
+ "file": "Strategy001.py",
+ "repo": "alisalavati/freq",
+ "url": "https://github.com/alisalavati/freq",
+ "commit": "3e2e02c1ad04c0615440588910bea799d5999cf4",
+ "path": "user_data/strategies/Strategy001.py",
+ "sha256": "cfaf3b4974b8a523eed91ea7a8206915403870ff1695cf0a679a8a79bc419ae9",
+ "score": 32,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 5,
+ "siblings": []
+}

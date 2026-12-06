@@ -1,0 +1,17 @@
+{
+ "name": "GRIDDMIPRICEStrategySpot",
+ "file": "ADX_PRICE_GRID_Strategy_Spot.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "user_data/strategies/ADX_PRICE_GRID_Strategy_Spot.py",
+ "sha256": "392bb9167acf045a12b6247c943558b91a11a18b10028e7654031176b818618f",
+ "score": 70,
+ "grade": "A",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

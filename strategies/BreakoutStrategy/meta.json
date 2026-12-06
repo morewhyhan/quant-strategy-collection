@@ -1,0 +1,17 @@
+{
+ "name": "BreakoutStrategy",
+ "file": "BreakoutStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/BreakoutStrategy.py",
+ "sha256": "450c3b2d40d405a672e098726f27c681510a1e0ae2fc126deba8d8682e275b77",
+ "score": 75,
+ "grade": "A",
+ "params": 1,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

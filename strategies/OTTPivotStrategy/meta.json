@@ -1,0 +1,17 @@
+{
+ "name": "OTTPivotStrategy",
+ "file": "OTTPivotStrategy.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "OTTPivotStrategy.py",
+ "sha256": "69a76ca79f8bab98676b46dcbdacba42b2ee031b3311fe63e3bf07bd75970125",
+ "score": 27,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

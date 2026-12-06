@@ -1,0 +1,17 @@
+{
+ "name": "PivotBandStrategy",
+ "file": "PivotBandStrategy.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "PivotBandStrategy.py",
+ "sha256": "acb4ea67d345faeb780bd72e19bf64613f2dc8323511a66ad604a7a5fb69966e",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

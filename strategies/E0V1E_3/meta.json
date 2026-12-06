@@ -1,0 +1,17 @@
+{
+ "name": "E0V1E_3",
+ "file": "E0V1E_3.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/e0v1e/E0V1E_3.py",
+ "sha256": "1f5bc48ab8fc90778fb85b02f837983587a2607e56dc3e4154a61c3c4b84b8f9",
+ "score": 51,
+ "grade": "A",
+ "params": 9,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

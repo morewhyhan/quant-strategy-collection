@@ -1,0 +1,17 @@
+{
+ "name": "Gumbo1",
+ "file": "gumbo1.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "gumbo1.py",
+ "sha256": "5e3498b397df229436fa78b9069089645e6283dee974271187d6bce72c37dc59",
+ "score": 43,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

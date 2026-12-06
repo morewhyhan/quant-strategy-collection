@@ -1,0 +1,17 @@
+{
+ "name": "HausSpur",
+ "file": "HausSpur.py",
+ "repo": "mfaupel95/OmniMAKS",
+ "url": "https://github.com/mfaupel95/OmniMAKS",
+ "commit": "fac1f32dfa77c8bbb3d1f10709591aa1ddafe4fe",
+ "path": "Agenten/Handel/freqtrade/user_data/strategies/HausSpur.py",
+ "sha256": "8424820eb949248a26be1256555d0b40bb26e94c3e456e6592bfa68a0705f362",
+ "score": 46,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

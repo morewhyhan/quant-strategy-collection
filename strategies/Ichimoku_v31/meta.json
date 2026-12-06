@@ -1,0 +1,17 @@
+{
+ "name": "Ichimoku_v31",
+ "file": "Ichimoku_v31_Heikin.py",
+ "repo": "tutecode/freq-strategies",
+ "url": "https://github.com/tutecode/freq-strategies",
+ "commit": "d68211c0d1f6c8265af50f9b03d2a98310f24a55",
+ "path": "Ichimoku_v31_Heikin.py",
+ "sha256": "b8c58ef260550293607f8432194f7be4e4ed64c24dba2fd0decb9f8dec8fbae8",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 37,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BinHV45Strategy",
+ "file": "BinHV45Strategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.BinHV45/BinHV45Strategy.py",
+ "sha256": "49aa6b386d065edc11b2421c15b4c920a26f29f16e5fb4860c7497bbca1e782a",
+ "score": 27,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

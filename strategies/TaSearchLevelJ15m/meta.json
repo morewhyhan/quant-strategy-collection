@@ -1,0 +1,17 @@
+{
+ "name": "TaSearchLevelJ15m",
+ "file": "TaSearchLevelJ15m.py",
+ "repo": "ivanproskuryakov/ta-search",
+ "url": "https://github.com/ivanproskuryakov/ta-search",
+ "commit": "5907efcc808ee76b6fa0486bb6008d000884c7cb",
+ "path": "user_data/strategies/TaSearchLevelJ15m.py",
+ "sha256": "3051b1e2fea1321bd5da27a12f925b39950d0c4e8d3349802c54931ebb3d5278",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

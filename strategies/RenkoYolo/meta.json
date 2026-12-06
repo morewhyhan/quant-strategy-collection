@@ -1,0 +1,17 @@
+{
+ "name": "RenkoYolo",
+ "file": "RenkoYolo.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "RenkoYolo.py",
+ "sha256": "99cddd5812cd0e7501debd895a33f694d8071da235cb29c8a0755b1bd85ee275",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

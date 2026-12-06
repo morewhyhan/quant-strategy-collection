@@ -1,0 +1,17 @@
+{
+ "name": "SmoothOperator",
+ "file": "SmoothOperator.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/SmoothOperator.py",
+ "sha256": "d87471094a60fd1b65d14b205045c5680da5779eb909fb95b9aa2e4678878aaf",
+ "score": 46,
+ "grade": "B",
+ "params": 0,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

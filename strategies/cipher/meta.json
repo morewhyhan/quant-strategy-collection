@@ -1,0 +1,17 @@
+{
+ "name": "cipher",
+ "file": "cipher.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/cipher.py",
+ "sha256": "95efb53e86138c5647b2a6870fd63171295afd14fe6e4d4c6e8144981d3d42d6",
+ "score": 53,
+ "grade": "B",
+ "params": 32,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

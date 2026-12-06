@@ -1,0 +1,19 @@
+{
+ "name": "MultiModalStrategy",
+ "file": "multimodal_strategy.py",
+ "repo": "skeep83/autonomous-trading-system",
+ "url": "https://github.com/skeep83/autonomous-trading-system",
+ "commit": "507f32a028624188c260b3b6f5a93615e1dfd0c1",
+ "path": "src/core/multimodal_strategy.py",
+ "sha256": "94743b5e0c9a4e555bfaa27ef787068161da8cbabff51c0462c31b1e77a80a97",
+ "score": 28,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [
+  "redis"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

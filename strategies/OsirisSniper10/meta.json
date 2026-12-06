@@ -1,0 +1,17 @@
+{
+ "name": "OsirisSniper10",
+ "file": "OsirisSniper10.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisSniper10.py",
+ "sha256": "012a8fc5971ad45db3e88058a858813dbe51e72c8cf9fb8475395fbd38a3f38a",
+ "score": 56,
+ "grade": "A",
+ "params": 13,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

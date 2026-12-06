@@ -1,0 +1,17 @@
+{
+ "name": "Combined_NFIv7_SMA",
+ "file": "Combined_NFIv7_SMA.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "Combined_NFIv7_SMA.py",
+ "sha256": "062f3d84d7aa9c6dff790040c64c9a204ae66df779a40f292ff22245199ae47a",
+ "score": 53,
+ "grade": "B",
+ "params": 809,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

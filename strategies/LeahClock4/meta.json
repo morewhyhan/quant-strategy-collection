@@ -1,0 +1,17 @@
+{
+ "name": "LeahClock4",
+ "file": "LeahClock4.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Bederf_leah-freqtrade-strategies/LeahClock4.py",
+ "sha256": "65ed9cd4652dd266af3e98b149e195a4e0ea9daa319d6c79de166b3502857624",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

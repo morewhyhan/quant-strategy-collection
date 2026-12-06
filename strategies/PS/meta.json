@@ -1,0 +1,19 @@
+{
+ "name": "PS",
+ "file": "PS.py",
+ "repo": "shimuldn/IDK",
+ "url": "https://github.com/shimuldn/IDK",
+ "commit": "abb2db1a4b6a0a068771c831a70020265eeb80ae",
+ "path": "PS.py",
+ "sha256": "af05b07993649a9e88bbe8b20dd9ab71deaded0f7efed97719fe4c6e4e09c990",
+ "score": 4,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "catboost"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

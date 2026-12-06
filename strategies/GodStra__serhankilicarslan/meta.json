@@ -1,0 +1,17 @@
+{
+ "name": "GodStra",
+ "file": "GodStra.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/GodStra.py",
+ "sha256": "cbbcb176128af3230cc7eb86d1113615e4d68b1a2575647c5201d0f18800b132",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

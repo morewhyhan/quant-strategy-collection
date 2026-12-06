@@ -1,0 +1,20 @@
+{
+ "name": "NiblitAiMaster",
+ "file": "NiblitAiMaster.py",
+ "repo": "riddo9906/niblit-lean-algos",
+ "url": "https://github.com/riddo9906/niblit-lean-algos",
+ "commit": "cc56727dcebe73a7a6bded3590e5c5e1e5669e97",
+ "path": "freqtrade_strategies/NiblitAiMaster.py",
+ "sha256": "451325fb4537f491e509cab9eae14040921ef973216ccbc53860edf4a3ad8b5f",
+ "score": 59,
+ "grade": "A",
+ "params": 4,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NiblitSignalMixin.py",
+  "governance_contract.py"
+ ]
+}

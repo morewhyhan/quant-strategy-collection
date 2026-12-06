@@ -1,0 +1,17 @@
+{
+ "name": "StrategyScalpingFast",
+ "file": "StrategyScalpingFast.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "StrategyScalpingFast.py",
+ "sha256": "9cedf6bf96ca582c6bf7d35541f96b05bed481b97bb62ab0f4eb62a6a64e05a3",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "DevilStra",
+ "file": "DevilStra.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/DevilStra.py",
+ "sha256": "3fd994557200ac051046ea86b1197c4c1422e7227ae3672b3207c35a0aee3175",
+ "score": 38,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

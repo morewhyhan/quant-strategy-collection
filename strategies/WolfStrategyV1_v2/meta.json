@@ -1,0 +1,17 @@
+{
+ "name": "WolfStrategyV1_v2",
+ "file": "WolfStrategyV1_v2.py",
+ "repo": "mkajnar/WolfStrategy",
+ "url": "https://github.com/mkajnar/WolfStrategy",
+ "commit": "279bf0e8aea4b2df801d1e03eaae5e6aa8fcfa92",
+ "path": "user_data/strategies/WolfStrategyV1_v2.py",
+ "sha256": "555d8b85193fe40011e263240b9047e205a118df30abf4a8d592a9288f655074",
+ "score": 56,
+ "grade": "A",
+ "params": 19,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

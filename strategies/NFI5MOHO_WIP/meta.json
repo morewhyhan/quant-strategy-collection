@@ -1,0 +1,17 @@
+{
+ "name": "NFI5MOHO_WIP",
+ "file": "NFI5MOHO_WIP.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "NFI5MOHO_WIP.py",
+ "sha256": "245f4ab9c80fda0f44ae0425cf8c5f5ca67ba9f7ec6979a7d9b9647f3b0e4048",
+ "score": 52,
+ "grade": "B",
+ "params": 195,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

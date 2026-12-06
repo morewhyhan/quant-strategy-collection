@@ -1,0 +1,17 @@
+{
+ "name": "OsirisGoldDT",
+ "file": "OsirisGoldDT.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisGoldDT.py",
+ "sha256": "4f0677d399decf8f61f64d6a0ecd62dfa917d03be0d087d6b217a61acf27f561",
+ "score": 57,
+ "grade": "A",
+ "params": 29,
+ "indicators": 10,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

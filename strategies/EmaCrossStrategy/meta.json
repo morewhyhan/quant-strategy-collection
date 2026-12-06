@@ -1,0 +1,17 @@
+{
+ "name": "EmaCrossStrategy",
+ "file": "ema_cross.py",
+ "repo": "mfaupel95/OmniMAKS",
+ "url": "https://github.com/mfaupel95/OmniMAKS",
+ "commit": "fac1f32dfa77c8bbb3d1f10709591aa1ddafe4fe",
+ "path": "Agenten/Handel/freqtrade/user_data/strategies/ema_cross.py",
+ "sha256": "482fb4c5c37d9f6264da00d7878fb490f5797cbde425d9a3931eca87ab04ebe5",
+ "score": 61,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

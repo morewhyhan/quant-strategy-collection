@@ -1,0 +1,17 @@
+{
+ "name": "keltnerchannel",
+ "file": "try.py",
+ "repo": "genhack/ft_my",
+ "url": "https://github.com/genhack/ft_my",
+ "commit": "1f583dc75b2081c9c261211952916733a98e8617",
+ "path": "try.py",
+ "sha256": "1ab5631dd51bf9ba5245e86aff177ff05a2dceb22bd7c4a23a4f7efa6248f5ea",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

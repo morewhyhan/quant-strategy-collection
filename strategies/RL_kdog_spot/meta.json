@@ -1,0 +1,17 @@
+{
+ "name": "RL_kdog_spot",
+ "file": "RL_kdog_spot.py",
+ "repo": "kyrypto/kdog-freqai-strats",
+ "url": "https://github.com/kyrypto/kdog-freqai-strats",
+ "commit": "83f1d44b4f88c6e4708c5fc31bc1813ab7d5a697",
+ "path": "user_data/strategies/RL_kdog_spot.py",
+ "sha256": "e647fe6442c43a2e7062727576c2b7e4d2247a5c8f1097d01720d87028d16b21",
+ "score": 48,
+ "grade": "A",
+ "params": 2,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

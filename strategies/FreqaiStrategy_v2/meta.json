@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiStrategy_v2",
+ "file": "FreqaiStrategy_v2.py",
+ "repo": "mmartel86/freqtrade-setup",
+ "url": "https://github.com/mmartel86/freqtrade-setup",
+ "commit": "6c6a77a72199143ffbfc135f5f66de60778e87fb",
+ "path": "strategies/FreqaiStrategy_v2.py",
+ "sha256": "b1f1e4fa3d211a23d03432c8b7b0d49f814995fa702d08001098d90a151eb37a",
+ "score": 41,
+ "grade": "A",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

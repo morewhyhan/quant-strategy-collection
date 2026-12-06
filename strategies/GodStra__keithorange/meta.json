@@ -1,0 +1,17 @@
+{
+ "name": "GodStra",
+ "file": "GodStra.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "GodStra.py",
+ "sha256": "54c9e147b5c2c08499c4f94441ea7837110bbf638f3c3c8848242c78d2c3720c",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

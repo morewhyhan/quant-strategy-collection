@@ -1,0 +1,17 @@
+{
+ "name": "hilo_strat",
+ "file": "hilo_strat.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "hilo-macd/hilo_strat.py",
+ "sha256": "2d30174ab5d10b1b20f605bc5819611a7c5ead4562794f8f93894d0f8cf3e032",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

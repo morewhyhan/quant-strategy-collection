@@ -1,0 +1,17 @@
+{
+ "name": "avellaneda",
+ "file": "avellaneda.py",
+ "repo": "djienne/AVELLANEDA_MARKET_MAKING_FREQTRADE",
+ "url": "https://github.com/djienne/AVELLANEDA_MARKET_MAKING_FREQTRADE",
+ "commit": "54d4000f0a441ca0ea120a1e094ae202f005d75c",
+ "path": "user_data/strategies/avellaneda.py",
+ "sha256": "c60f566efdc4ebf46a8b01876c059215e092cfa5e3d50cb53d282b141e8d8360",
+ "score": 39,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

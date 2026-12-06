@@ -1,0 +1,17 @@
+{
+ "name": "Saturn5",
+ "file": "Saturn5.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/Saturn5.py",
+ "sha256": "8b40fb4459ebdc685c7e10e930bdc1b1feadbd0738fa95855ed5a0a56d0ab859",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

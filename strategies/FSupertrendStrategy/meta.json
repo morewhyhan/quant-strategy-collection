@@ -1,0 +1,17 @@
+{
+ "name": "FSupertrendStrategy",
+ "file": "FSupertrendStrategy.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/futures/FSupertrendStrategy.py",
+ "sha256": "7295826febd99a44c7afbd6c3f37443ce304ef1a3ad3a500b6d0f8b4a40ddbbc",
+ "score": 50,
+ "grade": "A",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

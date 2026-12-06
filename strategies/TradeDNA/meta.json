@@ -1,0 +1,17 @@
+{
+ "name": "TradeDNA",
+ "file": "TradeDNA.py",
+ "repo": "morningtrading/tradeDNA",
+ "url": "https://github.com/morningtrading/tradeDNA",
+ "commit": "376e798a8700670233520e52b70bdfc27a6bac06",
+ "path": "strategies/TradeDNA.py",
+ "sha256": "11925898eac52a1bf7add6f10bc73e7e6ced9c144c443769d0974ca96a8c97a4",
+ "score": 37,
+ "grade": "B",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

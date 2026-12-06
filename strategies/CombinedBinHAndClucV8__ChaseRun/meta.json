@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucV8",
+ "file": "CombinedBinHAndClucV8.py",
+ "repo": "ChaseRun/CryptoBot",
+ "url": "https://github.com/ChaseRun/CryptoBot",
+ "commit": "f5b40fea758f5434d7b3c98a24d68ba7121ffb43",
+ "path": "user_data/strategies/CombinedBinHAndClucV8.py",
+ "sha256": "ef5bddbcdabced2dc1854cd743d29030755d4e3d8db9987bfed3347b3143d49f",
+ "score": 53,
+ "grade": "B",
+ "params": 33,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

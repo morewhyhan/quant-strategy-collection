@@ -1,0 +1,19 @@
+{
+ "name": "grad",
+ "file": "grad (copy).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "grad (copy).py",
+ "sha256": "13a4e59bac9858735381bdbcc218b283023273c490162f73f9223b1a713689b4",
+ "score": 33,
+ "grade": "A",
+ "params": 23,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "grad (copy).json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv5",
+ "file": "NASOSv5.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "NASOSv5.py",
+ "sha256": "f3fa98f6674e4302de66b98a7fe886314fcd95cffcbf9fe59d90908c00e1512c",
+ "score": 46,
+ "grade": "B",
+ "params": 13,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

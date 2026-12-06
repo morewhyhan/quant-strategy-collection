@@ -1,0 +1,17 @@
+{
+ "name": "true_lambo",
+ "file": "true_lambo.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "true_lambo/true_lambo.py",
+ "sha256": "c8009a5ea73e3f6ac5ca03902c0115f827438403801167a84699cc5bdc313dd7",
+ "score": 53,
+ "grade": "B",
+ "params": 72,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

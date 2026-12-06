@@ -1,0 +1,19 @@
+{
+ "name": "Hodl",
+ "file": "hodl.py",
+ "repo": "raphant/cnn_gaf",
+ "url": "https://github.com/raphant/cnn_gaf",
+ "commit": "48f9feb397d24ae948df25ba84646acd901546b5",
+ "path": "user_data/strategies/hodl.py",
+ "sha256": "c278341588d442b2d0e2cb00bd1645b31c287b54ca6d93726ae36a37a352574b",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BreakEven",
+ "file": "BreakEven.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/BreakEven.py",
+ "sha256": "b3c4e84617aae0101d40888a8ce0c29fcb078d2c29aeeb5d2dc7495e72915b83",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

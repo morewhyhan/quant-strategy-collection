@@ -1,0 +1,21 @@
+{
+ "name": "DELTA_NEUTRAL",
+ "file": "DELTA_NEUTRAL.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/DELTA_NEUTRAL/user_data/strategies/DELTA_NEUTRAL.py",
+ "sha256": "39559f44c7ee7976d1bf15db22eb943beaf3176a290d36957ddfa3c3ec0abd49",
+ "score": 18,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "hyperliquid"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "delta_hedge.py"
+ ]
+}

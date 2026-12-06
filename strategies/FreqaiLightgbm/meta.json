@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiLightgbm",
+ "file": "FreqaiLightgbm.py",
+ "repo": "Jalgoz/trading-plan",
+ "url": "https://github.com/Jalgoz/trading-plan",
+ "commit": "7880e63105c5d29ebb7e5b670155d0aa755f5676",
+ "path": "strategies/FreqaiLightgbm.py",
+ "sha256": "0dd3a1c94622a9d43747bcfc1fadc18aedeaf624cee503cba048ad724357ec59",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

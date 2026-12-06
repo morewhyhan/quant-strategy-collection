@@ -1,0 +1,17 @@
+{
+ "name": "Maro4hMacdAdx",
+ "file": "macd_adx_4h.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kamelch_freqtrade-strategy-lab/macd_adx_4h.py",
+ "sha256": "9384b6a3937a90965114353aae03af301fd374ac8e83359ba3e4f50aea8fb10a",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

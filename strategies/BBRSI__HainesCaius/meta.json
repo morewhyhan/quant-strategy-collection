@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI",
+ "file": "bbrsi_strat.py",
+ "repo": "HainesCaius/freqtradestrat",
+ "url": "https://github.com/HainesCaius/freqtradestrat",
+ "commit": "0bad4d2aa129de9fd7526a3d2f5b6d71e991d808",
+ "path": "bbrsi_strat.py",
+ "sha256": "2e616c3dbb5dddef596b225bd500e1b78cf1242aeebb1b9f926e861831f7b04a",
+ "score": 24,
+ "grade": "B",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

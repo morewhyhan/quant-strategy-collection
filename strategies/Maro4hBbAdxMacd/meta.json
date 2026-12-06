@@ -1,0 +1,17 @@
+{
+ "name": "Maro4hBbAdxMacd",
+ "file": "bollinger_macd_adx_4h.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kamelch_freqtrade-strategy-lab/bollinger_macd_adx_4h.py",
+ "sha256": "fbef6eeedf197dd7ad49a6cb9027c4b11544d454c148f73ab9d2e372035863df",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

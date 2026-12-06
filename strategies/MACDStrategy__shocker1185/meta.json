@@ -1,0 +1,17 @@
+{
+ "name": "MACDStrategy",
+ "file": "MACDStrategy.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/MACDStrategy.py",
+ "sha256": "354b4a91525320c0ae8f6557df4f22341785e492870b9b107187444140a79f08",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

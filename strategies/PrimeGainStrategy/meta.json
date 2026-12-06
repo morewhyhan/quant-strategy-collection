@@ -1,0 +1,21 @@
+{
+ "name": "PrimeGainStrategy",
+ "file": "PrimeGainStrategy.py",
+ "repo": "kitcoun/nautilustrader-config",
+ "url": "https://github.com/kitcoun/nautilustrader-config",
+ "commit": "d56ec2ce8e043749e45a77189632bf7efa76c778",
+ "path": "strategies/PrimeGainStrategy.py",
+ "sha256": "c1ec82a3787a9f351a4b3cd5954f5fe0aee2544126c7a18fb2cba2ad742c1ca3",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "indicator",
+  "intermediary",
+  "nautilus_trader"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EverGetChandelierExit",
+ "file": "EverGetChandelierExit.py",
+ "repo": "Mandark-droid/EverGetChandelierExit",
+ "url": "https://github.com/Mandark-droid/EverGetChandelierExit",
+ "commit": "9f6a39db6065d55f50ed898cb0b8f9f5ed4db187",
+ "path": "user_data/strategies/EverGetChandelierExit.py",
+ "sha256": "0379919b2bfd0e822f543b6ead2431711bbf647b4dcb2cac054e5e50f1ee5e91",
+ "score": 57,
+ "grade": "A",
+ "params": 7,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

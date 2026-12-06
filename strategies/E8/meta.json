@@ -1,0 +1,17 @@
+{
+ "name": "E8",
+ "file": "e8.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/e8.py",
+ "sha256": "fc1c203a16edb4e72d388a7c68303e5ab4d2289da3549e5d2c83802803451d4c",
+ "score": 40,
+ "grade": "A",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

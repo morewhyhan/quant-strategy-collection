@@ -1,0 +1,17 @@
+{
+ "name": "FreqaiExampleHybridStrategy",
+ "file": "FreqaiExampleHybridStrategy.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "freqtrade/templates/FreqaiExampleHybridStrategy.py",
+ "sha256": "89af46b0f9150b87b1c3f4c08351fce51d836cf74b0c035057a05f95d3b3a301",
+ "score": 83,
+ "grade": "A",
+ "params": 4,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "HiLoHopt",
+ "file": "hilohopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "hilo-macd/hilohopt.py",
+ "sha256": "78c9f8a01db1e7fe9daddbb5d20dd40875519d66dbbb628a531c4c52d99e0bdd",
+ "score": 51,
+ "grade": "B",
+ "params": 1,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "hilohopt.json"
+ ]
+}

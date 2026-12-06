@@ -1,0 +1,19 @@
+{
+ "name": "ichiv1",
+ "file": "ichiv1.py",
+ "repo": "wisarmy/exbot",
+ "url": "https://github.com/wisarmy/exbot",
+ "commit": "75f9463b90a43aaf8ceadbacdd90634a79a55726",
+ "path": "exbot-py/strategies/ichiv1.py",
+ "sha256": "514c082d5916dd6dd711923b41def91a7d9bb5362620d413713cb4402878cfb3",
+ "score": 24,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [
+  "strategies"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

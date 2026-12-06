@@ -1,0 +1,19 @@
+{
+ "name": "MultipleRsiStrategy",
+ "file": "multiple_rsi_strategy.py",
+ "repo": "dollin/freq_trade_strategies",
+ "url": "https://github.com/dollin/freq_trade_strategies",
+ "commit": "12ca48450fa0329b4b13eff41479c5d120f6bf64",
+ "path": "strategies/multiple_rsi_strategy.py",
+ "sha256": "a5418474a435fafa9a8808f369a1d35061c51c132170e87fc5b8768dc3e6b309",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base_strategy.py"
+ ]
+}

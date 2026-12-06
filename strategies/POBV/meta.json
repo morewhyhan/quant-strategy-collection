@@ -1,0 +1,17 @@
+{
+ "name": "POBV",
+ "file": "pobv.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/pobv.py",
+ "sha256": "9414ee6a1d18d1b74c4b4e6e7dc93177a7824e3a33b03ac8e76000dab2bc45ba",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

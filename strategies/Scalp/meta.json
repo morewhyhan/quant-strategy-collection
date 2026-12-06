@@ -1,0 +1,20 @@
+{
+ "name": "Scalp",
+ "file": "Scalp.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "scalp-berlinguyinca/Scalp.py",
+ "sha256": "e7dca7c74ce5ef04cceca52f988463828242e66cc9aaefe8bcef8ea63db2720d",
+ "score": 59,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Scalp.json",
+  "Scalp.json"
+ ]
+}

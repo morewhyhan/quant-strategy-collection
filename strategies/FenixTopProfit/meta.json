@@ -1,0 +1,17 @@
+{
+ "name": "FenixTopProfit",
+ "file": "FenixTopProfit.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/Fenix/FenixTopProfit.py",
+ "sha256": "086f65a3868c7f3cd15663cdd6137f6965b1755fe22c691139ffbf29a16c1c3a",
+ "score": 44,
+ "grade": "A",
+ "params": 3,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

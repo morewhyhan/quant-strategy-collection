@@ -1,0 +1,17 @@
+{
+ "name": "RsiStrat",
+ "file": "RsiStrat.py",
+ "repo": "DutchCryptoDad/FreqtradeHyperoptGuide",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeHyperoptGuide",
+ "commit": "4eaf0a8baced6a2833d7b1e24e9356505c3959d2",
+ "path": "RsiStrat.py",
+ "sha256": "176346ebd0804c656067415ddd9b9f0a3a6479c86e55547cebaaf1df1c5ae9f3",
+ "score": 21,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

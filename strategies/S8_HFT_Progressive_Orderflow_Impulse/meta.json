@@ -1,0 +1,17 @@
+{
+ "name": "S8_HFT_Progressive_Orderflow_Impulse",
+ "file": "S8_HFT_Progressive_Orderflow_Impulse.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S8_HFT_Progressive_Orderflow_Impulse.py",
+ "sha256": "6941e5f3b1e298094bc566b8d713c7ec7f6a75c22590e818fa2fe065dc7ad8e6",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

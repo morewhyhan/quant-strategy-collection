@@ -1,0 +1,17 @@
+{
+ "name": "pmaxTest",
+ "file": "pmaxTest.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "pmaxTest.py",
+ "sha256": "22c0866f30509350927816bcecd7c74da9ed6441b08013850364c65493dace38",
+ "score": 52,
+ "grade": "B",
+ "params": 5,
+ "indicators": 9,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

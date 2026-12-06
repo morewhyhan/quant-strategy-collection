@@ -1,0 +1,17 @@
+{
+ "name": "FReinforcedStrategy",
+ "file": "FReinforcedStrategy.py",
+ "repo": "alisalavati/freq",
+ "url": "https://github.com/alisalavati/freq",
+ "commit": "3e2e02c1ad04c0615440588910bea799d5999cf4",
+ "path": "user_data/strategies/futures/FReinforcedStrategy.py",
+ "sha256": "60e60d401d00bf27db160b910a53187f944842e25f2174b2560d58fb982d1b14",
+ "score": 56,
+ "grade": "A",
+ "params": 5,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

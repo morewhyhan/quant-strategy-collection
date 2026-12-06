@@ -1,0 +1,17 @@
+{
+ "name": "Bandtastic",
+ "file": "Bandtastic.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Bandtastic.py",
+ "sha256": "a4536c793bf49fb82dbaa508b0c126c5884e0eed6749b145313374228af28704",
+ "score": 40,
+ "grade": "B",
+ "params": 16,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "SolidStrategy",
+ "file": "SolidStrategy.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "SolidStrategy.py",
+ "sha256": "757dd55a2c3d019b55efe5de38d4904d03f2c2f868a3a1344fde4d0913c234b2",
+ "score": 54,
+ "grade": "A",
+ "params": 10,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

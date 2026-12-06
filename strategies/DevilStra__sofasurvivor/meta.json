@@ -1,0 +1,17 @@
+{
+ "name": "DevilStra",
+ "file": "DevilStra.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/lookahead_bias/DevilStra.py",
+ "sha256": "22e9dc39c9f71bf57e9f613ea50052033e4c33b54438ad19ea4e131dff36d3a0",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

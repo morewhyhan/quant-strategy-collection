@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001_custom_sell",
+ "file": "Strategy001_custom_sell.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/Strategy001_custom_sell.py",
+ "sha256": "6524d16be5a210771660e6dd645bc8d411ef53385567460f8c1534f19b7e9014",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

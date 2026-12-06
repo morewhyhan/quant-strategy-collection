@@ -1,0 +1,17 @@
+{
+ "name": "WaveTrendStra",
+ "file": "WaveTrendStra.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "WaveTrendStra.py",
+ "sha256": "7167d7a967d9438407ac8fe6c949a7332839ff7a71833d0969dceb12a9b6c0ad",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

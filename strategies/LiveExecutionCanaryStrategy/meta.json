@@ -1,0 +1,19 @@
+{
+ "name": "LiveExecutionCanaryStrategy",
+ "file": "LiveExecutionCanaryStrategy.py",
+ "repo": "jojo232386/global-quant",
+ "url": "https://github.com/jojo232386/global-quant",
+ "commit": "ae3c75bbe750d2df7a56e181026ebb0814407968",
+ "path": "user_data/strategies/LiveExecutionCanaryStrategy.py",
+ "sha256": "894260741f188f11c353571d69afabbd1a19b40a1206ca33e2862d424e69d670",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "gmaq_entry_gate.py"
+ ]
+}

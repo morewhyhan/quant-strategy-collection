@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX7",
+ "file": "NostalgiaForInfinityX7.py",
+ "repo": "wangc-joker/frq_ai",
+ "url": "https://github.com/wangc-joker/frq_ai",
+ "commit": "8534b12db472a13987afb4f193708cfe272fceae",
+ "path": "user_data/strategies/NostalgiaForInfinityX7.py",
+ "sha256": "e16fab867d0408e87251b94bc5858cb96496537b537af6400bc1bb8f982cdb37",
+ "score": 40,
+ "grade": "C",
+ "params": 0,
+ "indicators": 12,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

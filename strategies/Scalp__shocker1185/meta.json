@@ -1,0 +1,17 @@
+{
+ "name": "Scalp",
+ "file": "Scalp.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/Scalp.py",
+ "sha256": "fb8ea5ad163a7bf4663d6df5ec081580e21d3e1ebea1b75d4967d318ab732a3d",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

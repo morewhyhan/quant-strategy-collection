@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "ASGDLO/Quantitative-Binance-Futures",
+ "url": "https://github.com/ASGDLO/Quantitative-Binance-Futures",
+ "commit": "7c7eb83a8d4624583be1dc2fe0de9dae0982b54e",
+ "path": "Quantopianist/freqtrade/strategy/interface.py",
+ "sha256": "c3c5033d7e9198a6cd9ec07e833ad7973c56b222f2e3af148972d567ff1056dc",
+ "score": 11,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

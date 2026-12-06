@@ -1,0 +1,17 @@
+{
+ "name": "kcx_strat_prod_plot",
+ "file": "kcx_strat_prod_plot.py",
+ "repo": "DutchCryptoDad/FreqtradePlotting",
+ "url": "https://github.com/DutchCryptoDad/FreqtradePlotting",
+ "commit": "29de14b7425c3813db6f59e1dad01413090de0a6",
+ "path": "kcx_strat_prod_plot.py",
+ "sha256": "6147cb1f703a4d679f0872bd94fb86676572f1c72e0b238a71bccbadb1251c3a",
+ "score": 28,
+ "grade": "B",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "VWAPStrategy_14",
+ "file": "VWAPStrategy_14.py",
+ "repo": "thino-dev/Freqtrade_Strategies",
+ "url": "https://github.com/thino-dev/Freqtrade_Strategies",
+ "commit": "87e28f8f32c36dd18f1264eecdbbc3cf2da478b0",
+ "path": "VWAPStrategy/VWAPStrategy_14.py",
+ "sha256": "e043400635dc6a8e74d0c922506041e5146e47f3854bdff3622f2530de7acc34",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

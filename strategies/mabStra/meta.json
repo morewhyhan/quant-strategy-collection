@@ -1,0 +1,20 @@
+{
+ "name": "mabStra",
+ "file": "mabStra.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "mabstra-azizi/mabStra.py",
+ "sha256": "1c483a549398a0244ca6d87f9736a76ed462056aca8a5ee9affd9aa65efd9393",
+ "score": 66,
+ "grade": "A",
+ "params": 10,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "mabStra.json",
+  "mabStra.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BB_RTR",
+ "file": "BB_RTR_dca.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "BB_RTR_dca.py",
+ "sha256": "fe1ff0878fc9722ab510250ab0726057a326090bf4a40ce82e8c1d2bfde291fe",
+ "score": 53,
+ "grade": "B",
+ "params": 71,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "LeahAI",
+ "file": "LeahAI.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Bederf_leah-freqtrade-strategies/LeahAI.py",
+ "sha256": "d9f347d1a77f8c9d575f62cecba061de83edab3ffd336010bb7fb22a11d00b90",
+ "score": 25,
+ "grade": "C",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [
+  "binance_research_backtest_loader"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

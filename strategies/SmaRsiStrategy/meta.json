@@ -1,0 +1,17 @@
+{
+ "name": "SmaRsiStrategy",
+ "file": "SmaRsiStrategy.py",
+ "repo": "DutchCryptoDad/FreqtradeMultibot",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeMultibot",
+ "commit": "ec143280ed2dc95115170bbc61bb5f2da5fe7272",
+ "path": "strategies/SmaRsiStrategy.py",
+ "sha256": "bf2f766994e03f1291abc18e3e6e20c19846f2b9e03f6889067db88446f6b525",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

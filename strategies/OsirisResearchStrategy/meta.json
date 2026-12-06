@@ -1,0 +1,20 @@
+{
+ "name": "OsirisResearchStrategy",
+ "file": "OsirisResearchStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisResearchStrategy.py",
+ "sha256": "bd75d7af534355e7bf1e0b3ecd0d060360b08c8498f0ccb27490429a97d10d26",
+ "score": 57,
+ "grade": "A",
+ "params": 25,
+ "indicators": 10,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisResearchStrategy.json",
+  "OsirisResearchStrategy.json"
+ ]
+}

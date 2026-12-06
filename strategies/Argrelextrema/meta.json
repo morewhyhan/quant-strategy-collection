@@ -1,0 +1,17 @@
+{
+ "name": "Argrelextrema",
+ "file": "argrelextrema.py",
+ "repo": "adevrent/freqtrade_custom_strats",
+ "url": "https://github.com/adevrent/freqtrade_custom_strats",
+ "commit": "37058c4d7da343ba59e8d0b6b6d84a95024789b0",
+ "path": "strats/argrelextrema.py",
+ "sha256": "4c4c46cca80f1660391ddf0e5e23b17d1e54339084b3d137506a0ee0c4860c03",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

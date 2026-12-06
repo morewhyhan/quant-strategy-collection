@@ -1,0 +1,17 @@
+{
+ "name": "MultiTimeframeAtrStrategy",
+ "file": "MultiTimeframeAtrStrategy.py",
+ "repo": "CattonNyan/freqtrade-vibe-strategies",
+ "url": "https://github.com/CattonNyan/freqtrade-vibe-strategies",
+ "commit": "8aefdc36d4982a290d849edf9283d849f7900d36",
+ "path": "strategies/MultiTimeframeAtrStrategy.py",
+ "sha256": "d096476cd1703a119f6b9739a5a52f5d9ac3b6afe832bd8bc12dcc07ee2b7cbf",
+ "score": 38,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

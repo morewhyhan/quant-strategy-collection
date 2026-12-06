@@ -1,0 +1,17 @@
+{
+ "name": "NoLost",
+ "file": "NoLost.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "NoLost.py",
+ "sha256": "416b181f23fa20448a3d399ed7d0303766ff7e87e34ca20440326c72d924f04d",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

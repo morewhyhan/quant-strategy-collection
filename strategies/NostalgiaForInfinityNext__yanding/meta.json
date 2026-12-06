@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityV8.py",
+ "repo": "yanding/harmonic-divergence-strategy",
+ "url": "https://github.com/yanding/harmonic-divergence-strategy",
+ "commit": "18ab19d650163c30a612b1036e8921e6957fcb4b",
+ "path": "user_data/strategies/NostalgiaForInfinityV8.py",
+ "sha256": "67aaf8ce7a8e23f4035e718a1814b159defcd07e3d64f2f0b41f54e10e70a221",
+ "score": 43,
+ "grade": "B",
+ "params": 886,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

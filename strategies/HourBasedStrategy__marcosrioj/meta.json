@@ -1,0 +1,17 @@
+{
+ "name": "HourBasedStrategy",
+ "file": "HourBasedStrategy.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-strategies/HourBasedStrategy.py",
+ "sha256": "202be67db3212aac44caab0555c4886ddd5b70c1afa02db63de0a06731ddaaa5",
+ "score": 22,
+ "grade": "B",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

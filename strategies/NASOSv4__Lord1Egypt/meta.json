@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv4",
+ "file": "NASOSv4.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/Tsapu_T41-ML-brocolli/NASOSv4.py",
+ "sha256": "0ca55146ed61a59ce7b6556e32df2704294716c2aa0bafa50cf9a7d953c944e4",
+ "score": 36,
+ "grade": "B",
+ "params": 17,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

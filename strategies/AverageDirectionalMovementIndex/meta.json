@@ -1,0 +1,19 @@
+{
+ "name": "AverageDirectionalMovementIndex",
+ "file": "average_directional_movement_index.py",
+ "repo": "dollin/freq_trade_strategies",
+ "url": "https://github.com/dollin/freq_trade_strategies",
+ "commit": "12ca48450fa0329b4b13eff41479c5d120f6bf64",
+ "path": "strategies/average_directional_movement_index.py",
+ "sha256": "f0e626d54d75720d1d976b622332910cd96469fbe91ff83fead082af05e8896f",
+ "score": 21,
+ "grade": "B",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base_strategy.py"
+ ]
+}

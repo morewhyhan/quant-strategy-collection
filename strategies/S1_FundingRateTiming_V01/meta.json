@@ -1,0 +1,17 @@
+{
+ "name": "S1_FundingRateTiming_V01",
+ "file": "S1_FundingRateTiming_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/S1_FundingRateTiming_V01.py",
+ "sha256": "a756c811d72cfd0d05a9030458be867a7fd89e8dd34142e7073da54f58588148",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

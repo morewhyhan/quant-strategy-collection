@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinity1207",
+ "file": "nost1207.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/nost1207.py",
+ "sha256": "24e816f82a1f043b18918889e86df114300a5f9b6dcef468a105a09fad06f08a",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

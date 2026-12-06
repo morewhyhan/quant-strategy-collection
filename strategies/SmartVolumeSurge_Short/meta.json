@@ -1,0 +1,17 @@
+{
+ "name": "SmartVolumeSurge_Short",
+ "file": "SmartVolumeSurge_Short.py",
+ "repo": "896779967/Hands-Deep-Freq",
+ "url": "https://github.com/896779967/Hands-Deep-Freq",
+ "commit": "97b9aa3d01fd96ab95da9d4c09cc0a5b5608a71b",
+ "path": "strategies/SmartVolumeSurge_Short.py",
+ "sha256": "3403e55e55c12a4500663bfbb1bbdd4fb8681b4ed3cba3de11b7f670c7a8e323",
+ "score": 42,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

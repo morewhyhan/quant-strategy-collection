@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001_custom_exit",
+ "file": "Strategy001_custom_exit.py",
+ "repo": "DerSalvador/freqtrade-k8s-helm-chart",
+ "url": "https://github.com/DerSalvador/freqtrade-k8s-helm-chart",
+ "commit": "caed8f40fbf9f2583ced4e253be32b358d1e4e81",
+ "path": "strategies/Strategy001_custom_exit.py",
+ "sha256": "8732c03e807c6d62e83ab3b57c18962ddbf9caafd8bfac9fb0eba3964e409ada",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

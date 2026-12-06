@@ -1,0 +1,17 @@
+{
+ "name": "volume1m",
+ "file": "volume1m.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "volume1m.py",
+ "sha256": "4f1817e62c6b231aa3325e8e6d5e8fb1c69f47bc47044a5d6a353d0ced54c7b7",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

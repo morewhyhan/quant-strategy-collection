@@ -1,0 +1,17 @@
+{
+ "name": "keltnerhopt",
+ "file": "keltnerhopt.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/keltnerhopt.py",
+ "sha256": "9b2cb7d5e6a3cf978a30321230b907f59b4d7953bbbbd1d8f24be2f81d878f23",
+ "score": 31,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

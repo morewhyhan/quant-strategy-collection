@@ -1,0 +1,17 @@
+{
+ "name": "TKcros",
+ "file": "tkcross.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/tkcross.py",
+ "sha256": "a28e1cdfe2a286b637a90e9f7ac2023b861ab6b9c8f0acbf1d5f7be0567d6e9a",
+ "score": 37,
+ "grade": "B",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Solipsis5",
+ "file": "Solipsis5.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/Solipsis5.py",
+ "sha256": "620d533d7976be02d5b19b38c70ccb1da9c092ddbbad9d0ed87ee8247dc4e412",
+ "score": 32,
+ "grade": "C",
+ "params": 25,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "custom_indicators"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

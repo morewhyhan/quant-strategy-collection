@@ -1,0 +1,17 @@
+{
+ "name": "CustomStoplossWithPSAR",
+ "file": "custom_stoploss_with_psar.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/custom_stoploss_with_psar.py",
+ "sha256": "b36b8c6862592b1dab923a7fd4923480036502414adb3810150ef2d57c7ca1ba",
+ "score": 27,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

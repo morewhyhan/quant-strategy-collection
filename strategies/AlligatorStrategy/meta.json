@@ -1,0 +1,17 @@
+{
+ "name": "AlligatorStrategy",
+ "file": "AlligatorStrategy.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "AlligatorStrategy.py",
+ "sha256": "f8dd6abec007914957b0f39f9f0f0b79b5f0d7059f5201a93b01306a91424592",
+ "score": 24,
+ "grade": "B",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

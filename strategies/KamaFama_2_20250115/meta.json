@@ -1,0 +1,17 @@
+{
+ "name": "KamaFama_2_20250115",
+ "file": "KamaFama_2_20250115.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/KamaFama/KamaFama_2_20250115.py",
+ "sha256": "e02d04b4dc40da5335e562ac01617632db2230c7e2d47fa77eb75fc15046fd43",
+ "score": 39,
+ "grade": "A",
+ "params": 1,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

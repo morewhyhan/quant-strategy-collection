@@ -1,0 +1,17 @@
+{
+ "name": "TrendFollowingStrategy",
+ "file": "TrendFollowingStrategy_4 (copy).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TrendFollowingStrategy_4 (copy).py",
+ "sha256": "75469b35cf3b76a0c5673476f3c86a04b4adcb92027e48b85285f103a0c816bc",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

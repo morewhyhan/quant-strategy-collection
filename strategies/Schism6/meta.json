@@ -1,0 +1,20 @@
+{
+ "name": "Schism6",
+ "file": "Schism-v1.6.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Schism-v1.6.py",
+ "sha256": "81e545115b8ef014a443fb46477408d0509fa9e22231f3d68dd2b38dd655febc",
+ "score": 11,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "cachetools"
+ ],
+ "copies_in_other_repos": 7,
+ "siblings": []
+}

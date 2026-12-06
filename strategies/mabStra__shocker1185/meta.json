@@ -1,0 +1,17 @@
+{
+ "name": "mabStra",
+ "file": "mabStra.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/mabStra.py",
+ "sha256": "34b51f92c4ee6bd21f74247f3ef008bac42f67fe44b1f2af51877b7a0f9c6d63",
+ "score": 27,
+ "grade": "B",
+ "params": 10,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

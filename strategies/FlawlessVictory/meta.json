@@ -1,0 +1,17 @@
+{
+ "name": "FlawlessVictory",
+ "file": "flawless_victory_v1.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "flawless_victory_v1.py",
+ "sha256": "1dcbf5bf14b61b3b0edc2eda611fa6c4008a352be14d4d24d77f376651aeb142",
+ "score": 19,
+ "grade": "B",
+ "params": 1,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

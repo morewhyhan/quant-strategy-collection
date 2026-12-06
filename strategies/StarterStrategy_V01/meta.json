@@ -1,0 +1,17 @@
+{
+ "name": "StarterStrategy_V01",
+ "file": "StarterStrategy_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/StarterStrategy_V01.py",
+ "sha256": "cf1f34f5ee9f1ed65038e7f2387fb96909d7be558d4a8b1d33ccb5df29541378",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

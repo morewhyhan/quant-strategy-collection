@@ -1,0 +1,17 @@
+{
+ "name": "LuxOSC",
+ "file": "LuxOSC.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "LuxOSC.py",
+ "sha256": "4eb4f180d5a086b67fea053de007f8b462a0a6d3dc46f4f76d891a88869851b6",
+ "score": 43,
+ "grade": "B",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

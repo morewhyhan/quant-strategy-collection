@@ -1,0 +1,17 @@
+{
+ "name": "SMAOG",
+ "file": "SMAOG.py",
+ "repo": "Chae0220/txt_file2",
+ "url": "https://github.com/Chae0220/txt_file2",
+ "commit": "c310e8b40032ca5a6ca70be7b224744c479eed97",
+ "path": "SMAOG.py",
+ "sha256": "00ec54e21a665af61aea436cc1bb521f5ee11c1f7bc9370b94f4ac7029276ab2",
+ "score": 33,
+ "grade": "B",
+ "params": 9,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

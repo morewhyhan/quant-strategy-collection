@@ -1,0 +1,17 @@
+{
+ "name": "MoniGoManiBTCHyperStrategy",
+ "file": "manybtc.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/manybtc.py",
+ "sha256": "30132472d25b82787929822bc9b65d09683650f41609950842f93db28d5785c9",
+ "score": 43,
+ "grade": "B",
+ "params": 70,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

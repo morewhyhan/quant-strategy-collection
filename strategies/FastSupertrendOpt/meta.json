@@ -1,0 +1,17 @@
+{
+ "name": "FastSupertrendOpt",
+ "file": "FastSupertrendOpt.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "FastSupertrendOpt.py",
+ "sha256": "9ffd3a2a9db57dc009ef4f2d41fd063ca603588f0c7e82d119dc493fcdb1985a",
+ "score": 33,
+ "grade": "B",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

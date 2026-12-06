@@ -1,0 +1,39 @@
+{
+  "strategy_name": "OsirisFlowDT",
+  "params": {
+    "roi": {
+      "0": 0.03,
+      "12": 0.018,
+      "24": 0.01
+    },
+    "stoploss": {
+      "stoploss": -0.012
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.005,
+      "trailing_stop_positive_offset": 0.015,
+      "trailing_only_offset_is_reached": true
+    },
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "buy_dz_min": 2.0,
+      "buy_rsi_max": 19,
+      "confirm_min": 2,
+      "sell_dz_min": 3.0,
+      "sell_rsi_min": 85,
+      "use_absorption": true,
+      "use_bb_touch": true,
+      "use_trend_filter": false
+    },
+    "sell": {
+      "exit_dz_reversal": 0.4,
+      "exit_rsi_long": 49,
+      "exit_rsi_short": 40
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-28 01:07:15.615829+00:00"
+}

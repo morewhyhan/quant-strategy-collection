@@ -1,0 +1,17 @@
+{
+ "name": "Lainv35opt",
+ "file": "lainvh.py",
+ "repo": "xlciela/lain",
+ "url": "https://github.com/xlciela/lain",
+ "commit": "b8bd12f678bb3232899c9bb978b78f99ccd996c5",
+ "path": "lainvh.py",
+ "sha256": "38ec2793f28ab58053841f315774d34ed0e71e005a170d9ad47eba6de01e1878",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

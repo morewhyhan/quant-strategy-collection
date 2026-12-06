@@ -1,0 +1,17 @@
+{
+ "name": "macd_recovery",
+ "file": "macd_recovery.py",
+ "repo": "TreborNamor/freqtrade_strategies",
+ "url": "https://github.com/TreborNamor/freqtrade_strategies",
+ "commit": "e37dfa5147823eecb338d7337ce21f665f69cb76",
+ "path": "strategies/macd_recovery.py",
+ "sha256": "c8176506b45057065943d86ea1a0410c10143b121e56bc45a3342f8c7f574ce8",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI",
+ "file": "bbrsi.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "bbrsi.py",
+ "sha256": "9bb41c19610a3ab5d2c69c8fd62acd35622fa86cf6f1972e7d90f549406f73e9",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

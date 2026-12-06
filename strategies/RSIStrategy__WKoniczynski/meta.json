@@ -1,0 +1,17 @@
+{
+ "name": "RSIStrategy",
+ "file": "rsi_strategy.py",
+ "repo": "WKoniczynski/freqtrade_bot",
+ "url": "https://github.com/WKoniczynski/freqtrade_bot",
+ "commit": "9741a5c7ea4195be4bf2bc959d26a09fd18fc06a",
+ "path": "user_data/strategies/rsi_strategy.py",
+ "sha256": "4b04030115d7cf6371c50077af6b6e6f85f205d29eaec058f054d565f486590d",
+ "score": 28,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

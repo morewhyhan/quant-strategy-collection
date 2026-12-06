@@ -1,0 +1,19 @@
+{
+ "name": "NewRsiap",
+ "file": "NewRsi.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "NewRsi.py",
+ "sha256": "ab72f8606235e27f996392a86f85f3dba6d290ae3781413b45a0813b64aeb55f",
+ "score": 7,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

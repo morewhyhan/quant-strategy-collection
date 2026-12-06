@@ -1,0 +1,20 @@
+{
+ "name": "EmaCross",
+ "file": "EmaCross.py",
+ "repo": "Chshjohnnyhappy119/btc-strategy-lab",
+ "url": "https://github.com/Chshjohnnyhappy119/btc-strategy-lab",
+ "commit": "b68a5518b4a3eba2fde1733160d7d7de356023b5",
+ "path": "user_data/strategies/EmaCross.py",
+ "sha256": "387cf39f58d266bb63d06865a0784bc2e08676edf54f4610c7d7709bb2a95f24",
+ "score": 35,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "EmaCross.json",
+  "EmaCross.json"
+ ]
+}

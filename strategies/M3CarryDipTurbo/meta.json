@@ -1,0 +1,17 @@
+{
+ "name": "M3CarryDipTurbo",
+ "file": "M3CarryDipTurbo.py",
+ "repo": "t734070824/m3_freqtrade_deepseek_crypto_top",
+ "url": "https://github.com/t734070824/m3_freqtrade_deepseek_crypto_top",
+ "commit": "0c00da515496df0e4ac7a6ac494e8eb146ac0502",
+ "path": "freqtrade/user_data/strategies/M3CarryDipTurbo.py",
+ "sha256": "544e6928fae4544ea900d5270bbbf4a8bbed43eac3a626538bf47958e8699fd5",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

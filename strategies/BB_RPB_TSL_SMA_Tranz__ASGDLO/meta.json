@@ -1,0 +1,21 @@
+{
+ "name": "BB_RPB_TSL_SMA_Tranz",
+ "file": "BB_RPB_TSL_SMA_Tranz_1_5_2_MAIN (9).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "BB_RPB_TSL_SMA_Tranz_1_5_2_MAIN (9).py",
+ "sha256": "8f3f54683b9c67c496244b1cf13e5cbca04d2f2e99641631821c3ea7d655bede",
+ "score": 35,
+ "grade": "C",
+ "params": 547,
+ "indicators": 16,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta",
+  "rapidjson",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI",
+ "file": "bbrsi.py",
+ "repo": "michealt17/run-freqtrade-docker",
+ "url": "https://github.com/michealt17/run-freqtrade-docker",
+ "commit": "322101097066a0f0461dc774ec943a10c64bfbab",
+ "path": "strategies/bbrsi.py",
+ "sha256": "48453edd50d1679b3676640f96a4bfbfbc268e98d6cd17898c3bc3108ba141dc",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

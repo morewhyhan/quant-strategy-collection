@@ -1,0 +1,17 @@
+{
+ "name": "ONUR",
+ "file": "onur_bbrsi.py",
+ "repo": "fukit0/trade-bot-freqtrade",
+ "url": "https://github.com/fukit0/trade-bot-freqtrade",
+ "commit": "0e3350b30c151ae3f24a1dcea2bacf13dd229122",
+ "path": "user_data/strategies/onur_bbrsi.py",
+ "sha256": "c98c30e3b04ce9931961626a8ab8fa10d31e122b470a4644a3d951da1cc8dcd8",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

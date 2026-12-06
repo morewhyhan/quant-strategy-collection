@@ -1,0 +1,17 @@
+{
+ "name": "SupertrendStrategy",
+ "file": "SupertrendStrategy.py",
+ "repo": "darkvolg/Trading",
+ "url": "https://github.com/darkvolg/Trading",
+ "commit": "88756b47c35381bc3e58bd8cb0adb97ff96fe773",
+ "path": "FreqtradeBot/user_data/strategies/SupertrendStrategy.py",
+ "sha256": "7391ee13fb3898c914e8c2cd0e848e9bc8e98e5ce308756f98c513c6da4a9b68",
+ "score": 59,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

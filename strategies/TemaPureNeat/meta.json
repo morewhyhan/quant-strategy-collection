@@ -1,0 +1,17 @@
+{
+ "name": "TemaPureNeat",
+ "file": "TemaPureNeat.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "TemaPureNeat.py",
+ "sha256": "c76e6d10166b7c7002c01daae3b842602d8c5302aee287fb0dbbc0c25f62eb04",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

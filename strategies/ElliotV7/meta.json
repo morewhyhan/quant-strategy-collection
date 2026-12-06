@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV7",
+ "file": "ElliotV7.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ElliotV7.py",
+ "sha256": "d4ab1bd6c0aef21dc4a9f47e2340083fe838615e433721bf0a2eb02bca7fd3db",
+ "score": 42,
+ "grade": "B",
+ "params": 8,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 4,
+ "siblings": []
+}

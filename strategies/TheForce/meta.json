@@ -1,0 +1,17 @@
+{
+ "name": "TheForce",
+ "file": "TheForce.py",
+ "repo": "iM0hamed/freqtrade-strategies-crypto-trading-bot",
+ "url": "https://github.com/iM0hamed/freqtrade-strategies-crypto-trading-bot",
+ "commit": "daf28b16522fb23ac38bc0346f1cfbca56c124b9",
+ "path": "TheForce/strategies/TheForce.py",
+ "sha256": "ffba3c09d6db426ad84347cb60645b56905e8321be8925df3b3c6fda91a4a01c",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

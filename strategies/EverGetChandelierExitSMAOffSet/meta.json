@@ -1,0 +1,17 @@
+{
+ "name": "EverGetChandelierExitSMAOffSet",
+ "file": "EverGetChandelierExitSMAOffSet.py",
+ "repo": "Mandark-droid/EverGetChandelierExit",
+ "url": "https://github.com/Mandark-droid/EverGetChandelierExit",
+ "commit": "9f6a39db6065d55f50ed898cb0b8f9f5ed4db187",
+ "path": "user_data/strategies/EverGetChandelierExitSMAOffSet.py",
+ "sha256": "96faf329093a3d9541a31bb37c2955109fa638949a84106737d84fcb8408450d",
+ "score": 57,
+ "grade": "A",
+ "params": 7,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

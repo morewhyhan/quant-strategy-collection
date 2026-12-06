@@ -1,0 +1,17 @@
+{
+ "name": "Donchian_Opt_MY",
+ "file": "Donchian.py",
+ "repo": "lovehedy24/TRADING",
+ "url": "https://github.com/lovehedy24/TRADING",
+ "commit": "2503a7769bc53accde12635e325c6fe0e72e5569",
+ "path": "Donchian.py",
+ "sha256": "323e06a2baf4945cb61eb3b36c9fb51ddd031ec74c733fb67f53101b8f6b072b",
+ "score": 25,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EnhancedIndicatorStrategy",
+ "file": "EnhancedIndicatorStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ynstf_Good-Freqtrade-Strategies/EnhancedIndicatorStrategy.py",
+ "sha256": "f7e47ac8a2b213ebde127b089f5200d2a2a6dfd786e6e1e8b837ff20c8b9302f",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

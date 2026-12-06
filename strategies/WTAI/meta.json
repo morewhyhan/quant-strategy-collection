@@ -1,0 +1,17 @@
+{
+ "name": "WTAI",
+ "file": "WTAI.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "WTAI.py",
+ "sha256": "6d04438de623af13615b5e349debb6d46468eb197cf98ee159d5d4f4b916025c",
+ "score": 47,
+ "grade": "A",
+ "params": 9,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

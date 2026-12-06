@@ -1,0 +1,17 @@
+{
+ "name": "Baseline4h",
+ "file": "Baseline4h.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/aplicy-com_guarded-trader/Baseline4h.py",
+ "sha256": "931618a132a1e1f607ea665b2c388ec06f3f327adf77fd0d98fdf48f30b6b042",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

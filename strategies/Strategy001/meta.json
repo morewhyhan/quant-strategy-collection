@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001",
+ "file": "Strategy001.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/Strategy001.py",
+ "sha256": "ee9d765c2eaa168cf5422f9ba3999f4fa7413ccede24fc73afe16215841fffdb",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 4,
+ "siblings": []
+}

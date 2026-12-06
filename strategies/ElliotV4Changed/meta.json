@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV4Changed",
+ "file": "ElliotV4Changed.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/ElliotV4Changed.py",
+ "sha256": "84807d713b794d9b0d3924a784fbfe0f16f9257e0b8d8e5a51fe47f75c45b139",
+ "score": 43,
+ "grade": "B",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

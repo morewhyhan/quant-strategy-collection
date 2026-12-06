@@ -1,0 +1,17 @@
+{
+ "name": "MACDCrossoverWithTrend",
+ "file": "MACDCrossoverWithTrend.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "MACDCrossoverWithTrend.py",
+ "sha256": "ef1e56324f66bb9c2cdfc09ec07dbd2265e8d9ff2375b79afa21375637fb5ffb",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

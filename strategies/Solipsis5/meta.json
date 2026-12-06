@@ -1,0 +1,20 @@
+{
+ "name": "Solipsis5",
+ "file": "Solipsis_v5.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/Solipsis_v5.py",
+ "sha256": "3649b9af951d4f1268e56d10b94a6ff698287a79cdc7740bb5fa6bb723dcc79a",
+ "score": 50,
+ "grade": "B",
+ "params": 25,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "custom_indicators.py",
+  "Solipsis_v5.json"
+ ]
+}

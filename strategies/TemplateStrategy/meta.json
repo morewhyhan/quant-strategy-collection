@@ -1,0 +1,17 @@
+{
+ "name": "TemplateStrategy",
+ "file": "strategy_template.py",
+ "repo": "sc0Vu/freqlint",
+ "url": "https://github.com/sc0Vu/freqlint",
+ "commit": "f69c4742a83f46b0967925e55bfbe1f44b6db89f",
+ "path": "skills/freqlint/assets/strategy_template.py",
+ "sha256": "0b2a5c04417b2925ba90169c7e3092bcf94f813596cfb28077c39e63cb6797f1",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

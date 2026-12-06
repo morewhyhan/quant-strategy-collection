@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext_ChangeToTower_V2",
+ "file": "NostalgiaForInfinityNext_ChangeToTower_V2.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NostalgiaForInfinityNext_ChangeToTower_V2.py",
+ "sha256": "ebc24ca7d983b8b227fb4fe1ed1e7ce66a8d0be58db93cc451c00e679c10a289",
+ "score": 35,
+ "grade": "C",
+ "params": 1066,
+ "indicators": 13,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

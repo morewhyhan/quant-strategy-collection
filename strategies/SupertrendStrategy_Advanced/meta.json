@@ -1,0 +1,17 @@
+{
+ "name": "SupertrendStrategy_Advanced",
+ "file": "SupertrendStrategy_Advanced.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/SupertrendStrategy_Advanced.py",
+ "sha256": "d9fd3d24cf594832c1efb116487844c4f8c7375d3e7383fc6d7cd77f806ba412",
+ "score": 100,
+ "grade": "A",
+ "params": 9,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

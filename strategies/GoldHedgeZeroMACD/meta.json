@@ -1,0 +1,17 @@
+{
+ "name": "GoldHedgeZeroMACD",
+ "file": "GoldHedgeZeroMACD.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ingpawat_freqtrade-strategy-with-backtest/GoldHedgeZeroMACD.py",
+ "sha256": "ba7de9def3824e7a9fa4a6a7c1e86fd3da8dd7de146c1592cad679e5261a688e",
+ "score": 25,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

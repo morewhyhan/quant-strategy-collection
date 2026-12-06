@@ -1,0 +1,17 @@
+{
+ "name": "binance",
+ "file": "binance.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/e0v1e/binance.py",
+ "sha256": "6a509820785852e65b077ef42b8b2f31389ca60d1fb5736b152ab878a2a90277",
+ "score": 54,
+ "grade": "A",
+ "params": 14,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

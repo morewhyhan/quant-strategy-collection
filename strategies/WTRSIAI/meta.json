@@ -1,0 +1,17 @@
+{
+ "name": "WTRSIAI",
+ "file": "WTRSIAI.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "WTRSIAI.py",
+ "sha256": "071d8b0b26eb640f42eefe142e561adf5c0357eeb483423fb804c7117d3a7e45",
+ "score": 47,
+ "grade": "A",
+ "params": 9,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "MoniGoManiHyperStrategyTest",
+ "file": "manytest.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/manytest.py",
+ "sha256": "4fd4d388c63757ad7d3819b6ffde9f0ecc941443f550495e8d09134ba52301c9",
+ "score": 43,
+ "grade": "B",
+ "params": 70,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

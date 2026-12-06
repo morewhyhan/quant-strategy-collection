@@ -1,0 +1,17 @@
+{
+ "name": "Apollo11",
+ "file": "Apollo11_TB_MOD_TranZ.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "Apollo11_TB_MOD_TranZ.py",
+ "sha256": "e00bc8e789b029851e7c94a46a9a6789ffe2b889f53b4b7a7a93a7a20bb1df10",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

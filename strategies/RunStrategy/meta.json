@@ -1,0 +1,17 @@
+{
+ "name": "RunStrategy",
+ "file": "RunStrategy.py",
+ "repo": "tylerthebuildor/freqtrade-now",
+ "url": "https://github.com/tylerthebuildor/freqtrade-now",
+ "commit": "74723d4197fcca6a63dc7e2e54a690ad4082ca68",
+ "path": "config/RunStrategy.py",
+ "sha256": "d86027e9f8dd406771c4163b366c77ee09d5ff0fcb7c4f20a81e58aef0283b3c",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

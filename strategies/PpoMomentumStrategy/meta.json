@@ -1,0 +1,17 @@
+{
+ "name": "PpoMomentumStrategy",
+ "file": "PpoMomentumStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/PpoMomentumStrategy.py",
+ "sha256": "f55eb88eea1a4852aa21aff1d9e3daca9a34b542aca388480ada7a3271da5728",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

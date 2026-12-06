@@ -1,0 +1,17 @@
+{
+ "name": "DoesNothingStrategy",
+ "file": "DoesNothingStrategy.py",
+ "repo": "cadilhe/freqtrade_2020_tcc",
+ "url": "https://github.com/cadilhe/freqtrade_2020_tcc",
+ "commit": "310d045ec6650d6989f38f2d7149489463babf34",
+ "path": "user_data/strategies/berlinguyinca/DoesNothingStrategy.py",
+ "sha256": "11e1880743137969221ec7b551788f497a082056c34708c7a051773a23912c42",
+ "score": 42,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "ADXMomentum",
+ "file": "ADXMomentum.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "adxmomentum-berlinguyinca/ADXMomentum.py",
+ "sha256": "ea93994bbfa376d9dd939f0ee496297300f5b83d807413c703c5e06c9a08f8fb",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "ma8",
+ "file": "ma8.py",
+ "repo": "ckelsel/freqtrade_result",
+ "url": "https://github.com/ckelsel/freqtrade_result",
+ "commit": "702af048775c9805e2b60d50833cee9b0921b4ca",
+ "path": "strategies/ma8.py",
+ "sha256": "0f9962877043c061172116b4c2a31b7e54c4bda12da36e69a93d5ff558ee7e50",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

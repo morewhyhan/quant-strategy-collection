@@ -1,0 +1,20 @@
+{
+ "name": "TD",
+ "file": "TD.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TD.py",
+ "sha256": "44f36fe7f8ffc4937f7e4f7a1596570315cefa7c358841e9e59190fe28b6cf60",
+ "score": 33,
+ "grade": "A",
+ "params": 6,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "TD.json",
+  "TD.json"
+ ]
+}

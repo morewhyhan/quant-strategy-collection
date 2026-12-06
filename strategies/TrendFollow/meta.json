@@ -1,0 +1,17 @@
+{
+ "name": "TrendFollow",
+ "file": "trendfollow.py",
+ "repo": "adevrent/freqtrade_custom_strats",
+ "url": "https://github.com/adevrent/freqtrade_custom_strats",
+ "commit": "37058c4d7da343ba59e8d0b6b6d84a95024789b0",
+ "path": "strats/trendfollow.py",
+ "sha256": "0a552d5b7a58a3be52fb5c1dc501e2f688bf9053021218b950e291ee61618ac8",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

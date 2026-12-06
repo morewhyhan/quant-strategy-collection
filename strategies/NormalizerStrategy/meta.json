@@ -1,0 +1,17 @@
+{
+ "name": "NormalizerStrategy",
+ "file": "normalizer.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/normalizer.py",
+ "sha256": "26caa899d1d395bd3cfa60c032e3ea77360ecbfad2f23e7c948d4d45f22d32f4",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

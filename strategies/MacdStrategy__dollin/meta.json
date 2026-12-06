@@ -1,0 +1,19 @@
+{
+ "name": "MacdStrategy",
+ "file": "macd_strategy.py",
+ "repo": "dollin/freq_trade_strategies",
+ "url": "https://github.com/dollin/freq_trade_strategies",
+ "commit": "12ca48450fa0329b4b13eff41479c5d120f6bf64",
+ "path": "strategies/macd_strategy.py",
+ "sha256": "ad318cbcc8e39a1da3538910d51871a010a35c12ecd01b28762d4d9036055a6b",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base_strategy.py"
+ ]
+}

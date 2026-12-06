@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucHyperV0",
+ "file": "CombinedBinHAndClucHyperV0.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/CombinedBinHAndClucHyperV0.py",
+ "sha256": "1f9bfbc3e5ead0693dc39113707711284f79561b7df5a03de00011c76bb9a4f3",
+ "score": 43,
+ "grade": "B",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

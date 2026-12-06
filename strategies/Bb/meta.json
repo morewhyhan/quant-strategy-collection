@@ -1,0 +1,17 @@
+{
+ "name": "Bb",
+ "file": "Bb.py",
+ "repo": "the-smooth-operator/freqtrade-strategies",
+ "url": "https://github.com/the-smooth-operator/freqtrade-strategies",
+ "commit": "b0645dffd859be18cf266bce916dc65425f704ef",
+ "path": "Bb.py",
+ "sha256": "45b7990547f6394406800552a102df9f2fa8aac91dc66014bce04cf36a0d6b85",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

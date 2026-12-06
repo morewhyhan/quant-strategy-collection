@@ -1,0 +1,17 @@
+{
+ "name": "ADXMomentumHO",
+ "file": "ADXMomentumHO.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/ADXMomentumHO.py",
+ "sha256": "5cec9fa006be00ce782e8a0d452a1a3933aea5549145890b7dcfc06c9f15d498",
+ "score": 29,
+ "grade": "B",
+ "params": 6,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

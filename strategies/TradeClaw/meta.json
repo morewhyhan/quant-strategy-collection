@@ -1,0 +1,17 @@
+{
+ "name": "TradeClaw",
+ "file": "TradeClaw.py",
+ "repo": "imsatoshi/TradeClaw",
+ "url": "https://github.com/imsatoshi/TradeClaw",
+ "commit": "edffe98280b2e7ff7b2c510aed36062dbc399f8a",
+ "path": "freqtrade/strategies/TradeClaw.py",
+ "sha256": "c1aeadc5e2e4f2575498c816610bf98b8bc9f6386ec4ebf50b0d412d5cb4c435",
+ "score": 42,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

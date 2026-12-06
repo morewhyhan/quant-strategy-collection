@@ -1,0 +1,20 @@
+{
+ "name": "FileLoadingStrategy",
+ "file": "file_loading_strategy.py",
+ "repo": "keithorange/FreqTradeCustomOrders",
+ "url": "https://github.com/keithorange/FreqTradeCustomOrders",
+ "commit": "272d50e7d4c0eb7933caf035172c91ce54cb31d0",
+ "path": "file_loading_strategy.py",
+ "sha256": "b82c04d990c4c0e70dd82db438c12883047a4e1168111f907c5843452ce96bad",
+ "score": 24,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "custom_order_form_handler.py",
+  "entry_conditions.py"
+ ]
+}

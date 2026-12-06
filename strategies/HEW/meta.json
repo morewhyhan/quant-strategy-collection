@@ -1,0 +1,17 @@
+{
+ "name": "HEW",
+ "file": "HEW.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "HEW.py",
+ "sha256": "ca4d0da9144830f19ff419dddd53f873c1d5185faeb4ae2394c58c908c466e7a",
+ "score": 44,
+ "grade": "A",
+ "params": 25,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

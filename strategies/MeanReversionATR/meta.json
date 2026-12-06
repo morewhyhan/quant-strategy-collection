@@ -1,0 +1,17 @@
+{
+ "name": "MeanReversionATR",
+ "file": "MeanReversionATR.py",
+ "repo": "vhphan/freqtrade_user_data",
+ "url": "https://github.com/vhphan/freqtrade_user_data",
+ "commit": "c4f7b58f877bda2596adcddc7ceead185740b21c",
+ "path": "strategies/MeanReversionATR.py",
+ "sha256": "20d4dceeec2a8b7f682f40cccaed90d83134d9d1c244f0aaa46d504af57c23ba",
+ "score": 36,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

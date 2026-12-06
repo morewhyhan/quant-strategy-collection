@@ -1,0 +1,17 @@
+{
+ "name": "HeikinAshiStrategySMA",
+ "file": "HeikinAshiStrategySMA.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/HeikinAshiStrategySMA.py",
+ "sha256": "0b604610f9b15f4909e0dbe3cc9e27b3685a681b09c3e8a647d6363aaeb3af1c",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix5m",
+ "file": "TrailingBuy_ClucHAnix_5m_E0V1E_by_TraNz.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "TrailingBuy_ClucHAnix_5m_E0V1E_by_TraNz.py",
+ "sha256": "239acdbe96ae602f86058ad212ef97bd08cd371b0b819cf6ef207f649b9e6914",
+ "score": 32,
+ "grade": "C",
+ "params": 12,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

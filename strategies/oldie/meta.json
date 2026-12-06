@@ -1,0 +1,17 @@
+{
+ "name": "oldie",
+ "file": "sniper_v1.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/sniper_v1.py",
+ "sha256": "8c294a226e20148c370c3bf8027a4a961864e9c0c31aa2c72bd9b6c4934aa85a",
+ "score": 46,
+ "grade": "B",
+ "params": 32,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Macd",
+ "file": "Macd.py",
+ "repo": "the-smooth-operator/freqtrade-strategies",
+ "url": "https://github.com/the-smooth-operator/freqtrade-strategies",
+ "commit": "b0645dffd859be18cf266bce916dc65425f704ef",
+ "path": "Macd.py",
+ "sha256": "ef9425a0361bf968fcf609ec88c99aba673452792d2f8ba4f76c3843466c13d8",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

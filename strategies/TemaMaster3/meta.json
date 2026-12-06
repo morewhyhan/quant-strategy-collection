@@ -1,0 +1,17 @@
+{
+ "name": "TemaMaster3",
+ "file": "TemaMaster3.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "TemaMaster3.py",
+ "sha256": "1381bf162ddf6528df085ac697af8fe48034c173ad7a9a9a0bf10ed31989dc99",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

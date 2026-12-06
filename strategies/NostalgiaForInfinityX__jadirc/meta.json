@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX",
+ "file": "NostalgiaForInfinityX.py",
+ "repo": "jadirc/Freqtrade-NFI-Updater",
+ "url": "https://github.com/jadirc/Freqtrade-NFI-Updater",
+ "commit": "c94ee29562772e37c14991e94d6e18f3257bf8bd",
+ "path": "user_data/strategies/NostalgiaForInfinityX.py",
+ "sha256": "26066fcd1e2b0abf83befba74cef5ab42bfd0d791da724df5228e74608d8fa75",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

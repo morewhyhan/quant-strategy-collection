@@ -1,0 +1,17 @@
+{
+ "name": "DD",
+ "file": "DD.py",
+ "repo": "lovehedy24/TRADING",
+ "url": "https://github.com/lovehedy24/TRADING",
+ "commit": "2503a7769bc53accde12635e325c6fe0e72e5569",
+ "path": "DD.py",
+ "sha256": "79e90dbd649bdb7d618628c42d094be4a4b8a2b6990dfd03e6bc8f55659d64cb",
+ "score": 25,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "StrategyContextoOpenBB",
+ "file": "StrategyContextoOpenBB.py",
+ "repo": "Artesania-Honuras/OpenBB",
+ "url": "https://github.com/Artesania-Honuras/OpenBB",
+ "commit": "1fb5e784ce4657e71d6fcbd4ede0170275073998",
+ "path": "strategies/StrategyContextoOpenBB.py",
+ "sha256": "dd6e5ace92a23ecced5fbe5be6b518b072e578933570f4bd52d8742de4f07188",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

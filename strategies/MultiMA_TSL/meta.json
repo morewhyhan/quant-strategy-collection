@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL",
+ "file": "MultiMA_TSL.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/MultiMA_TSL.py",
+ "sha256": "67f2b59fff84e711fa10aa4f97255cdfa2d320b0d1cd811dd4b9884843c0681e",
+ "score": 43,
+ "grade": "B",
+ "params": 26,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

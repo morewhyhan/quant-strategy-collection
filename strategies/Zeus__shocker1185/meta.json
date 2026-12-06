@@ -1,0 +1,17 @@
+{
+ "name": "Zeus",
+ "file": "Zeus.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/Zeus.py",
+ "sha256": "8507139ebdf72349f3daf8e2927a1c7a30f8dde06f4f58d701ce3141eef28f9d",
+ "score": 26,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

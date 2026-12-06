@@ -1,0 +1,17 @@
+{
+ "name": "AlexStrategyFinalV9Hyper",
+ "file": "AlexStrategyFinalV90Hyper.py",
+ "repo": "slcsolutions/freqailstm",
+ "url": "https://github.com/slcsolutions/freqailstm",
+ "commit": "deb332f7df858e6a8d0d202f31f288d6e5149109",
+ "path": "V9/AlexStrategyFinalV90Hyper.py",
+ "sha256": "0547dde0ab0c5ee853ff1a257140b65c4cd9233ab1dc8ee7b42dc7bf0f120dd8",
+ "score": 57,
+ "grade": "A",
+ "params": 11,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

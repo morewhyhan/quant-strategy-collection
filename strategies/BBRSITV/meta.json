@@ -1,0 +1,17 @@
+{
+ "name": "BBRSITV",
+ "file": "BBRSITV.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "BBRSITV.py",
+ "sha256": "2ed7d6ea73772abe77f787c89662f7396d21eb6627ad283b2cf447a7a5b6f230",
+ "score": 50,
+ "grade": "B",
+ "params": 11,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

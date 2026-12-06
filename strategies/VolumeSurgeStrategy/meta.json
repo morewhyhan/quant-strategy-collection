@@ -1,0 +1,17 @@
+{
+ "name": "VolumeSurgeStrategy",
+ "file": "VolumeSurgeStrategy.py",
+ "repo": "896779967/Hands-Deep-Freq",
+ "url": "https://github.com/896779967/Hands-Deep-Freq",
+ "commit": "97b9aa3d01fd96ab95da9d4c09cc0a5b5608a71b",
+ "path": "strategies/VolumeSurgeStrategy.py",
+ "sha256": "75656d93f9911eb0ec820b1fb3652601f3e64ff2b111030576a13bdbd7c6dc9c",
+ "score": 56,
+ "grade": "A",
+ "params": 13,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

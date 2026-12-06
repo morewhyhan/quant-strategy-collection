@@ -1,0 +1,21 @@
+{
+ "name": "Alvinchen_15m131_FreqAI",
+ "file": "Alvinchen_15m131_FreqAI.py",
+ "repo": "paskaa/freqtrade_freqai",
+ "url": "https://github.com/paskaa/freqtrade_freqai",
+ "commit": "dfcd445988229879005a02326d66703bdc533d10",
+ "path": "user_data/strategies/Alvinchen_15m131_FreqAI.py",
+ "sha256": "637be95f978a4f01b0af3ecc449531e5d4b785f51161d845b6d43ae8500b7ef2",
+ "score": 56,
+ "grade": "C",
+ "params": 3,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [
+  "free_onchain_data",
+  "free_sentiment_api",
+  "orderbook_analyzer"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

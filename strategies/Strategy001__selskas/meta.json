@@ -1,0 +1,17 @@
+{
+ "name": "Strategy001",
+ "file": "Strategy001.py",
+ "repo": "selskas/Freqtrade-configs",
+ "url": "https://github.com/selskas/Freqtrade-configs",
+ "commit": "f1527b402bcd5b599d295e879b27e259e345394f",
+ "path": "user_data/strategies/Strategy001.py",
+ "sha256": "2112a257f6fc519bf7d513b4b7ae5d47915670c9c46293fa5aa1f01fea362c11",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 4,
+ "siblings": []
+}

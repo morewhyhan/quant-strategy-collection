@@ -1,0 +1,17 @@
+{
+ "name": "TankAiRevival",
+ "file": "TankAiRevival.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TankAiRevival.py",
+ "sha256": "adb6a17fc8c3b7290997435868bf73767fea87f0ea3fc704d8122f5c85f3cabc",
+ "score": 47,
+ "grade": "A",
+ "params": 27,
+ "indicators": 10,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BopTrendStrategy",
+ "file": "BopTrendStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/BopTrendStrategy.py",
+ "sha256": "ef0fb6b52140a2e932807d212a7acf30a675c299bce03a4f593d099d9a7b31ca",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

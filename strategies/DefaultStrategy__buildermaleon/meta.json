@@ -1,0 +1,17 @@
+{
+ "name": "DefaultStrategy",
+ "file": "DefaultStrategy.py",
+ "repo": "buildermaleon/crypto-bots",
+ "url": "https://github.com/buildermaleon/crypto-bots",
+ "commit": "cb333949da1b7218ecbc484ad7422bd6060a5ebb",
+ "path": "freqtrade/user_data/strategies/DefaultStrategy.py",
+ "sha256": "aaebe94db1487674ff81609f17b0d750cbc89751b30b64d6891df72373dc94e3",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "sma_rsi_atr",
+ "file": "sma_rsi_atr.py",
+ "repo": "bleriot14/strategyies",
+ "url": "https://github.com/bleriot14/strategyies",
+ "commit": "b5f78d87f413d14564ce59b95c947583747a3d67",
+ "path": "sma_rsi_atr.py",
+ "sha256": "6ae5f7e94ec9dbc353774d228c8aeb44a12868c5d83d8cc0882ed3d7789886bd",
+ "score": 24,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

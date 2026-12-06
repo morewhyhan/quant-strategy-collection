@@ -1,0 +1,17 @@
+{
+ "name": "V87XH",
+ "file": "V87XH.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/V87XH.py",
+ "sha256": "a8a6eb5c3bf734c57ee03bb0296d130ca3384bb73267ea3c78b2b1513913889c",
+ "score": 43,
+ "grade": "B",
+ "params": 185,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

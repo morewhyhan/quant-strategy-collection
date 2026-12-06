@@ -1,0 +1,17 @@
+{
+ "name": "Obelisk_3EMA_StochRSI_ATR",
+ "file": "Obelisk_3EMA_StochRSI_ATR.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/Obelisk_3EMA_StochRSI_ATR.py",
+ "sha256": "20a3b499699bed154234a087e22b0f2df802a5f162283a442c0a306943db190a",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

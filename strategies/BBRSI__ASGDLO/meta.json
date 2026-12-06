@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI",
+ "file": "BBRSI.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "BBRSI.py",
+ "sha256": "84070477423da9b2e648ddd6d8f51ec5e97b158c81cac99b272ff9a209435b74",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

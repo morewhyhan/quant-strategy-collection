@@ -1,0 +1,20 @@
+{
+ "name": "MACDStrategy",
+ "file": "MACDStrategy.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/MACDStrategy.py",
+ "sha256": "4d339e1b0c92c941b882ac3eb010f97710c4dbdad2d89e010ce12eca63798bb4",
+ "score": 39,
+ "grade": "B",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "MACDStrategy.json",
+  "MACDStrategy.json"
+ ]
+}

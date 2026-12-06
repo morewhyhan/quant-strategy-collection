@@ -1,0 +1,19 @@
+{
+ "name": "AlphaRegimeStrategy",
+ "file": "AlphaRegimeStrategy.py",
+ "repo": "wangc-joker/nfi-alpha-strategy",
+ "url": "https://github.com/wangc-joker/nfi-alpha-strategy",
+ "commit": "2de857169a64a720c83ba176fb0dadaa3841aad7",
+ "path": "strategies/AlphaRegimeStrategy.py",
+ "sha256": "4b18c6677bd07bc00cea7119d1ce9c8d32c80a050ccff7faf8be9dbb64a59c94",
+ "score": 58,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [
+  "alpha_modules"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

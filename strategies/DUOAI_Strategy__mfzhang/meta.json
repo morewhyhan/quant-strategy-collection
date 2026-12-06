@@ -1,0 +1,19 @@
+{
+ "name": "DUOAI_Strategy",
+ "file": "DUOAI_Strategy.py",
+ "repo": "mfzhang/20250613_DUO-AI-TradingBot",
+ "url": "https://github.com/mfzhang/20250613_DUO-AI-TradingBot",
+ "commit": "c0afb00d4da540cbaedfe8984e37f337f4f9ed74",
+ "path": "strategies/DUOAI_Strategy.py",
+ "sha256": "c055a33fd3833531ac0e451324aea179aa9622b53c9767deaf9b0af4d8ade137",
+ "score": 35,
+ "grade": "C",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [
+  "core"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

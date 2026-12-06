@@ -1,0 +1,20 @@
+{
+ "name": "ADXMomentumHopt",
+ "file": "ADXMomentumHopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "adxmomentum-berlinguyinca/ADXMomentumHopt.py",
+ "sha256": "db26d2db83bcaf617ca67fccd760379119efcad57e51d944afaa0c492257e1bb",
+ "score": 61,
+ "grade": "B",
+ "params": 5,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ADXMomentumHopt.json",
+  "ADXMomentumHopt.json"
+ ]
+}

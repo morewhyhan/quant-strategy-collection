@@ -1,0 +1,19 @@
+{
+ "name": "ClucDCA",
+ "file": "clucdca.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "clucdca.py",
+ "sha256": "ba0e695cb856006ccf206372ee9cb2c506adc31e93cbd7f557baa08d7cd94d6a",
+ "score": 32,
+ "grade": "C",
+ "params": 10,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

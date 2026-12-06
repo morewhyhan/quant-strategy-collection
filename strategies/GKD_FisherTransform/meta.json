@@ -1,0 +1,20 @@
+{
+ "name": "GKD_FisherTransform",
+ "file": "GKD_FisherTransform.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GKD_FisherTransform.py",
+ "sha256": "bc6849a09cd321c1c1f32e1d2fe3150cff0ab34a8e7c830132eeba66b2857cc0",
+ "score": 40,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "GKD_FisherTransform.json",
+  "GKD_FisherTransform.json"
+ ]
+}

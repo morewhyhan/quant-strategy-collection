@@ -1,0 +1,17 @@
+{
+ "name": "Precognition",
+ "file": "precognition (1).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "precognition (1).py",
+ "sha256": "422eb36baa3589ec8a38471ac2805e6dc04db320e136d84f2c8362468dbc3c9b",
+ "score": 29,
+ "grade": "B",
+ "params": 8,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "CMCWinner",
+ "file": "CMCWinner.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/CMCWinner.py",
+ "sha256": "3cf873558c07dc8a5fbf9c9fdf59d0ead8dc4da6ea649f8060a1194b199180cc",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

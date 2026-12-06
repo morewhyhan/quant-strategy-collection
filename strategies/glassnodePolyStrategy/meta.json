@@ -1,0 +1,17 @@
+{
+ "name": "glassnodePolyStrategy",
+ "file": "glassnodePolyStrat.py",
+ "repo": "wtriantis/freqtrade_user_data",
+ "url": "https://github.com/wtriantis/freqtrade_user_data",
+ "commit": "e9c782a77ca9b6b9beb5869992e388a688f51205",
+ "path": "strategies/glassnodePolyStrat.py",
+ "sha256": "b80a0493f9e8153b56a63bfaf602d5446f22587c17fe340d2b19f6a1d445063b",
+ "score": 40,
+ "grade": "A",
+ "params": 40,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

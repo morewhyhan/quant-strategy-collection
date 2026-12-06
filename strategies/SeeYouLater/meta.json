@@ -1,0 +1,17 @@
+{
+ "name": "SeeYouLater",
+ "file": "SeeYouLater.py",
+ "repo": "cyberjunky/freqtrade-strategies",
+ "url": "https://github.com/cyberjunky/freqtrade-strategies",
+ "commit": "294d5291a6c13e6e54de3e55cc9c3e0ea72e8c2b",
+ "path": "user_data/strategies/SeeYouLater.py",
+ "sha256": "890d44c0ceaeaf4bedc04377bb3d244d67dcfa74da02ccee10d2c5e45f19aa3c",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

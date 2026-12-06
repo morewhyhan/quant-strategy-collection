@@ -1,0 +1,19 @@
+{
+ "name": "LorentzianClassification",
+ "file": "LorentzianClassification (2).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "LorentzianClassification (2).py",
+ "sha256": "bd5036fb1bd285da8f380c967ec56b7ef3ec4c6ec231043fa2cba6de2a219d38",
+ "score": 47,
+ "grade": "A",
+ "params": 32,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "LorentzianClassification.json"
+ ]
+}

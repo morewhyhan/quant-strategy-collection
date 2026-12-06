@@ -1,0 +1,17 @@
+{
+ "name": "HansenSmaOffsetV1",
+ "file": "HansenSmaOffsetV1.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "HansenSmaOffsetV1.py",
+ "sha256": "d14c6297d0a7e0d3d1aaa1edf69d64c217b764442bb3646026c34ed324f80cfb",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

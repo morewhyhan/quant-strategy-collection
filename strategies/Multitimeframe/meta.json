@@ -1,0 +1,17 @@
+{
+ "name": "Multitimeframe",
+ "file": "Multitimeframe.py",
+ "repo": "Stibra1/Multitimeframe_bot",
+ "url": "https://github.com/Stibra1/Multitimeframe_bot",
+ "commit": "06867e4ac8b83c414a8defa63f383d4771e00580",
+ "path": "Multitimeframe.py",
+ "sha256": "206fef076b70221df9928b2196c4ffc06402f9a265cd7d91c08f565eb54e3444",
+ "score": 40,
+ "grade": "A",
+ "params": 12,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

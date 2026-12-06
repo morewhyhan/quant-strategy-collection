@@ -1,0 +1,17 @@
+{
+ "name": "VolatilitySystem",
+ "file": "VolatilitySystem.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "archieved/VolatilitySystem.py",
+ "sha256": "d1ee329fc751ccf925c5bcbd7956808d5b5f895d6ca184d23d4bc754873d9ac5",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

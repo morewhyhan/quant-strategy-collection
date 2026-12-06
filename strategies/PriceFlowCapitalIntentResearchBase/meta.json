@@ -1,0 +1,19 @@
+{
+ "name": "PriceFlowCapitalIntentResearchBase",
+ "file": "PriceFlowCapitalIntentResearchStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/PriceFlowCapitalIntentResearchStrategy.py",
+ "sha256": "a4765b13fd36fe999bdce8221643a8c3eb7b1c1ff29503ff2cf9a8332781f329",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "PriceFlowCrossVenueResearchStrategy.py"
+ ]
+}

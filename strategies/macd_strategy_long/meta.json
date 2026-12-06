@@ -1,0 +1,17 @@
+{
+ "name": "macd_strategy_long",
+ "file": "macd.py",
+ "repo": "The0ps/stuff",
+ "url": "https://github.com/The0ps/stuff",
+ "commit": "0ec8e855e8c184472c1f4a170f0256cdc2356b9d",
+ "path": "freq/macd.py",
+ "sha256": "838f4dcf6b3226050399308a5661a81522ccace6857918ff6b7bc3c3e5a6db2d",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

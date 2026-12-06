@@ -1,0 +1,20 @@
+{
+ "name": "NASOSv4",
+ "file": "NASOSv4.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "NASOSv4.py",
+ "sha256": "8b897f9437cc87272000a473f8528d72fac32080b25afd2528cb971d84150504",
+ "score": 36,
+ "grade": "B",
+ "params": 17,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NASOSv4.json",
+  "NASOSv4.json"
+ ]
+}

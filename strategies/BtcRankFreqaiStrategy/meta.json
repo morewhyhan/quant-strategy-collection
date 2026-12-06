@@ -1,0 +1,21 @@
+{
+ "name": "BtcRankFreqaiStrategy",
+ "file": "BtcRankFreqaiStrategy.py",
+ "repo": "stophobia/crypto-quant-lab",
+ "url": "https://github.com/stophobia/crypto-quant-lab",
+ "commit": "fac1161953e8fd1fe948f225b1eae248eaa1877a",
+ "path": "user_data/strategies/BtcRankFreqaiStrategy.py",
+ "sha256": "81065817403c447920597ef92fa56ec5b85155d41a054130d00a9686dbf0b187",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "btc_rank_freqai_helpers.py"
+ ]
+}

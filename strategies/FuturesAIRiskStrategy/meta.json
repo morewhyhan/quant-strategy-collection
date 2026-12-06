@@ -1,0 +1,17 @@
+{
+ "name": "FuturesAIRiskStrategy",
+ "file": "FuturesAIRiskStrategy.py",
+ "repo": "ACodePorter/freqtrade-future",
+ "url": "https://github.com/ACodePorter/freqtrade-future",
+ "commit": "9f893bf7705126689dec8740dbec196a7a3b0def",
+ "path": "user_data/strategies/FuturesAIRiskStrategy.py",
+ "sha256": "b714b00b11c81eb6644fc9d25126a07ccfb89ae6e8ba206f575dfdb2b0db9776",
+ "score": 79,
+ "grade": "A",
+ "params": 6,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

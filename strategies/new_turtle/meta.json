@@ -1,0 +1,17 @@
+{
+ "name": "new_turtle",
+ "file": "new_turtle.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "new_turtle.py",
+ "sha256": "d25bae04bbc9cb70ae2ec209dff18525a421d2dbef39a21cf6836cde8a745f55",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

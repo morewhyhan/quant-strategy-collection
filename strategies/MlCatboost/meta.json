@@ -1,0 +1,20 @@
+{
+ "name": "MlCatboost",
+ "file": "MlCatboost.py",
+ "repo": "fridary/ethereum-ai-trading-bot",
+ "url": "https://github.com/fridary/ethereum-ai-trading-bot",
+ "commit": "af2ff3bb1a361a47203f2254bb91cb417b1539e1",
+ "path": "strategies/MlCatboost.py",
+ "sha256": "c561ea207b0ea0a95a5bfe1ebf35fd98cb39eb6695a1eadc75f610ed50f78587",
+ "score": 18,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [
+  "attributedict",
+  "strategies"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

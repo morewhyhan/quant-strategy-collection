@@ -1,0 +1,20 @@
+{
+ "name": "SmaRsiHopt",
+ "file": "SmaRsiHopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "sma-rsi/SmaRsiHopt.py",
+ "sha256": "9d59f4d20a50741cc2e6b1c2038e836cffa2ea0b570c311a3ec49ed58d7f61a3",
+ "score": 60,
+ "grade": "B",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SmaRsiHopt.json",
+  "SmaRsiHopt.json"
+ ]
+}

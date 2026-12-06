@@ -1,0 +1,20 @@
+{
+ "name": "HurstCycleV5RSI",
+ "file": "HurstCycleV5RSI.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "HurstCycleV5RSI.py",
+ "sha256": "5676fcf08285c0fb579e60bf3611ea1c2d2a4036995258907d8b2f6d10e63cec",
+ "score": 37,
+ "grade": "A",
+ "params": 22,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "HurstCycleV5RSI.json",
+  "HurstCycleV5RSI.json"
+ ]
+}

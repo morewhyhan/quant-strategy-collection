@@ -1,0 +1,17 @@
+{
+ "name": "EMASkipPump",
+ "file": "EMASkipPump.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/EMASkipPump.py",
+ "sha256": "1874b03c9de1bc51ae089ba37e2e4c662af5d23f89686f5c6ccf7ee4fdc220bc",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "SMAO",
+ "file": "smao.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/smao.py",
+ "sha256": "273eda2b595b62638f1b470f6c24c91708d5a63b63fba761b20bc02df415de6d",
+ "score": 30,
+ "grade": "A",
+ "params": 6,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

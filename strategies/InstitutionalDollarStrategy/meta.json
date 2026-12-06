@@ -1,0 +1,21 @@
+{
+ "name": "InstitutionalDollarStrategy",
+ "file": "InstitutionalDollarStrategy.py",
+ "repo": "ccaadaro/RL_Trading",
+ "url": "https://github.com/ccaadaro/RL_Trading",
+ "commit": "5d0d1958a3766ee8c0990d3b232a131069d1422d",
+ "path": "InstitutionalDollarStrategy.py",
+ "sha256": "3c29fcc3105d4530d729bbffb1e349bd9e9867d74c7ef8528984b2c867c41d03",
+ "score": 39,
+ "grade": "C",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [
+  "pyarrow",
+  "utils",
+  "zmq"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

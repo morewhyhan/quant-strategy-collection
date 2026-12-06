@@ -1,0 +1,17 @@
+{
+ "name": "RaposaDivergenceV1",
+ "file": "RaposaDivergenceV1.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "RaposaDivergenceV1.py",
+ "sha256": "81c9f77961080158616bfda0f51063cb920cefd0ef7fe7c40cc5c68ae4485bff",
+ "score": 29,
+ "grade": "B",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

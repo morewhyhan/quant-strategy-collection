@@ -1,0 +1,17 @@
+{
+ "name": "DevilStra",
+ "file": "DevilStra.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/DevilStra.py",
+ "sha256": "e0df1edfb16db01922a518576a4a405a2f85bca953d358d1545e726975f29160",
+ "score": 19,
+ "grade": "B",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

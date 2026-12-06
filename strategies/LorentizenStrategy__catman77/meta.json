@@ -1,0 +1,19 @@
+{
+ "name": "LorentizenStrategy",
+ "file": "lorentizen_classification_strategy.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "lorentizen_classification_strategy.py",
+ "sha256": "08487e28bd534f282093a03e2515977a29f4f189f849adf80fc79478effadeca",
+ "score": 24,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ml_helper.py"
+ ]
+}

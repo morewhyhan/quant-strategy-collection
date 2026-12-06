@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityV7_SMA",
+ "file": "NostalgiaForInfinityV7_SMA.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "NostalgiaForInfinityV7_SMA.py",
+ "sha256": "23e102fa76614fd3cd444c7167cb17b2e60422fc035ca8de54c8824bb39bda07",
+ "score": 53,
+ "grade": "B",
+ "params": 809,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

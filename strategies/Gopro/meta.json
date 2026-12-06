@@ -1,0 +1,19 @@
+{
+ "name": "Gopro",
+ "file": "Gopro.py",
+ "repo": "samgermain/thothmind-flask-server",
+ "url": "https://github.com/samgermain/thothmind-flask-server",
+ "commit": "307174b730d6eea6bbb4b47d7626e07b8af4b434",
+ "path": "Gopro.py",
+ "sha256": "8306dc2240efcba97f8cf7eec5c915a05796ce5c3f372f6c44b8ad9e659d8a3a",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "qtpylib.py"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EV",
+ "file": "EV.py",
+ "repo": "14790897/freqtrade-strategy",
+ "url": "https://github.com/14790897/freqtrade-strategy",
+ "commit": "bf005c99c0b823d2a9dff8eba0561f150c4b8bf6",
+ "path": "user_data/strategies/EV.py",
+ "sha256": "915d21e27aa8866d0e16a641ab115bbf5b0599ca5ce6c79fab76f9205884378d",
+ "score": 69,
+ "grade": "A",
+ "params": 9,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

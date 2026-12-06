@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNextGen",
+ "file": "NostalgiaForInfinityNextGen.py",
+ "repo": "twinslabnet/stra",
+ "url": "https://github.com/twinslabnet/stra",
+ "commit": "3f67ed9cc7ff63ddbc71f75e889e13dacd7a12e5",
+ "path": "NostalgiaForInfinityNextGen.py",
+ "sha256": "3eab3c5ba338dd212df56b0eb301db90af1d33afa79686cb5cd31b976e98fe90",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

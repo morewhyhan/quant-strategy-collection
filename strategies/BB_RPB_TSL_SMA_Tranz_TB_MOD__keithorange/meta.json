@@ -1,0 +1,19 @@
+{
+ "name": "BB_RPB_TSL_SMA_Tranz_TB_MOD",
+ "file": "BB_RPB_TSL_SMA_Tranz_TB_MOD.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BB_RPB_TSL_SMA_Tranz_TB_MOD.py",
+ "sha256": "e9ef9ec54d96e845a62fab7df66ed5062c9697ffa30bee0bd7631c7cde1974c2",
+ "score": 35,
+ "grade": "C",
+ "params": 481,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

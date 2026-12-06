@@ -1,0 +1,17 @@
+{
+ "name": "DCAScalping",
+ "file": "DCAScalping.py",
+ "repo": "devknowscode/freqtrade-strategies",
+ "url": "https://github.com/devknowscode/freqtrade-strategies",
+ "commit": "8c6a1cd2dbcf0b42b8254e057b3b5a07d946ca43",
+ "path": "user_data/strategies/DCAScalping.py",
+ "sha256": "e9c6f2653a4a9f17bfe7b1e78ec745940930daba3e9a756eaf186dc4076f6179",
+ "score": 25,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

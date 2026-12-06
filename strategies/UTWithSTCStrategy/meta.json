@@ -1,0 +1,20 @@
+{
+ "name": "UTWithSTCStrategy",
+ "file": "UTWithSTCStrategy.py",
+ "repo": "catman77/algotrade_strategies",
+ "url": "https://github.com/catman77/algotrade_strategies",
+ "commit": "7876e25c4f398ba87266bee8bd8d00405dbf933a",
+ "path": "archieved/UTWithSTCStrategy.py",
+ "sha256": "599359da960bad89272ffa264ac49691e3f769c51751fc1888893a2e13e3b5fe",
+ "score": 45,
+ "grade": "A",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "UTWithSTCStrategy.json",
+  "UTWithSTCStrategy.json"
+ ]
+}

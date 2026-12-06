@@ -1,0 +1,17 @@
+{
+ "name": "Hmar",
+ "file": "hmar.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "hmar.py",
+ "sha256": "edaa66505176470c032b20ac6247ce549425a676a53aacd88fc29b2f1af5cab8",
+ "score": 33,
+ "grade": "B",
+ "params": 2,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

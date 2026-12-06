@@ -1,0 +1,17 @@
+{
+ "name": "C01Tsmom1d",
+ "file": "C01Tsmom1d.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/aplicy-com_guarded-trader/C01Tsmom1d.py",
+ "sha256": "f1f14020e7005de079e542c963afd716aa23844f9965e748e313ec9980bf24e7",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

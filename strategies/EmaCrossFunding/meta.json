@@ -1,0 +1,20 @@
+{
+ "name": "EmaCrossFunding",
+ "file": "EmaCrossFunding.py",
+ "repo": "Chshjohnnyhappy119/btc-strategy-lab",
+ "url": "https://github.com/Chshjohnnyhappy119/btc-strategy-lab",
+ "commit": "b68a5518b4a3eba2fde1733160d7d7de356023b5",
+ "path": "user_data/strategies/EmaCrossFunding.py",
+ "sha256": "0f0d3d4677647da2e11d4dc8195adbb95fce201ce400300df0a78741cf9a9564",
+ "score": 37,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "EmaCrossFunding.json",
+  "EmaCrossFunding.json"
+ ]
+}

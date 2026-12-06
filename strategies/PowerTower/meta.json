@@ -1,0 +1,17 @@
+{
+ "name": "PowerTower",
+ "file": "power_tower.py",
+ "repo": "mikdelac/freqtrade-strategies",
+ "url": "https://github.com/mikdelac/freqtrade-strategies",
+ "commit": "de6d2c34d2a7937f413a7096600cd3689727ae53",
+ "path": "strategies/power_tower.py",
+ "sha256": "e18b33367ca95eac4b2f5a7012e961cae27db1533c253beaaea4756aa62d86ac",
+ "score": 31,
+ "grade": "A",
+ "params": 2,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

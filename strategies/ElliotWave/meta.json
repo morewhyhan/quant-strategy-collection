@@ -1,0 +1,20 @@
+{
+ "name": "ElliotWave",
+ "file": "ElliotWave.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "ElliotWave.py",
+ "sha256": "9eb6efce253ea27942fc6f85d71bb487f4b9d53ef7ae1f45324e000d6b9e345c",
+ "score": 47,
+ "grade": "A",
+ "params": 18,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ElliotWave.json",
+  "ElliotWave.json"
+ ]
+}

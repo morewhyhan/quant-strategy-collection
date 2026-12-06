@@ -1,0 +1,17 @@
+{
+ "name": "ADXMomentum",
+ "file": "ADXMomentum.py",
+ "repo": "tradingstrategy-ai/gmx-ccxt-freqtrade",
+ "url": "https://github.com/tradingstrategy-ai/gmx-ccxt-freqtrade",
+ "commit": "02862089423b39c363f06e030c2b2aa69a3d8058",
+ "path": "user_data/strategies/ADXMomentum.py",
+ "sha256": "30aff9e474a3acfb7aaeaae8969ad7d1e85182dc94672d27d05d20649594faae",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

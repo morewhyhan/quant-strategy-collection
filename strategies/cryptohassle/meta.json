@@ -1,0 +1,17 @@
+{
+ "name": "cryptohassle",
+ "file": "cryptohassle.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "cryptohassle.py",
+ "sha256": "217abd28aa5be1acee14746dc2c6dab837a30dff4cffde9135b0ce59537dcd69",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

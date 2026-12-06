@@ -1,0 +1,17 @@
+{
+ "name": "VolumeSupertrendHybrid",
+ "file": "VolumeSupertrendHybrid.py",
+ "repo": "prmts23/colorverse",
+ "url": "https://github.com/prmts23/colorverse",
+ "commit": "d0975f3f6dcbec93c5065dca094df8d31b72c808",
+ "path": "VolumeSupertrendHybrid.py",
+ "sha256": "60b4d75d5a39b82cf3329e03479c2ca4445bf97f8296c42f2df1b2a0d935685f",
+ "score": 27,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

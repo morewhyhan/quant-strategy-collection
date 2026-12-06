@@ -1,0 +1,17 @@
+{
+ "name": "hlhb",
+ "file": "hlhb.py",
+ "repo": "fukit0/trade-bot-freqtrade",
+ "url": "https://github.com/fukit0/trade-bot-freqtrade",
+ "commit": "0e3350b30c151ae3f24a1dcea2bacf13dd229122",
+ "path": "user_data/strategies/hlhb.py",
+ "sha256": "264efa4955bbcdd62d57931a0dac2c76075d6373f4c8228112c8c39d7ec2f92a",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "EnsembleStrategy",
+ "file": "EnsembleStrategy.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "joaorafaelm/EnsembleStrategy.py",
+ "sha256": "b9426c9efe1ab15b4e69f49882e9c61debfeab81e25bf494184d8b470c242ce8",
+ "score": 26,
+ "grade": "B",
+ "params": 7,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": [
+  "EnsembleStrategy.json",
+  "EnsembleStrategy.json"
+ ]
+}

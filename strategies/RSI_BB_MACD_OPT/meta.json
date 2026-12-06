@@ -1,0 +1,19 @@
+{
+ "name": "RSI_BB_MACD_OPT",
+ "file": "rsi_bb_macd_opt.py",
+ "repo": "Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "url": "https://github.com/Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "commit": "8b8fa1778691cf758f2a00c655b378d74abfb792",
+ "path": "hyperopt/rsi_bb_macd_opt.py",
+ "sha256": "208b2e95642e2ca56f6d74750056d071e24cfa4035e7622f2b3594f0a886ea8f",
+ "score": 10,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "NFI3",
+ "file": "nfi3.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/nfi3.py",
+ "sha256": "a9995010f8760c8f7f07d3051679971f029e469e706fe0efb9fcf4dbc0104924",
+ "score": 46,
+ "grade": "A",
+ "params": 79,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

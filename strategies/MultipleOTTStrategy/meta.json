@@ -1,0 +1,17 @@
+{
+ "name": "MultipleOTTStrategy",
+ "file": "MOTT.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "MOTT.py",
+ "sha256": "d2e582534b036bc353713aa86b8ee9962208d43d8b6a83e13a5e925fa8d0066c",
+ "score": 26,
+ "grade": "A",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

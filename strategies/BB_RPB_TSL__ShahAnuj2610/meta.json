@@ -1,0 +1,20 @@
+{
+ "name": "BB_RPB_TSL",
+ "file": "BB_RPB_TSL.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/BB_RPB_TSL.py",
+ "sha256": "9d325a1b9d12161bf0e6e3404c45af5a3cb99c57f7966c8e1b2a98c97bf83053",
+ "score": 53,
+ "grade": "B",
+ "params": 76,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "BB_RPB_TSL.json",
+  "BB_RPB_TSL.json"
+ ]
+}

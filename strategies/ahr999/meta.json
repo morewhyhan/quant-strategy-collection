@@ -1,0 +1,17 @@
+{
+ "name": "ahr999",
+ "file": "ahr999_freqtrade.py",
+ "repo": "14790897/my-strategies",
+ "url": "https://github.com/14790897/my-strategies",
+ "commit": "02d3466caba339cc3fa5e603feac7fc613b9a96b",
+ "path": "AHR999/ahr999_freqtrade.py",
+ "sha256": "5ce1fcacaec9a77592c9ec38833bcf0eb4097793b87ce15b01b03201233d98ee",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

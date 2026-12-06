@@ -1,0 +1,17 @@
+{
+ "name": "CustomStoplossWithPSAR",
+ "file": "CustomStoplossWithPSAR.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "CustomStoplossWithPSAR.py",
+ "sha256": "1d27556588f86c556e0627c96b16c633a1c31dbf3dab0b31d0a4213ea6f013e9",
+ "score": 14,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

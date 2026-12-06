@@ -1,0 +1,31 @@
+{
+  "strategy_name": "OsirisDNA",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.1
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "london_thresh": 0.99,
+      "ny_entry_hour": 14,
+      "sess_leverage": 2
+    },
+    "sell": {
+      "sess_max_hold": 48,
+      "sess_tp_pct": 1.51
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-03-28 03:29:58.617943+00:00"
+}

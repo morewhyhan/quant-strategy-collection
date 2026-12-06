@@ -1,0 +1,17 @@
+{
+ "name": "KeltnerOptimizedV2",
+ "file": "KelterOptimizedV2.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/KelterOptimizedV2.py",
+ "sha256": "2d699c1d163e97369334e37dfcc6a74e63598fe5ec54a88e9378146f77404ee4",
+ "score": 45,
+ "grade": "A",
+ "params": 5,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

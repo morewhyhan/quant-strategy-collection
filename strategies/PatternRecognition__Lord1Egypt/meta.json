@@ -1,0 +1,17 @@
+{
+ "name": "PatternRecognition",
+ "file": "PatternRecognition.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/kristenmo20_freqtrade-strategies/PatternRecognition.py",
+ "sha256": "4fc1ae98a2a0f4009b4fb636ecac106472d60c8d7429d48ea41c806cc05472a0",
+ "score": 25,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

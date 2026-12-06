@@ -1,0 +1,19 @@
+{
+ "name": "BitcoinMLStrategy",
+ "file": "BitcoinMLStrategy.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/Ai/BitcoinMLStrategy.py",
+ "sha256": "c85d2cc65c774d150a8b4f5362f71af904f30247f78e872386ea53cb4b2c2fa9",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "com"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

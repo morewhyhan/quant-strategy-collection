@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityXw",
+ "file": "NostalgiaForInfinityXw (2).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "NostalgiaForInfinityXw (2).py",
+ "sha256": "eb9a0bb29c01ad0080e1a9a307cf367f156da2173955a313dc14ff6227632e07",
+ "score": 24,
+ "grade": "C",
+ "params": 1,
+ "indicators": 13,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "IchiV1",
+ "file": "IchiV1.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/IchiV1.py",
+ "sha256": "b0e82d78037adfc75466f2c5e42c1168e73e041300a3019952408f615ec5843f",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

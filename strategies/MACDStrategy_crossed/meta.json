@@ -1,0 +1,17 @@
+{
+ "name": "MACDStrategy_crossed",
+ "file": "MACDStrategy_crossed.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/MACDStrategy_crossed.py",
+ "sha256": "105ba624b14907376ea52c56c0ee503072635a595253ca44b3c29820886a5c15",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

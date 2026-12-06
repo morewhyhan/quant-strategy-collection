@@ -1,0 +1,21 @@
+{
+ "name": "MacheteV8bRallimod2",
+ "file": "MacheteV8bRallimod2.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "MacheteV8bRallimod2.py",
+ "sha256": "1cddafe6cb5c1abf0f1038016f0d3df5803801ce137cb64d351d9b01cdcc9a1c",
+ "score": 45,
+ "grade": "C",
+ "params": 20,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

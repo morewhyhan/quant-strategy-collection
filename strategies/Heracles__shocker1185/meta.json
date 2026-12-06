@@ -1,0 +1,17 @@
+{
+ "name": "Heracles",
+ "file": "Heracles.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/Heracles.py",
+ "sha256": "2a03aa2ccbe009b32d6e0110c28d1a214412ee3142e534e5a0af377d50a997a2",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

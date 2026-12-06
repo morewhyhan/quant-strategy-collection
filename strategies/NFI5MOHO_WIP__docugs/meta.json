@@ -1,0 +1,17 @@
+{
+ "name": "NFI5MOHO_WIP",
+ "file": "NFI5MOHO_WIP.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/NFI5MOHO_WIP.py",
+ "sha256": "a298cd6b7d05d61576c2d697c9becf0e6dc7224a5dc9b429b0152aa9d104e532",
+ "score": 52,
+ "grade": "B",
+ "params": 195,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

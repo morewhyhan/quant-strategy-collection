@@ -1,0 +1,17 @@
+{
+ "name": "CustomStoplossWithPSAR",
+ "file": "custom_stoploss_with_psar.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/custom_stoploss_with_psar.py",
+ "sha256": "b41b75c998b0b5c102648c3cf92b55f80061033b1d42eceb3652c4c5f649a610",
+ "score": 20,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

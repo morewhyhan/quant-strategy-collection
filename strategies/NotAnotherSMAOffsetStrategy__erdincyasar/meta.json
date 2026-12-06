@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffsetStrategy",
+ "file": "NotAnotherSMAOffsetStrategy.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "testnew/NotAnotherSMAOffsetStrategy.py",
+ "sha256": "e1ef3e45b49388d5aa2fd506236e44f3311cc09e14f5f49af2e8ac1d024c037d",
+ "score": 36,
+ "grade": "B",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

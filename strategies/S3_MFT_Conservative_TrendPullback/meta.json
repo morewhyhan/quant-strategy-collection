@@ -1,0 +1,17 @@
+{
+ "name": "S3_MFT_Conservative_TrendPullback",
+ "file": "S3_MFT_Conservative_TrendPullback.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S3_MFT_Conservative_TrendPullback.py",
+ "sha256": "cdf18ab7e18211912ce1cd042803cee3f1c6c59ab99e2f01f1a0007b5428ba58",
+ "score": 50,
+ "grade": "A",
+ "params": 7,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

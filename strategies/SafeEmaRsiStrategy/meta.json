@@ -1,0 +1,17 @@
+{
+ "name": "SafeEmaRsiStrategy",
+ "file": "SafeEmaRsiStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/dieumerci8_freqtrade-strategy-builder/SafeEmaRsiStrategy.py",
+ "sha256": "d481c7280707a782922d31cfb01d110ead64e530a64e2691288c7dab79063b4a",
+ "score": 31,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

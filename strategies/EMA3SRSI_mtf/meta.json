@@ -1,0 +1,19 @@
+{
+ "name": "EMA3SRSI_mtf",
+ "file": "EMA3RSI_mtf.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/Marty_EMA/user_data/strategies/EMA3RSI_mtf.py",
+ "sha256": "6c18d61eb3272f9f3ee00683a4296752c9f9df75d518194c6e5fa5a486f49731",
+ "score": 54,
+ "grade": "A",
+ "params": 13,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "EMA3RSI_mtf.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EI3v2_tag_cofi_green",
+ "file": "EI3v2_tag_cofi_green.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "EI3v2_tag_cofi_green.py",
+ "sha256": "347903c0df5ce7d1faa1333855602b9c091595ed6e2dc584d1bdc2b222e3b744",
+ "score": 43,
+ "grade": "B",
+ "params": 17,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

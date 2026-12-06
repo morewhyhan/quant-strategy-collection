@@ -1,0 +1,17 @@
+{
+ "name": "SimpleStrategy",
+ "file": "SimpleStrategy.py",
+ "repo": "mfzhang/20251202-Crypto-Orchestrator",
+ "url": "https://github.com/mfzhang/20251202-Crypto-Orchestrator",
+ "commit": "abb7766db34e051d7f3dbb08ee6ceb11b4edc12b",
+ "path": "server/integrations/user_data/strategies/SimpleStrategy.py",
+ "sha256": "3e5b42a979f0158885b6f43af717d803ed1538eb619171d77d0deb5f34c5d2db",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

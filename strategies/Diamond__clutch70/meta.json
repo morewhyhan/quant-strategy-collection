@@ -1,0 +1,17 @@
+{
+ "name": "Diamond",
+ "file": "Diamond.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/Diamond.py",
+ "sha256": "e65ac4d542d83e4f6b41135025c1abd92c8e8d51999cbe4e41150125f9117426",
+ "score": 36,
+ "grade": "B",
+ "params": 8,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

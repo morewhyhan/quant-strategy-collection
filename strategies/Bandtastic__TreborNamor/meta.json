@@ -1,0 +1,17 @@
+{
+ "name": "Bandtastic",
+ "file": "Bandtastic.py",
+ "repo": "TreborNamor/freqtrade_strategies",
+ "url": "https://github.com/TreborNamor/freqtrade_strategies",
+ "commit": "e37dfa5147823eecb338d7337ce21f665f69cb76",
+ "path": "strategies/Bandtastic.py",
+ "sha256": "a02035ff7e4b9fb34b8b526a8e7829c22dad5239cf43d142fc6b92a1036b6952",
+ "score": 50,
+ "grade": "B",
+ "params": 16,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

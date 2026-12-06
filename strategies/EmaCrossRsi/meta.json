@@ -1,0 +1,17 @@
+{
+ "name": "EmaCrossRsi",
+ "file": "EmaCrossRsi.py",
+ "repo": "Jalgoz/trading-plan",
+ "url": "https://github.com/Jalgoz/trading-plan",
+ "commit": "7880e63105c5d29ebb7e5b670155d0aa755f5676",
+ "path": "strategies/EmaCrossRsi.py",
+ "sha256": "2a7c49473978d96150888a3239ee1a1426bde080fe76a1f475d42fc752704365",
+ "score": 57,
+ "grade": "A",
+ "params": 6,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "NASOSv4",
+ "file": "NASOSv4.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/NASOSv4.py",
+ "sha256": "0f5a125d99984a62614103493268d0b5af20310dcd88d982b0c887f91487d3ad",
+ "score": 46,
+ "grade": "B",
+ "params": 22,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NASOSv4.json",
+  "NASOSv4.json"
+ ]
+}

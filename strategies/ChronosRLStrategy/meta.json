@@ -1,0 +1,19 @@
+{
+ "name": "ChronosRLStrategy",
+ "file": "ChronosRLStrategy.py",
+ "repo": "adrmarabuco/projeto-deeplearning-2024.2",
+ "url": "https://github.com/adrmarabuco/projeto-deeplearning-2024.2",
+ "commit": "2b4761b9d4885a6657cf73da8ca5c3a62e892e2a",
+ "path": "lab/user_data/strategies/ChronosRLStrategy.py",
+ "sha256": "8572178b08eb03e5466e0ead145ff4dd5ffb7bb249c5dec8e87de8e03f5c9745",
+ "score": 21,
+ "grade": "C",
+ "params": 5,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "chronos"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

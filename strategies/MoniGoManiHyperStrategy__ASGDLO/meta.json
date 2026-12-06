@@ -1,0 +1,19 @@
+{
+ "name": "MoniGoManiHyperStrategy",
+ "file": "MoniGoManiHyperStrategy.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "MoniGoManiHyperStrategy.py",
+ "sha256": "d679ad6096be49c3e6f892935900450ad07d581c49bd72122e00fd5d13de1523",
+ "score": 25,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "MasterMoniGoManiHyperStrategy.py"
+ ]
+}

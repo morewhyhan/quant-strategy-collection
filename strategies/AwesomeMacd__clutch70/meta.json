@@ -1,0 +1,17 @@
+{
+ "name": "AwesomeMacd",
+ "file": "AwesomeMacd.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/AwesomeMacd.py",
+ "sha256": "c0956ffc677221c49880ca89b1bd2aad593106f045b49b7e139655565f9dd1fc",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

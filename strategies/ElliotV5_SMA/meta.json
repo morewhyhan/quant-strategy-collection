@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV5_SMA",
+ "file": "ElliotV5_SMA.py",
+ "repo": "thino-dev/Freqtrade_Strategies",
+ "url": "https://github.com/thino-dev/Freqtrade_Strategies",
+ "commit": "87e28f8f32c36dd18f1264eecdbbc3cf2da478b0",
+ "path": "ElliotV5_SMA/ElliotV5_SMA.py",
+ "sha256": "526e771d920484a965b28b4fa2152f0502d02282c8e1852952d979914d289d36",
+ "score": 57,
+ "grade": "A",
+ "params": 7,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

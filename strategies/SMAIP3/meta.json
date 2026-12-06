@@ -1,0 +1,17 @@
+{
+ "name": "SMAIP3",
+ "file": "SMAIP3.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "SMAIP3.py",
+ "sha256": "9a8ddf9572f75336c631661e02b3b5c569d5824ede4bb7c214daee1fa35e6510",
+ "score": 29,
+ "grade": "B",
+ "params": 8,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

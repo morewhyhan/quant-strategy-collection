@@ -1,0 +1,17 @@
+{
+ "name": "CRsi",
+ "file": "RsiCci.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "RsiCci.py",
+ "sha256": "994e105fc667ef1920e680bf9c3f8ff5fefc2cf664d67a4ccebe3fc331003625",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

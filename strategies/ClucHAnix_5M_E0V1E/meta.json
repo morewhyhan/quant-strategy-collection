@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix_5M_E0V1E",
+ "file": "ClucHAnix_5M_E0V1E_DYNAMIC_TB.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "ClucHAnix_5M_E0V1E_DYNAMIC_TB.py",
+ "sha256": "a3124af99b848a700e07e929362231f0cbf2cfdf458cdcb442fa75a0835c779c",
+ "score": 41,
+ "grade": "C",
+ "params": 5,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

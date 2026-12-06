@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityV8_9_1",
+ "file": "NostalgiaForInfinityV8_9_1.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "NostalgiaForInfinityV8_9_1.py",
+ "sha256": "0d17d605da9bd7016fcf5a6d1b11d641e3af9e7fea9c31d6f981d85cdd8a1a87",
+ "score": 35,
+ "grade": "C",
+ "params": 967,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

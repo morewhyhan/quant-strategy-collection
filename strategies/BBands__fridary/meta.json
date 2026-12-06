@@ -1,0 +1,20 @@
+{
+ "name": "BBands",
+ "file": "BBands.py",
+ "repo": "fridary/ethereum-ai-trading-bot",
+ "url": "https://github.com/fridary/ethereum-ai-trading-bot",
+ "commit": "af2ff3bb1a361a47203f2254bb91cb417b1539e1",
+ "path": "strategies/BBands.py",
+ "sha256": "596f6c13dd2a41980d50252d9657435b2c1eae3cc979e6dcd42a6908308c2ce5",
+ "score": 15,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [
+  "attributedict",
+  "strategies"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bbandrsi",
+ "file": "bbandrsi.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "bbandrsi.py",
+ "sha256": "dee83a99addda204b4476684e883f82f2f5fbd9f9ef7353bd9cb1aa4c30557ed",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

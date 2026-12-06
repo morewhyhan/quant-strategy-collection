@@ -1,0 +1,17 @@
+{
+ "name": "ReinforcedQuickie",
+ "file": "test.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/test.py",
+ "sha256": "6f79a023218ef218ea457c461ae940bb95ac5c892ad48ef8bd2da073c6c45f20",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

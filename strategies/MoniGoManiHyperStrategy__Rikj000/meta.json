@@ -1,0 +1,19 @@
+{
+ "name": "MoniGoManiHyperStrategy",
+ "file": "MoniGoManiHyperStrategy.py",
+ "repo": "Rikj000/MoniGoMani",
+ "url": "https://github.com/Rikj000/MoniGoMani",
+ "commit": "6572c167c2e8fab999ded4ce2b5c035868f89e95",
+ "path": "user_data/strategies/MoniGoManiHyperStrategy.py",
+ "sha256": "5ceda17e886241ccebc63cd826ade04ca3a04a9566deb48c29f369feb34211dc",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "MasterMoniGoManiHyperStrategy.py"
+ ]
+}

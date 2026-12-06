@@ -1,0 +1,17 @@
+{
+ "name": "TrailingBuySellStrat",
+ "file": "TrailingBuySellStrat (1).py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "TrailingBuySellStrat (1).py",
+ "sha256": "b612a1e771fee805e36fe89f6aaf4285e7f31aa124afde63d7dc17bf05f476d3",
+ "score": 13,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

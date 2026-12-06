@@ -1,0 +1,19 @@
+{
+ "name": "ADX_OPT",
+ "file": "adx_opt.py",
+ "repo": "Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "url": "https://github.com/Skytraders-Fork/My-Freqtrade-Crypto-Trading-Bot-Files",
+ "commit": "8b8fa1778691cf758f2a00c655b378d74abfb792",
+ "path": "hyperopt/adx_opt.py",
+ "sha256": "fce0526e70565126bc5265fb6a1014da6cac48dc6a890c21e46ba78e1108f601",
+ "score": 7,
+ "grade": "C",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

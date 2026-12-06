@@ -1,0 +1,17 @@
+{
+ "name": "WaveTrend",
+ "file": "wavetrend.py",
+ "repo": "LuaySakr/TradingBot_Freqtrade",
+ "url": "https://github.com/LuaySakr/TradingBot_Freqtrade",
+ "commit": "0ace4cb52cce97af93198ab3e8654d990512bbf4",
+ "path": "user_data/strategies/wavetrend.py",
+ "sha256": "a11471e69abfe8c2997d566f017a222c89d2355ec97b66e46e046b4184c0b688",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

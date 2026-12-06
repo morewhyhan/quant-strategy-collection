@@ -1,0 +1,17 @@
+{
+ "name": "Rsiqui",
+ "file": "Rsiqui.py",
+ "repo": "hammaal/freqstrategies",
+ "url": "https://github.com/hammaal/freqstrategies",
+ "commit": "3e9a76d771d95cbce1425a7e181bbee3ddf3fbad",
+ "path": "Rsiqui.py",
+ "sha256": "db9229e1de1742cebc6c6946b8ee8d1037a412998c2b3177cb9c5c0df9780f1a",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

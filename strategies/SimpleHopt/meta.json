@@ -1,0 +1,20 @@
+{
+ "name": "SimpleHopt",
+ "file": "SimpleHopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "simple-berlinguyinca/SimpleHopt.py",
+ "sha256": "ccdb1c0aae1b57d62773ea9bab33d96f29d241aefe9b3acd25449641b1ef44df",
+ "score": 63,
+ "grade": "B",
+ "params": 3,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SimpleHopt.json",
+  "SimpleHopt.json"
+ ]
+}

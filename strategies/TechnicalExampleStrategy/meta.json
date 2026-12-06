@@ -1,0 +1,17 @@
+{
+ "name": "TechnicalExampleStrategy",
+ "file": "TechnicalExampleStrategy.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/TechnicalExampleStrategy.py",
+ "sha256": "1ab8de0ce70d58ccd5db807b1ff6348d922f2d0571382552a6cc2b81c05d65ed",
+ "score": 59,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

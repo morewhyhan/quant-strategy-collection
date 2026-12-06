@@ -1,0 +1,17 @@
+{
+ "name": "NFI46",
+ "file": "NFI46.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "NFI46.py",
+ "sha256": "75dd03a60094f93fdb1841054c65dc52a8c495f0cccc78652242b3a8a6695cee",
+ "score": 43,
+ "grade": "B",
+ "params": 263,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

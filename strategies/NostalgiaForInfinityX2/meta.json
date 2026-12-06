@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityX2",
+ "file": "NostalgiaForInfinityX2.py",
+ "repo": "obseries/freqtrade-strategy-leveraged",
+ "url": "https://github.com/obseries/freqtrade-strategy-leveraged",
+ "commit": "5a0e2001c6a02830628bacee9d5c1b29101ffe43",
+ "path": "experimental/NostalgiaForInfinityX2.py",
+ "sha256": "fa76b55a012c55d24976573bcc61b4d6739cf7761d89c08f4da3e2e372403f22",
+ "score": 45,
+ "grade": "B",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "ha_strat",
+ "file": "ha_strat.py",
+ "repo": "tjgeirk/freqport",
+ "url": "https://github.com/tjgeirk/freqport",
+ "commit": "88ae80d0a3a45791b0997aa32a775fd49d8a2388",
+ "path": "bot1/strategies/ha_strat.py",
+ "sha256": "bb5ceed52d82816f0a21af3226d8dc9652ed160f7f17f84ed3c2d4a450906230",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

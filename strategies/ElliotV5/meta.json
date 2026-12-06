@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV5",
+ "file": "ElliotV5.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/ElliotV5.py",
+ "sha256": "4f3e3eeef5090df0417f17bf4d78914515b97750fe93892c1167a39d951c7303",
+ "score": 53,
+ "grade": "B",
+ "params": 7,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

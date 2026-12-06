@@ -1,0 +1,17 @@
+{
+ "name": "TankAi",
+ "file": "TankAi.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TankAi.py",
+ "sha256": "d22a24fdc8ce428df5d6631451517468075fa188662c44f0195d7a492f39f793",
+ "score": 47,
+ "grade": "A",
+ "params": 9,
+ "indicators": 10,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

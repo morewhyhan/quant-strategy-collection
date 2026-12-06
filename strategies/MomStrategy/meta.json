@@ -1,0 +1,19 @@
+{
+ "name": "MomStrategy",
+ "file": "MomStrategy.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "MomStrategy.py",
+ "sha256": "2da571c15eaccef45d6e365ba6b44e23f2e66a769a958b24dfb5ea8400ca40ec",
+ "score": 7,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "tabulate"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

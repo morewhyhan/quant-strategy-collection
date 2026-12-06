@@ -1,0 +1,20 @@
+{
+ "name": "hlhb",
+ "file": "hlhb.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "hlhb-huck-loves-her-bucks/hlhb.py",
+ "sha256": "5c83c40eda4cd9994ba92a3ca24f566ece6a68329ea803c78d89db86b9412078",
+ "score": 55,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "hlhb.json",
+  "hlhb.json"
+ ]
+}

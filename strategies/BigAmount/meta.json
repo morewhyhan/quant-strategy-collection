@@ -1,0 +1,17 @@
+{
+ "name": "BigAmount",
+ "file": "big_amount.py",
+ "repo": "ckelsel/freqtrade_result",
+ "url": "https://github.com/ckelsel/freqtrade_result",
+ "commit": "702af048775c9805e2b60d50833cee9b0921b4ca",
+ "path": "strategies/big_amount.py",
+ "sha256": "9f265844f0010b4df780d8117d13c2f010637c1c30012602ee8dc4f6e1efbf2a",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "RSI",
+ "file": "RSI.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "RSI.py",
+ "sha256": "acb5e51ca6984f75e897ddda25986f841dbf591bd2b401a7d26c29d6cde0692b",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

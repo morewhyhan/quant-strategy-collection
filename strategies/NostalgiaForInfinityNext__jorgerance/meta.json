@@ -1,0 +1,17 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityNext.py",
+ "repo": "jorgerance/freqtrade_strategies",
+ "url": "https://github.com/jorgerance/freqtrade_strategies",
+ "commit": "7c3aae9f6bd8fe5764ef7da740c89b359f7b1417",
+ "path": "NostalgiaForInfinityNext.py",
+ "sha256": "2575f8b2c29ce415c80a3f7cca839693816610324af63997198d25725bd07694",
+ "score": 52,
+ "grade": "B",
+ "params": 648,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

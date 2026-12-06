@@ -1,0 +1,17 @@
+{
+ "name": "Freqtrade_backtest_validation_freqtrade1",
+ "file": "Freqtrade_backtest_validation_freqtrade1.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/Freqtrade_backtest_validation_freqtrade1.py",
+ "sha256": "ae24dd7a9a0e51014b6d0a251c8cec71622f2d1a22fa868980af97d2383ad8e1",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

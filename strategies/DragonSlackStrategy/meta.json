@@ -1,0 +1,20 @@
+{
+ "name": "DragonSlackStrategy",
+ "file": "DragonSlackStrategy.py",
+ "repo": "itbaduc/ft_strategy",
+ "url": "https://github.com/itbaduc/ft_strategy",
+ "commit": "6bd8b12c69e4eb6a14904fe490a82104c2452bfd",
+ "path": "core/user_data/strategies/DragonSlackStrategy.py",
+ "sha256": "5e6307d35e9deb04b90dee7274f0f08c8eb10d2f0c1c6eda4bf2132ba5d2d0a9",
+ "score": 61,
+ "grade": "A",
+ "params": 2,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "DragonSlackStrategy.json",
+  "DragonSlackStrategy.json"
+ ]
+}

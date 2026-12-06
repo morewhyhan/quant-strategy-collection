@@ -1,0 +1,19 @@
+{
+ "name": "QuickAdapterV3",
+ "file": "QuickAdapterV3.py",
+ "repo": "coffeecloudgit/freqai-strategies",
+ "url": "https://github.com/coffeecloudgit/freqai-strategies",
+ "commit": "0dc2daadd6b3715c5bb450eba341c95d46a73041",
+ "path": "quickadapter/user_data/strategies/QuickAdapterV3.py",
+ "sha256": "fd6cdb8b21e2c4df3320d481d1d2b2dad74218afcffcd9aa7e6f24699bfe26dd",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Utils.py"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "WTHO",
+ "file": "WTHO.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "WTHO.py",
+ "sha256": "7af6a1aa9c1577d80017db12695551329e3b20b567559e100f5b99394daa7414",
+ "score": 40,
+ "grade": "A",
+ "params": 23,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "WTHO.json",
+  "WTHO.json"
+ ]
+}

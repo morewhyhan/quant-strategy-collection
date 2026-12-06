@@ -1,0 +1,17 @@
+{
+ "name": "MostOfAll",
+ "file": "MostOfAll.py",
+ "repo": "cyberjunky/freqtrade-strategies",
+ "url": "https://github.com/cyberjunky/freqtrade-strategies",
+ "commit": "294d5291a6c13e6e54de3e55cc9c3e0ea72e8c2b",
+ "path": "user_data/strategies/MostOfAll.py",
+ "sha256": "97ce2cc284d857971e28d9c2bf2a701ca19401011310e0703a0d9109227cbf1a",
+ "score": 42,
+ "grade": "B",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

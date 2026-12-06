@@ -1,0 +1,17 @@
+{
+ "name": "BigTrader",
+ "file": "BigTrader.py",
+ "repo": "tolgakaratas/freqtrade-devcontainer",
+ "url": "https://github.com/tolgakaratas/freqtrade-devcontainer",
+ "commit": "1755df3610b02740101e0cd5dd9a69bd64f09477",
+ "path": "user_data/strategies/BigTrader.py",
+ "sha256": "8da7ac7276035e540fffecadf12589138e8329004372b47d78705b5a1cc90117",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "TrendFollowingStrategy",
+ "file": "TrendFollowingStrategy.py",
+ "repo": "alisalavati/freq",
+ "url": "https://github.com/alisalavati/freq",
+ "commit": "3e2e02c1ad04c0615440588910bea799d5999cf4",
+ "path": "user_data/strategies/futures/TrendFollowingStrategy.py",
+ "sha256": "b9204f7a689bddab49e346a519637fa228f471d18adae92f6fec3108ddc295d7",
+ "score": 35,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

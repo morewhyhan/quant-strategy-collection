@@ -1,0 +1,20 @@
+{
+ "name": "OsirisPhantomStrategy",
+ "file": "OsirisPhantomStrategy.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisPhantomStrategy.py",
+ "sha256": "84430b14301cc597cc77457f0fa63a8604a97676268abd34838f6b6fa3cf1d36",
+ "score": 57,
+ "grade": "A",
+ "params": 16,
+ "indicators": 8,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "OsirisPhantomStrategy.json",
+  "OsirisPhantomStrategy.json"
+ ]
+}

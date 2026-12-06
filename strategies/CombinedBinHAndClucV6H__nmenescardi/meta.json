@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucV6H",
+ "file": "05_CombinedBinHAndClucV6H.py",
+ "repo": "nmenescardi/some_freqtrade_stuff",
+ "url": "https://github.com/nmenescardi/some_freqtrade_stuff",
+ "commit": "dc3fa62d1eb0391a0f80eae2d3cd25b5d0d03ab9",
+ "path": "strategies/05_CombinedBinHAndClucV6H.py",
+ "sha256": "1636d30143caa0a406335bc17b0aeb260371f046669a08cc8bcd70967fa6654d",
+ "score": 50,
+ "grade": "B",
+ "params": 15,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

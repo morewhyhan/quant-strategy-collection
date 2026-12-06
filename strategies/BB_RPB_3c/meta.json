@@ -1,0 +1,19 @@
+{
+ "name": "BB_RPB_3c",
+ "file": "BB_RPB_3c.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "BB_RPB_3c.py",
+ "sha256": "d3aba36e52cd747ce6d651c5bfc83209f3c4ab1d7b95ea21366e751835bddd57",
+ "score": 45,
+ "grade": "C",
+ "params": 31,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

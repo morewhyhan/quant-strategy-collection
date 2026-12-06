@@ -1,0 +1,17 @@
+{
+ "name": "cipher1h",
+ "file": "cipher1h.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/cipher1h.py",
+ "sha256": "7bae671bdcaeccd00707da695bcdbc44b33f1e090d55a1199d00c727054d5377",
+ "score": 53,
+ "grade": "B",
+ "params": 26,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

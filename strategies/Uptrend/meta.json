@@ -1,0 +1,17 @@
+{
+ "name": "Uptrend",
+ "file": "Uptrend.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "Uptrend.py",
+ "sha256": "db33d69c36222899fc489a2b77eca0f05c4e06969b26e9d205e272910e2dbd9f",
+ "score": 42,
+ "grade": "B",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

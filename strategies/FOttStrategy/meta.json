@@ -1,0 +1,17 @@
+{
+ "name": "FOttStrategy",
+ "file": "FOttStrategy.py",
+ "repo": "sofasurvivor/Freqtradestrategies",
+ "url": "https://github.com/sofasurvivor/Freqtradestrategies",
+ "commit": "dbd5b0b21cfbf5ee80588d37458ace2467b7f8a4",
+ "path": "user_data/strategies/futures/FOttStrategy.py",
+ "sha256": "6e7dd4802915f6952c9f7be6b5fe9840d1c894a89476e1b274fb163b096d930e",
+ "score": 32,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

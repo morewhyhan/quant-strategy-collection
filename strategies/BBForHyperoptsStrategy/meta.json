@@ -1,0 +1,17 @@
+{
+ "name": "BBForHyperoptsStrategy",
+ "file": "bbrsi_for_hyperopts.py",
+ "repo": "weaver-viii/freqtrade-1",
+ "url": "https://github.com/weaver-viii/freqtrade-1",
+ "commit": "7c3c417a95bdf9008b88a7369f42e7858d95b6de",
+ "path": "user_data/strategies/bbrsi_for_hyperopts.py",
+ "sha256": "949cd2954d39e7d36856eb1fbcd473eacb9c709002bb31d44e5eb9060b7a10d7",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

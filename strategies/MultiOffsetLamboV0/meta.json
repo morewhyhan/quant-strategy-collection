@@ -1,0 +1,17 @@
+{
+ "name": "MultiOffsetLamboV0",
+ "file": "MultiOffsetLamboV0.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/MultiOffsetLamboV0.py",
+ "sha256": "8aef3c343ad17c2d75517b9f1a48597152a7d09e745244989140a879d11a72d6",
+ "score": 39,
+ "grade": "B",
+ "params": 16,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

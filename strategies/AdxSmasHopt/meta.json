@@ -1,0 +1,20 @@
+{
+ "name": "AdxSmasHopt",
+ "file": "AdxSmasHopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "adxsmas-berlinguyinca/AdxSmasHopt.py",
+ "sha256": "78c7b718bb398cb81ef798562b41c60d62db6fe4d007baf75421747c291ec61a",
+ "score": 54,
+ "grade": "B",
+ "params": 1,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "AdxSmasHopt.json",
+  "AdxSmasHopt.json"
+ ]
+}

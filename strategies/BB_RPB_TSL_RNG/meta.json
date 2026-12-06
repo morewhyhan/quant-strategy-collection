@@ -1,0 +1,17 @@
+{
+ "name": "BB_RPB_TSL_RNG",
+ "file": "BB_RPB_TSL_RNG.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "BB_RPB_TSL_RNG.py",
+ "sha256": "841148b7f976afeebb82d91feb1428f1a8c9e26e9e74257ab658ef90e9f5104b",
+ "score": 53,
+ "grade": "B",
+ "params": 36,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

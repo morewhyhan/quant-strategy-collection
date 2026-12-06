@@ -1,0 +1,17 @@
+{
+ "name": "wtc",
+ "file": "wtc.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/wtc.py",
+ "sha256": "2c6eb18b23ddf6f1e2b301df3a49d7a5de7e661f3726164f451cb429d716c3f5",
+ "score": 53,
+ "grade": "B",
+ "params": 12,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

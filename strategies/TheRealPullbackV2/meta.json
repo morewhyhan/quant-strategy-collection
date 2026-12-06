@@ -1,0 +1,17 @@
+{
+ "name": "TheRealPullbackV2",
+ "file": "TheRealPullbackV2.py",
+ "repo": "GeorgeMurAlkh/freqtrade-stuff",
+ "url": "https://github.com/GeorgeMurAlkh/freqtrade-stuff",
+ "commit": "c9dc4bc74738080d643009bb31d57c3920904176",
+ "path": "user_data/strategies/TheRealPullbackV2.py",
+ "sha256": "631a50d574af0e0cb36a3cb538c4abe04614c4dcbf7afbfd2d8efc5bb97a19fc",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

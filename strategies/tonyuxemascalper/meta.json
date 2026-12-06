@@ -1,0 +1,17 @@
+{
+ "name": "tonyuxemascalper",
+ "file": "tonyuxemascalper.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "tonyuxemascalper.py",
+ "sha256": "d33f47d39a9388d8bd3feda4a3fd318bf33dba8d3d12f218d7ce7452fee74072",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "BBRSI4cust",
+ "file": "BBRSI4cust.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BBRSI4cust.py",
+ "sha256": "1ad9367b43fbf398c6ab05e4bf5d5cd122baa27b0dff8f87a6d255004b740cce",
+ "score": 31,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

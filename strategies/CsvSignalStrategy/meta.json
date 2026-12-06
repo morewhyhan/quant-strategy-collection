@@ -1,0 +1,17 @@
+{
+ "name": "CsvSignalStrategy",
+ "file": "CsvSignalStrategy.py",
+ "repo": "skks11/freqtrade-scoring",
+ "url": "https://github.com/skks11/freqtrade-scoring",
+ "commit": "89e366b2645363603cf7f379745308d9add42292",
+ "path": "strategies/CsvSignalStrategy.py",
+ "sha256": "02929d1f823aa37ccc89f4daed7dfe5e0d1bb1baa643baaed0e084a26f4e54de",
+ "score": 27,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

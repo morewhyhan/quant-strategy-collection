@@ -1,0 +1,17 @@
+{
+ "name": "M3GainersTrend",
+ "file": "M3GainersTrend.py",
+ "repo": "t734070824/m3_freqtrade_deepseek_crypto_top",
+ "url": "https://github.com/t734070824/m3_freqtrade_deepseek_crypto_top",
+ "commit": "0c00da515496df0e4ac7a6ac494e8eb146ac0502",
+ "path": "freqtrade/user_data/strategies/M3GainersTrend.py",
+ "sha256": "f376dc48cbbc21b8ee297d6b80702db8eab6d4b879f54bc1e599c91d3fa12a8d",
+ "score": 62,
+ "grade": "A",
+ "params": 0,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

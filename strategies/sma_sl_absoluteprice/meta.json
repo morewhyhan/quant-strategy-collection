@@ -1,0 +1,17 @@
+{
+ "name": "sma_sl_absoluteprice",
+ "file": "sma_sl_absoluteprice.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "customstoploss_examples/sma_sl_absoluteprice.py",
+ "sha256": "434374cd2323b9bf55f2b603086099f5063961f2a1b0465a8fea0658b25878fb",
+ "score": 52,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

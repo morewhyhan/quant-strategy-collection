@@ -1,0 +1,19 @@
+{
+ "name": "S2MomentumRotation",
+ "file": "S2MomentumRotation.py",
+ "repo": "toolazytoname/Sentinel",
+ "url": "https://github.com/toolazytoname/Sentinel",
+ "commit": "76edc3ad7718d38dbcdcb72dbb238065ee3f5a80",
+ "path": "deploy/user_data/strategies/S2MomentumRotation.py",
+ "sha256": "b23e03bff766b7401efc0e278f087e8adb38607e453bddca4f8a3b6803dc8f49",
+ "score": 60,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "base.py"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "flawless_lambo",
+ "file": "flawless_lambo.py",
+ "repo": "notoriousBLP/freqtrade_and_freqtrade_accessories",
+ "url": "https://github.com/notoriousBLP/freqtrade_and_freqtrade_accessories",
+ "commit": "a9a0a5c53ed47c8fec0c163265cc6184f4e5e9d1",
+ "path": "strategies/flawless_lambo.py",
+ "sha256": "11abf255c4cb9e39f2e3e317a4e2b6c404dedcb14ae330d3179cb24a0037fc90",
+ "score": 44,
+ "grade": "B",
+ "params": 2,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

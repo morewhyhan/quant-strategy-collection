@@ -1,0 +1,17 @@
+{
+ "name": "macd_strategy",
+ "file": "macd_short.py",
+ "repo": "The0ps/stuff",
+ "url": "https://github.com/The0ps/stuff",
+ "commit": "0ec8e855e8c184472c1f4a170f0256cdc2356b9d",
+ "path": "freq/macd_short.py",
+ "sha256": "db310f47c5d4ab71870011af34d357854fe07a2bad2074a6a1e3231a35a3f992",
+ "score": 29,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

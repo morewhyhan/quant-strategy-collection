@@ -1,0 +1,17 @@
+{
+ "name": "Obelisk_Ichimoku_ZEMA_v1",
+ "file": "obelisk_ichimoku.py",
+ "repo": "nvmh0103/trading-bot",
+ "url": "https://github.com/nvmh0103/trading-bot",
+ "commit": "a3a4ec558ce35888836ee14ae61d2ae75c83be00",
+ "path": "user_data/strategies/obelisk_ichimoku.py",
+ "sha256": "6f1600a0476be8bed9625cc16784e778ad1639fa4e187cbb9675734a636f8f2d",
+ "score": 56,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

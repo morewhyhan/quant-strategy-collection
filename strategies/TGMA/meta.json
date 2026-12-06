@@ -1,0 +1,20 @@
+{
+ "name": "TGMA",
+ "file": "TGMA.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TGMA.py",
+ "sha256": "cb9ef4e2984a27ff7e094920732ef0be1e26d1f97bf09a2723674f5e76d2bd41",
+ "score": 33,
+ "grade": "B",
+ "params": 26,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "TGMA.json",
+  "TGMA.json"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "VGMStrategy",
+ "file": "vgm_strategy.py",
+ "repo": "jaredrsommer/VGM-Risk-Engine",
+ "url": "https://github.com/jaredrsommer/VGM-Risk-Engine",
+ "commit": "705df5c9c564ec111f278838ef30557149094e21",
+ "path": "freqtrade/vgm_strategy.py",
+ "sha256": "ad55c16b6794b3ca53636536e0d6641be366b6cab3ddf3afbfcba5a2e094afca",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

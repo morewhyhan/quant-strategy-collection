@@ -1,0 +1,17 @@
+{
+ "name": "WTDMIPRICEDCAStrategyFuture",
+ "file": "ADX_PRICE_WTDCA_Strategy_Future.py",
+ "repo": "LazyPigPig/freqtrade-grid",
+ "url": "https://github.com/LazyPigPig/freqtrade-grid",
+ "commit": "d09269e25df6096c0f48133265fa1db91a9b9310",
+ "path": "user_data/strategies/ADX_PRICE_WTDCA_Strategy_Future.py",
+ "sha256": "0d13fd37237b554867ce9682de1b6d39e50a11b850a55dd123bccdb7c78b9da5",
+ "score": 72,
+ "grade": "A",
+ "params": 5,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

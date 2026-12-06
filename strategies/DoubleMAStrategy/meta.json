@@ -1,0 +1,19 @@
+{
+ "name": "DoubleMAStrategy",
+ "file": "DoubleMAStrategy.py",
+ "repo": "adrmarabuco/projeto-deeplearning-2024.2",
+ "url": "https://github.com/adrmarabuco/projeto-deeplearning-2024.2",
+ "commit": "2b4761b9d4885a6657cf73da8ca5c3a62e892e2a",
+ "path": "lab/user_data/strategies/DoubleMAStrategy.py",
+ "sha256": "3aa7d8205d1cb002b9aab106bb87e509ebf199eb5c902ea680d902a8235e4454",
+ "score": 11,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "mlflow"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

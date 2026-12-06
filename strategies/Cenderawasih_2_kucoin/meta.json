@@ -1,0 +1,17 @@
+{
+ "name": "Cenderawasih_2_kucoin",
+ "file": "Cenderawasih_2_kucoin.py",
+ "repo": "stash86/MultiMA_TSL",
+ "url": "https://github.com/stash86/MultiMA_TSL",
+ "commit": "07265bb3707e1a75526c84a2dc7f910861789b5f",
+ "path": "user_data/strategies/Cenderawasih_kucoin/Cenderawasih_2_kucoin.py",
+ "sha256": "ff7dc06bfb4a2999afbfdd96ef5cd109d005e3a7e4e9fbda1d9826ed56e6f462",
+ "score": 66,
+ "grade": "B",
+ "params": 10,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

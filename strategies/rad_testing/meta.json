@@ -1,0 +1,17 @@
+{
+ "name": "rad_testing",
+ "file": "radtest.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "radtest.py",
+ "sha256": "174d5236f8216ece07e6fae0b04eaabee8d82fb1ae9ae27be11082bb81b5b463",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

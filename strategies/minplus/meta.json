@@ -1,0 +1,17 @@
+{
+ "name": "minplus",
+ "file": "minplus.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "minplus.py",
+ "sha256": "9419fcefb94e0dd790a91219d9f02dc8fbb07b0f15fb1e3b0741c4d7ecf81360",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

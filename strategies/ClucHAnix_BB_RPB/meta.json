@@ -1,0 +1,20 @@
+{
+ "name": "ClucHAnix_BB_RPB",
+ "file": "ClucHAnix_BB_RPB.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "ClucHAnix_BB_RPB.py",
+ "sha256": "364e1b08627adf540c31da9048ff8804e5d746a34e0efbc7cd50b1441388471b",
+ "score": 45,
+ "grade": "C",
+ "params": 42,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "py3cw",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

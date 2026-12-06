@@ -1,0 +1,17 @@
+{
+ "name": "obonly",
+ "file": "obnly.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "obnly.py",
+ "sha256": "35de2d23c8dc7746a4ee6351b2c235edf0e66318a214bf1469590c91f5bf095e",
+ "score": 40,
+ "grade": "B",
+ "params": 30,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

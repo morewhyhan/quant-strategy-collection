@@ -1,0 +1,17 @@
+{
+ "name": "OsirisPrimus",
+ "file": "OsirisPrimus.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisPrimus.py",
+ "sha256": "8c67b596645336b1ccce4c72537188dc36f5c13548aef0b3bd72e68580cc0992",
+ "score": 40,
+ "grade": "A",
+ "params": 9,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

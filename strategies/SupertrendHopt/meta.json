@@ -1,0 +1,20 @@
+{
+ "name": "SupertrendHopt",
+ "file": "SupertrendHopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "supertrend-soriano/SupertrendHopt.py",
+ "sha256": "2c59150dfb02b755851372733f14c11ffaa8e47a4a38da5ef3dcc4c462d0b66a",
+ "score": 66,
+ "grade": "B",
+ "params": 12,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SupertrendHopt.json",
+  "SupertrendHopt.json"
+ ]
+}

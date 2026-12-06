@@ -1,0 +1,17 @@
+{
+ "name": "S1_HFT_Conservative_MicroTrend_Scalper",
+ "file": "S1_HFT_Conservative_MicroTrend_Scalper.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S1_HFT_Conservative_MicroTrend_Scalper.py",
+ "sha256": "5d9ed9ad11e168cae12b9f13a385f4671cb5a48620199c46b1584abca806d8e5",
+ "score": 50,
+ "grade": "A",
+ "params": 9,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

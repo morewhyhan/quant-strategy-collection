@@ -1,0 +1,17 @@
+{
+ "name": "EliteScalper5m",
+ "file": "EliteScalper5m.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jimmyfsm_KERRIGAN-Trading-Lab/EliteScalper5m.py",
+ "sha256": "333afd327d3a5cfe992908b662b5f054a01932b99f14420f0ad62c0924d1d2b9",
+ "score": 19,
+ "grade": "A",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

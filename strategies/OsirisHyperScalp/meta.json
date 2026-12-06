@@ -1,0 +1,17 @@
+{
+ "name": "OsirisHyperScalp",
+ "file": "OsirisHyperScalp.py",
+ "repo": "lythanh24/OSIRIS_TRADE",
+ "url": "https://github.com/lythanh24/OSIRIS_TRADE",
+ "commit": "fe3c09567f3798d1cad6d7a306fa4f6131d91e17",
+ "path": "user_data/strategies/OsirisHyperScalp.py",
+ "sha256": "8220dbec215acf7e3af07f733adde87e4f087c26ef3ddbb3c204361951639517",
+ "score": 56,
+ "grade": "A",
+ "params": 20,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

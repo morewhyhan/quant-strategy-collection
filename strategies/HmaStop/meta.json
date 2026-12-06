@@ -1,0 +1,17 @@
+{
+ "name": "HmaStop",
+ "file": "hma_stop.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "hma_stop.py",
+ "sha256": "2b095c3366bb18283f1b98ea5c52aadfd50e0f62f72c7f0dc5943db2ff458dea",
+ "score": 32,
+ "grade": "B",
+ "params": 1,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

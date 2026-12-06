@@ -1,0 +1,17 @@
+{
+ "name": "sarhma",
+ "file": "sarhma.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "sarhma.py",
+ "sha256": "235f07eaf7b8a45f9c9cf760aeb5bbc929c2521c904c1968719bb04618b380b9",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

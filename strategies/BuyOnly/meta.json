@@ -1,0 +1,17 @@
+{
+ "name": "BuyOnly",
+ "file": "BuyOnly.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "BuyOnly.py",
+ "sha256": "d6c39fd69ca233363fab0ec408835f0a87bf532ae36229d55149c57d52459ff7",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

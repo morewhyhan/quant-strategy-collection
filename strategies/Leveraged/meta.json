@@ -1,0 +1,17 @@
+{
+ "name": "Leveraged",
+ "file": "Leveraged.py",
+ "repo": "obseries/freqtrade-strategy-leveraged",
+ "url": "https://github.com/obseries/freqtrade-strategy-leveraged",
+ "commit": "5a0e2001c6a02830628bacee9d5c1b29101ffe43",
+ "path": "Leveraged.py",
+ "sha256": "a1a39b62e072621c7be2927c6d484f4d3a68974540eda839e1a76e3e071f672f",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

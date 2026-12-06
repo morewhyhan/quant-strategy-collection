@@ -1,0 +1,17 @@
+{
+ "name": "FullyDynamicStrategy",
+ "file": "FullyDynamicStrategy.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/ynstf_Good-Freqtrade-Strategies/FullyDynamicStrategy.py",
+ "sha256": "fa962b82d751e038403a538ce4bdae039f5ac140581be229f4f183cf31bb2e7f",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "GKD_PFE",
+ "file": "GKD_PFE.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "GKD_PFE.py",
+ "sha256": "9b43ed30630f31f6428edef3d177a7b66916aeff76d07ef93a7e30e64ae47515",
+ "score": 23,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

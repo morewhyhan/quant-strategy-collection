@@ -1,0 +1,17 @@
+{
+ "name": "BackTestStrategy",
+ "file": "BackTestStrategy.py",
+ "repo": "tylerthebuildor/freqtrade-now",
+ "url": "https://github.com/tylerthebuildor/freqtrade-now",
+ "commit": "74723d4197fcca6a63dc7e2e54a690ad4082ca68",
+ "path": "config/BackTestStrategy.py",
+ "sha256": "bd97dac9c1af3bffde54e0cd1c51dedd13511a3a9d5f20f6f03d2c5eb1b6be84",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

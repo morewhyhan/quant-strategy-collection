@@ -1,0 +1,17 @@
+{
+ "name": "Diamond",
+ "file": "Diamond.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/Diamond.py",
+ "sha256": "df91b86b17238cc6dd03734fffc595c6693bb1bc9eee5d069eb707d59cd61312",
+ "score": 36,
+ "grade": "B",
+ "params": 8,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

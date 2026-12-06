@@ -1,0 +1,21 @@
+{
+ "name": "ARp",
+ "file": "ARp.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/ARp/user_data/strategies/ARp.py",
+ "sha256": "abddc7a6c17b8941cfd3acfb22a5cb13d73adeda0500e8c63095f180d8382b75",
+ "score": 40,
+ "grade": "A",
+ "params": 6,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "binance_kline_provider.py",
+  "ARp.json",
+  "ARp.json"
+ ]
+}

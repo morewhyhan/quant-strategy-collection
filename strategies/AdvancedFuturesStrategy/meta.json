@@ -1,0 +1,17 @@
+{
+ "name": "AdvancedFuturesStrategy",
+ "file": "AdvancedFuturesStrategy.py",
+ "repo": "ACodePorter/freqtrade-future",
+ "url": "https://github.com/ACodePorter/freqtrade-future",
+ "commit": "9f893bf7705126689dec8740dbec196a7a3b0def",
+ "path": "user_data/strategies/AdvancedFuturesStrategy.py",
+ "sha256": "f85ab5081b8b263b3e6db300ece551979705ab4eafeaa418c17d6cf66d55dd63",
+ "score": 80,
+ "grade": "A",
+ "params": 7,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

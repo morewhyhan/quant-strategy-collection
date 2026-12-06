@@ -1,0 +1,17 @@
+{
+ "name": "strato",
+ "file": "strato.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "strato.py",
+ "sha256": "334bbfffa3124339c13125bebb42c9875d0c7f89ae3f86d24b9acf3d4afee583",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "trendOHCL001",
+ "file": "trendOHCL001.py",
+ "repo": "botum/trendline-indicator",
+ "url": "https://github.com/botum/trendline-indicator",
+ "commit": "cb92456deebb3fcc6422094296bc1813909195ec",
+ "path": "user_data/strategies/trendOHCL001.py",
+ "sha256": "8312ddb307054c6218cc7e4e9a22544bba1966ec1173435587f25cde44cab307",
+ "score": 7,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

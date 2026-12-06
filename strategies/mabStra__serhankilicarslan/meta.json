@@ -1,0 +1,17 @@
+{
+ "name": "mabStra",
+ "file": "mabStra.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/mabStra.py",
+ "sha256": "a7796af206e8a84718ebfe09d2a29323a414dab9cbe9a07829162ff3d7b61888",
+ "score": 46,
+ "grade": "B",
+ "params": 10,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

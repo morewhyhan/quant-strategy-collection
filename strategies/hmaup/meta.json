@@ -1,0 +1,17 @@
+{
+ "name": "hmaup",
+ "file": "hma_up.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "hma_up.py",
+ "sha256": "9729ffba5068cb60b8a3b6c4b2e9c193307f665dbc1c421d1bf55a873f4581c4",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

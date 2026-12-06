@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNext",
+ "file": "NostalgiaForInfinityNext.py",
+ "repo": "Mandark-droid/EverGetChandelierExit",
+ "url": "https://github.com/Mandark-droid/EverGetChandelierExit",
+ "commit": "9f6a39db6065d55f50ed898cb0b8f9f5ed4db187",
+ "path": "legacy/NostalgiaForInfinityNext.py",
+ "sha256": "2576444bdfee47d0d33003e69365a0c5af899dccc04616af1078e8e85c13e358",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

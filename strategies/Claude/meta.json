@@ -1,0 +1,20 @@
+{
+ "name": "Claude",
+ "file": "Claude.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/claude/user_data/strategies/Claude.py",
+ "sha256": "98665b14dc9ed4748866522e26f2c196f4b5e55cefb939b974a2fb419e425e58",
+ "score": 52,
+ "grade": "A",
+ "params": 11,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "Claude.json",
+  "Claude.json"
+ ]
+}

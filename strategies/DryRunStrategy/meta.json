@@ -1,0 +1,17 @@
+{
+ "name": "DryRunStrategy",
+ "file": "DryRunStrategy.py",
+ "repo": "tylerthebuildor/freqtrade-now",
+ "url": "https://github.com/tylerthebuildor/freqtrade-now",
+ "commit": "74723d4197fcca6a63dc7e2e54a690ad4082ca68",
+ "path": "config/DryRunStrategy.py",
+ "sha256": "6b8d6473d068192904a9effd708fbaea377ed19b90b6b886d1dc52ffa500854d",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

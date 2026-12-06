@@ -1,0 +1,19 @@
+{
+ "name": "ChanStructStrategy",
+ "file": "ChanStructStrategy.py",
+ "repo": "beatyman/freqtradeX",
+ "url": "https://github.com/beatyman/freqtradeX",
+ "commit": "e5c7478db84b1a9f2037b270449f447f6d01e0eb",
+ "path": "user_data/strategies/ChanStructStrategy.py",
+ "sha256": "54781a3ec15be79cd3ddf55d0dde0d84d2004ff4660ab7a10ea3f66ea053595d",
+ "score": 41,
+ "grade": "C",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "Common"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

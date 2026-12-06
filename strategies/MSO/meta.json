@@ -1,0 +1,17 @@
+{
+ "name": "MSO",
+ "file": "MSO.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "MSO.py",
+ "sha256": "7f29ddd93ea9849ea18cc71f36b599ca0f525196de4f5baa5b0dbea8b642c4a6",
+ "score": 33,
+ "grade": "A",
+ "params": 7,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

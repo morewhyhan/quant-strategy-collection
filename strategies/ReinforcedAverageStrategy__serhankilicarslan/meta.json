@@ -1,0 +1,17 @@
+{
+ "name": "ReinforcedAverageStrategy",
+ "file": "ReinforcedAverageStrategy.py",
+ "repo": "serhankilicarslan/freqtrade-bot",
+ "url": "https://github.com/serhankilicarslan/freqtrade-bot",
+ "commit": "3369a901620db1e2a6a548dfbfd5dcb13d9455ca",
+ "path": "user_data/strategies/berlinguyinca/ReinforcedAverageStrategy.py",
+ "sha256": "9fb9bec08a64b96822d3219baa7f6efc3a000cad999afc9d18f27ef532a4c773",
+ "score": 39,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

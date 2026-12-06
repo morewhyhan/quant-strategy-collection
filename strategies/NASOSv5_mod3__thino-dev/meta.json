@@ -1,0 +1,17 @@
+{
+ "name": "NASOSv5_mod3",
+ "file": "NASOSv5_mod3.py",
+ "repo": "thino-dev/Freqtrade_Strategies",
+ "url": "https://github.com/thino-dev/Freqtrade_Strategies",
+ "commit": "87e28f8f32c36dd18f1264eecdbbc3cf2da478b0",
+ "path": "NASOSv5/NASOSv5_mod3.py",
+ "sha256": "c2474a25b494cccf3860dfdd60ffd51e00d7b593c109fc78f7b534661abc0342",
+ "score": 46,
+ "grade": "B",
+ "params": 18,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "adaptive",
+ "file": "adaptive.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "adaptive.py",
+ "sha256": "2fa1c2695efd554fe9f9ab509b6354bfb2a4c0fdbdca7ef3f1ec7a2373eff0b8",
+ "score": 32,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

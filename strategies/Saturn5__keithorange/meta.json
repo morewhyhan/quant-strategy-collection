@@ -1,0 +1,17 @@
+{
+ "name": "Saturn5",
+ "file": "Saturn5.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "Saturn5.py",
+ "sha256": "5091b39be9a9bcbe1d4f19b1a89e64335e6391baeaf174a081463179d0438113",
+ "score": 26,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

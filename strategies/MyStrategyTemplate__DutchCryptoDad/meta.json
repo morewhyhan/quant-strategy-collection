@@ -1,0 +1,17 @@
+{
+ "name": "MyStrategyTemplate",
+ "file": "MyStrategyTemplate.py",
+ "repo": "DutchCryptoDad/FreqtradeBotStrategyDevelopmentForBeginners",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeBotStrategyDevelopmentForBeginners",
+ "commit": "b33f25be6c3b7cb5cded65e37fcb25e6c5365d71",
+ "path": "MyStrategyTemplate.py",
+ "sha256": "d66b88b063f815649e4c91b28892aee310052c60b3d3fd82c30036dd2b1f3a2e",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

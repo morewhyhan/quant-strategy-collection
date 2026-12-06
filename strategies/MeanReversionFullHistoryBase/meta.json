@@ -1,0 +1,17 @@
+{
+ "name": "MeanReversionFullHistoryBase",
+ "file": "MeanReversionFullHistoryStrategy.py",
+ "repo": "xrunmasterx/freqtrade-cn",
+ "url": "https://github.com/xrunmasterx/freqtrade-cn",
+ "commit": "c52b326252546f6988abe7c87ff3910ede63a5e2",
+ "path": "ft_userdata/user_data/strategies/MeanReversionFullHistoryStrategy.py",
+ "sha256": "e32937b4f67dd0e233b090ba3533a5f8a388df00e4259f00e38550531e7d6975",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

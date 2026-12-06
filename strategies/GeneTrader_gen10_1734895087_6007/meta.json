@@ -1,0 +1,17 @@
+{
+ "name": "GeneTrader_gen10_1734895087_6007",
+ "file": "GeneTrader_gen10_1734895087_6007.py",
+ "repo": "imsatoshi/GeneTrader",
+ "url": "https://github.com/imsatoshi/GeneTrader",
+ "commit": "20053ba673a58976d5f5ab05cb2ec09018cbfd96",
+ "path": "daily_results/20241223/gen10/GeneTrader_gen10_1734895087_6007.py",
+ "sha256": "cf46b4b7fec71d508e69ce588c54bbc4af6856652c662d8ef2cc7ea9d7075819",
+ "score": 54,
+ "grade": "A",
+ "params": 45,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

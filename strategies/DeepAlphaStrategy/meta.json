@@ -1,0 +1,17 @@
+{
+ "name": "DeepAlphaStrategy",
+ "file": "example_strategy.py",
+ "repo": "stefanoviana/deepalpha",
+ "url": "https://github.com/stefanoviana/deepalpha",
+ "commit": "b31d0a1b321262dcb2576ca8b706ebbd90808085",
+ "path": "freqai-plugin/example_strategy.py",
+ "sha256": "5392787259a70ef4cdab0379c25efbda970c6f379c35cb530efe4133be3fbfe8",
+ "score": 60,
+ "grade": "A",
+ "params": 4,
+ "indicators": 9,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Obelisk_Ichimoku_ZEMA_v1",
+ "file": "Obelisk_Ichimoku_ZEMA_v1.py",
+ "repo": "ASGDLO/stra",
+ "url": "https://github.com/ASGDLO/stra",
+ "commit": "1fe19b8f18d545a7f4896d0e3bb46ac2cbe6b770",
+ "path": "Obelisk_Ichimoku_ZEMA_v1.py",
+ "sha256": "b9b09d98db1e04561c9ad64b198f16453bb10e7f51a3f0ac550b2979b522c10b",
+ "score": 33,
+ "grade": "B",
+ "params": 4,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

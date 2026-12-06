@@ -1,0 +1,17 @@
+{
+ "name": "HarmonicPatternsStrategy",
+ "file": "harmonic_patterns_strategy.py",
+ "repo": "prmts23/deneme",
+ "url": "https://github.com/prmts23/deneme",
+ "commit": "73165501b4e78707a4b4ba9de822593e3bae0fbc",
+ "path": "harmonic_patterns_strategy.py",
+ "sha256": "998f4e93d0cf21ce47eeb3a2f4106fd2f87e9767841a27b330605b9e42efe91d",
+ "score": 26,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

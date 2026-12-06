@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityX7",
+ "file": "NostalgiaForInfinityX7.py",
+ "repo": "Michalo303/TradeBot1",
+ "url": "https://github.com/Michalo303/TradeBot1",
+ "commit": "ba137e66c2d4a30b66d4889cfe779818fffee978",
+ "path": "user_data/strategies/NostalgiaForInfinityX7.py",
+ "sha256": "3487c7414acbe3f6476552134b342f1853cd29ab4c3bd5f652c2d60e67c84559",
+ "score": 40,
+ "grade": "C",
+ "params": 0,
+ "indicators": 12,
+ "legacy_api": false,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

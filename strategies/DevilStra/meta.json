@@ -1,0 +1,17 @@
+{
+ "name": "DevilStra",
+ "file": "DevilStra.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/DevilStra.py",
+ "sha256": "854299809febb5fed87295d70aed29f991af159ad224bfee902ce74b0e8b01ed",
+ "score": 65,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

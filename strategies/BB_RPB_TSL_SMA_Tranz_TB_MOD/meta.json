@@ -1,0 +1,19 @@
+{
+ "name": "BB_RPB_TSL_SMA_Tranz_TB_MOD",
+ "file": "BB_RPB_TSL_SMA_Tranz.py",
+ "repo": "liquidmind313/freqtrade-algos",
+ "url": "https://github.com/liquidmind313/freqtrade-algos",
+ "commit": "34b2240e20e7a27cc394b75b81d36c01cf5c8b9b",
+ "path": "BB_RPB_TSL_SMA_Tranz.py",
+ "sha256": "283cd08edb43dad065f56380b32b06c71fef05b2b11f7ca53a53f12eb48a30fd",
+ "score": 52,
+ "grade": "C",
+ "params": 481,
+ "indicators": 15,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

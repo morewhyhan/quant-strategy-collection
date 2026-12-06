@@ -1,0 +1,17 @@
+{
+ "name": "NotAnotherSMAOffSetStrategy_V2",
+ "file": "NotAnotherSMAOffSetStrategy_V2.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/NotAnotherSMAOffSetStrategy_V2.py",
+ "sha256": "ac6d474404209820ac691578d775d754655fd78e270301f42995a73caaf86aa2",
+ "score": 46,
+ "grade": "B",
+ "params": 10,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

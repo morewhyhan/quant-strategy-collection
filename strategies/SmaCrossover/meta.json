@@ -1,0 +1,17 @@
+{
+ "name": "SmaCrossover",
+ "file": "SmaCrossover.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "golden-death-cross/SmaCrossover.py",
+ "sha256": "77871c972995bd7729862f222dcff3193eea9a7a60a0792c5d5353eaa3984dd0",
+ "score": 48,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "ClucHAnix_5m1",
+ "file": "ClucHAnix_5mTB1.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "ClucHAnix_5mTB1.py",
+ "sha256": "b360b019fc39aa4b21ec35e88f75d9db03536aa79aeae24f4c30976bd109492b",
+ "score": 50,
+ "grade": "B",
+ "params": 12,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

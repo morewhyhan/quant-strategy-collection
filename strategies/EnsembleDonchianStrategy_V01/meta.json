@@ -1,0 +1,17 @@
+{
+ "name": "EnsembleDonchianStrategy_V01",
+ "file": "EnsembleDonchianStrategy_V01.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/jtscwhitney_freqtrade-strategy-lab/EnsembleDonchianStrategy_V01.py",
+ "sha256": "4b3f1f2563c5af6ea8c9dc47e799fc4f0d821278e00500cb6a1aa134f64f97cc",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

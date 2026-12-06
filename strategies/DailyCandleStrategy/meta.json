@@ -1,0 +1,17 @@
+{
+ "name": "DailyCandleStrategy",
+ "file": "bullish_day_strategy.py",
+ "repo": "henryle97/freqtrade_strategy",
+ "url": "https://github.com/henryle97/freqtrade_strategy",
+ "commit": "d7eab093755c4f8dfaff009fe9861938ac0b1372",
+ "path": "user_data_daily/strategies/bullish_day_strategy.py",
+ "sha256": "96022434c995d26b3d1ca76d37c2af297bc720a16e0432084598440987755174",
+ "score": 34,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

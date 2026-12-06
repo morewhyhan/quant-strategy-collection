@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHClucAndMADV9",
+ "file": "CombinedBinHClucAndMADV9.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/CombinedBinHClucAndMADV9.py",
+ "sha256": "028e67be5dbe1e5a38d1d46169f8c1674a23dc51d5d399227c881937d2522150",
+ "score": 54,
+ "grade": "A",
+ "params": 24,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

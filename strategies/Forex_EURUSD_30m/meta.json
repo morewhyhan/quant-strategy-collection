@@ -1,0 +1,17 @@
+{
+ "name": "Forex_EURUSD_30m",
+ "file": "Forex_EURUSD_30m.py",
+ "repo": "fridary/algo-trading-academy",
+ "url": "https://github.com/fridary/algo-trading-academy",
+ "commit": "e14d3df79992b3558c15ee24ada5003a897d6e51",
+ "path": "user_data/strategies/Forex_EURUSD_30m.py",
+ "sha256": "fa874759e3b7b19b356e88ebf8d7f054f1dd52c013646b7f7ec1f490ed61f2ce",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

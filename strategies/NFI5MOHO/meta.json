@@ -1,0 +1,17 @@
+{
+ "name": "NFI5MOHO",
+ "file": "NFI5MOHO.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "NFI5MOHO.py",
+ "sha256": "0d413291622df8061a833d3a6bf65fbfd28731b4c721fdbbcdf53de9acc61447",
+ "score": 42,
+ "grade": "B",
+ "params": 195,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

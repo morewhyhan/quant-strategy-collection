@@ -1,0 +1,21 @@
+{
+ "name": "ClucHAnix_BB_RPB_MOD",
+ "file": "ClucHAnix_BB_RPB.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/ClucHAnix_BB_RPB.py",
+ "sha256": "4d71e1469b844764c40aec90bc3be1a45b153429ce43ad498157f72b827b1876",
+ "score": 45,
+ "grade": "C",
+ "params": 47,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ClucHAnix_BB_RPB.json"
+ ]
+}

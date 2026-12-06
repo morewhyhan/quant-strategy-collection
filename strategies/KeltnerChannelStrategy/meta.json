@@ -1,0 +1,17 @@
+{
+ "name": "KeltnerChannelStrategy",
+ "file": "KeltnerChannelStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/KeltnerChannelStrategy.py",
+ "sha256": "e13264b76b02048cecbebae8d0afa0472e9076ea2c504d6ac663734fe74ea769",
+ "score": 37,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

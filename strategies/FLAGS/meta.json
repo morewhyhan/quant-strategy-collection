@@ -1,0 +1,20 @@
+{
+ "name": "FLAGS",
+ "file": "FLAGS.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Experiences/FLAGS/user_data/strategies/FLAGS.py",
+ "sha256": "ddc8ba187de3efd3d60f9a2454a04f0b2f746b9640d670e0a84c0fb646a200b5",
+ "score": 36,
+ "grade": "A",
+ "params": 4,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "FLAGS.json",
+  "FLAGS.json"
+ ]
+}

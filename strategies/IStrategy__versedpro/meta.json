@@ -1,0 +1,17 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "versedpro/freqtrade-bot",
+ "url": "https://github.com/versedpro/freqtrade-bot",
+ "commit": "0b8ef1b8801f3b5fda94f0472e7dd002548226b1",
+ "path": "freqtrade/strategy/interface.py",
+ "sha256": "36da1441cd526158fa61a94e3b599e094339e9407334580787992a5fcb2d42b0",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

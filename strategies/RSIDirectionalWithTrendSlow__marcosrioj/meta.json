@@ -1,0 +1,17 @@
+{
+ "name": "RSIDirectionalWithTrendSlow",
+ "file": "RSIDirectionalWithTrendSlow.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-strategies-that-work/RSIDirectionalWithTrendSlow.py",
+ "sha256": "22766e919a76382343343f4d293ed9726912451953572bb7d430e2bc0f3af4b0",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

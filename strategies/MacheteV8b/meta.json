@@ -1,0 +1,21 @@
+{
+ "name": "MacheteV8b",
+ "file": "MacheteV8b.py",
+ "repo": "coin-trade/strat_DavF27",
+ "url": "https://github.com/coin-trade/strat_DavF27",
+ "commit": "43e7bf120e25b2cd1f870085d3ac41fec1fea75b",
+ "path": "MacheteV8b.py",
+ "sha256": "cbb0824e2edb1835c48d7194111d0904ceaa66c360c0325c6fa383c778f73b9d",
+ "score": 49,
+ "grade": "C",
+ "params": 29,
+ "indicators": 14,
+ "legacy_api": false,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

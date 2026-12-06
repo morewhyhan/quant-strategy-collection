@@ -1,0 +1,20 @@
+{
+ "name": "MultiPairFuturesStrategy",
+ "file": "MultiPairFuturesStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/MultiPairFuturesStrategy.py",
+ "sha256": "5e817574873baea30f57dc3cd78ade795696170cbb1f7acf1cd5bf2cfcc25221",
+ "score": 95,
+ "grade": "A",
+ "params": 18,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "MultiPairFuturesStrategy.json",
+  "MultiPairFuturesStrategy.json"
+ ]
+}

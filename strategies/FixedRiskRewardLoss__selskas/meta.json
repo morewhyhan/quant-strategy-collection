@@ -1,0 +1,17 @@
+{
+ "name": "FixedRiskRewardLoss",
+ "file": "Strategy003.py",
+ "repo": "selskas/Freqtrade-configs",
+ "url": "https://github.com/selskas/Freqtrade-configs",
+ "commit": "f1527b402bcd5b599d295e879b27e259e345394f",
+ "path": "user_data/strategies/Strategy003.py",
+ "sha256": "f79e3d49395e23ee172c8e665375a4ee91abbd52ae1e773c7e92ae560c2f9c18",
+ "score": 13,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

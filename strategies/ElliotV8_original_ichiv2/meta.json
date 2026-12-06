@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV8_original_ichiv2",
+ "file": "ElliotV8_original_ichiv2.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/ElliotV8_original_ichiv2.py",
+ "sha256": "d229037a32d6a14b6b9a32c7e55f2f0b8acc9405e6fe31fefa35335e06355b4c",
+ "score": 46,
+ "grade": "B",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

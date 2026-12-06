@@ -1,0 +1,17 @@
+{
+ "name": "TrixSignalStrategy",
+ "file": "TrixSignalStrategy.py",
+ "repo": "mlsys-io/PortfolioBench",
+ "url": "https://github.com/mlsys-io/PortfolioBench",
+ "commit": "fc7629f795487b5ada6af077159d8b003cb6321d",
+ "path": "strategy/TrixSignalStrategy.py",
+ "sha256": "e2599457b3229089de882f527d9a0f04427fc21020cf31bc8ab04eb456a652c7",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

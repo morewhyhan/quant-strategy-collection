@@ -1,0 +1,17 @@
+{
+ "name": "SmaCrossStrat",
+ "file": "SmaCrossStrat.py",
+ "repo": "DutchCryptoDad/FreqtradeHyperoptGuide",
+ "url": "https://github.com/DutchCryptoDad/FreqtradeHyperoptGuide",
+ "commit": "4eaf0a8baced6a2833d7b1e24e9356505c3959d2",
+ "path": "SmaCrossStrat.py",
+ "sha256": "480b1e096984415ede920c10b5cb9eca0f981b8845d7f568174c4968fb3a1fb3",
+ "score": 26,
+ "grade": "B",
+ "params": 4,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

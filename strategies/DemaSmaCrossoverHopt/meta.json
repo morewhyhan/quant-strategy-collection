@@ -1,0 +1,20 @@
+{
+ "name": "DemaSmaCrossoverHopt",
+ "file": "DemaSmaCrossoverHopt.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "demasmacrossover/DemaSmaCrossoverHopt.py",
+ "sha256": "b48e437e8e6f169c6da6348628a08fed49c6554807121864708066978e7a1e43",
+ "score": 68,
+ "grade": "B",
+ "params": 5,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "DemaSmaCrossoverHopt.json",
+  "DemaSmaCrossoverHopt.json"
+ ]
+}

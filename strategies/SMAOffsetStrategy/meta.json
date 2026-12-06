@@ -1,0 +1,17 @@
+{
+ "name": "SMAOffsetStrategy",
+ "file": "sma_offset_strategy.py",
+ "repo": "dx0dy/trade-stuff-public",
+ "url": "https://github.com/dx0dy/trade-stuff-public",
+ "commit": "4ea1f61a665a3cc5525f98f045dcbffc522853dd",
+ "path": "user_data/strategies/sma_offset_strategy.py",
+ "sha256": "18684fb5fcda72832162e277771b6d8c895f9b792b57e306029165d9c1f8e595",
+ "score": 50,
+ "grade": "B",
+ "params": 6,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

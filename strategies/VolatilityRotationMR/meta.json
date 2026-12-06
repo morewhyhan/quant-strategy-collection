@@ -1,0 +1,17 @@
+{
+ "name": "VolatilityRotationMR",
+ "file": "VolatilityRotationMR.py",
+ "repo": "HanGuWon/algorithm_trading",
+ "url": "https://github.com/HanGuWon/algorithm_trading",
+ "commit": "aa5633e7b1d97f19e4ca5fd1b6a77c7b4e3f9472",
+ "path": "user_data/strategies/VolatilityRotationMR.py",
+ "sha256": "f45be9c53b794ee64a7eb97d41f781fd182430c311c4baf8ea7b7f50c548cf5c",
+ "score": 77,
+ "grade": "A",
+ "params": 21,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

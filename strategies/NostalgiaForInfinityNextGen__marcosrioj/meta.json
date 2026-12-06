@@ -1,0 +1,19 @@
+{
+ "name": "NostalgiaForInfinityNextGen",
+ "file": "NostalgiaForInfinityNextGen.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/NostalgiaForInfinityNextGen.py",
+ "sha256": "b19ddf6f8e48637ee4c0b32ed56712c4d32bd4f8cfb9d0880026a21480a757ec",
+ "score": 21,
+ "grade": "C",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

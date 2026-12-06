@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix_BB_RPB_MOD_CTT",
+ "file": "ClucHAnix_BB_RPB_MOD_CTT.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "ClucHAnix_BB_RPB_MOD_CTT.py",
+ "sha256": "29be0beeab016190319058718ec3856f81c5d364f9cc99a057e8b552d397d73a",
+ "score": 45,
+ "grade": "C",
+ "params": 47,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

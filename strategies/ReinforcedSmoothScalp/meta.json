@@ -1,0 +1,20 @@
+{
+ "name": "ReinforcedSmoothScalp",
+ "file": "ReinforcedSmoothScalp.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "reinforced-smooth-scalp-berlinguyinca/ReinforcedSmoothScalp.py",
+ "sha256": "09c55ff311f47f9cc909a0d141cfd1641504f8aa4c08be49a28e918d2126d4d6",
+ "score": 76,
+ "grade": "B",
+ "params": 18,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ReinforcedSmoothScalp.json",
+  "ReinforcedSmoothScalp.json"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "EmaTripleCross",
+ "file": "EmaTripleCross.py",
+ "repo": "riddo9906/niblit-lean-algos",
+ "url": "https://github.com/riddo9906/niblit-lean-algos",
+ "commit": "cc56727dcebe73a7a6bded3590e5c5e1e5669e97",
+ "path": "freqtrade_strategies/EmaTripleCross.py",
+ "sha256": "9ce9175652955a6b18375f18905f2cbefd49730db5177a77bf28439262165ac0",
+ "score": 48,
+ "grade": "A",
+ "params": 3,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "NiblitSignalMixin.py"
+ ]
+}

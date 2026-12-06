@@ -1,0 +1,17 @@
+{
+ "name": "ReinforcedAverageStrategy",
+ "file": "ReinforcedAverageStrategy.py",
+ "repo": "marcellinamichie291/trading_bot_server1",
+ "url": "https://github.com/marcellinamichie291/trading_bot_server1",
+ "commit": "88b961b123d124ca1adcd79505c4d01f944fdf9d",
+ "path": "freqtrade/user_data/strategies/ReinforcedAverageStrategy.py",
+ "sha256": "9143b846753e724fbc49c0ef2214edaa687b4615bc1be222e7af5ccfc637f438",
+ "score": 66,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

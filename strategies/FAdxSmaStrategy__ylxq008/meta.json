@@ -1,0 +1,17 @@
+{
+ "name": "FAdxSmaStrategy",
+ "file": "FAdxSmaStrategy.py",
+ "repo": "ylxq008/strategies",
+ "url": "https://github.com/ylxq008/strategies",
+ "commit": "d207422bdf3116427c45f724005f1fad96e21491",
+ "path": "user_data/strategies/futures/FAdxSmaStrategy.py",
+ "sha256": "4b8c0cd1d834397e8edc509759baf7bce706d132b19600157ec284adfd2c9467",
+ "score": 49,
+ "grade": "A",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

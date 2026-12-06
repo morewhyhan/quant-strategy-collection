@@ -1,0 +1,17 @@
+{
+ "name": "ViN",
+ "file": "vin.py",
+ "repo": "sunereyt/Vires-in-Numeris",
+ "url": "https://github.com/sunereyt/Vires-in-Numeris",
+ "commit": "3d54a0d93189e12a4f9f2726b0fe262f68cc75a6",
+ "path": "vin.py",
+ "sha256": "bee88cbc23310656aba1731f91d9df39fe80027795334c93a78a52fe04bfa01e",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

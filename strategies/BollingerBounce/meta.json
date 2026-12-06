@@ -1,0 +1,21 @@
+{
+ "name": "BollingerBounce",
+ "file": "BollingerBounce.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/Bounce/BollingerBounce.py",
+ "sha256": "dcc78855ef53c0d3eb6b5e0955dd4b6ca2bd7e2fd1ecdf77718b3f726525ee05",
+ "score": 54,
+ "grade": "A",
+ "params": 7,
+ "indicators": 7,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Config.py",
+  "BollingerBounce.json",
+  "BollingerBounce.json"
+ ]
+}

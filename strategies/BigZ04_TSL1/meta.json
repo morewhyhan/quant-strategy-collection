@@ -1,0 +1,17 @@
+{
+ "name": "BigZ04_TSL1",
+ "file": "BigZ04_TSL1.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/BigZ04_TSL1.py",
+ "sha256": "253dcc131c348f703252c4587cccc7ee4b04ea187ce8d6f475d5d0cc67c34fc8",
+ "score": 52,
+ "grade": "B",
+ "params": 36,
+ "indicators": 5,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "istrategy.py",
+ "repo": "wisarmy/exbot",
+ "url": "https://github.com/wisarmy/exbot",
+ "commit": "75f9463b90a43aaf8ceadbacdd90634a79a55726",
+ "path": "exbot-py/strategies/istrategy.py",
+ "sha256": "6564f552d5b423fa7e2d9b270b47428ed95508da8b0d2b966968947c9cac793b",
+ "score": 10,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [
+  "strategies"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,19 @@
+{
+ "name": "NFI731_BUSD",
+ "file": "NFI731_BUSD.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "NFI731_BUSD.py",
+ "sha256": "6af05b7ca1e83f19f61e2327e132de31fbfa89d872e68a4627bfb2f1b2a7f8fe",
+ "score": 35,
+ "grade": "C",
+ "params": 1179,
+ "indicators": 14,
+ "legacy_api": true,
+ "missing_imports": [
+  "rapidjson"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

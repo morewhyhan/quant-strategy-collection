@@ -1,0 +1,23 @@
+{
+ "name": "TSPredict",
+ "file": "TSPredict.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "TSPredict.py",
+ "sha256": "2dc3d417643605ecc993c22a6768051710398539d1211c470744ad85477f2d3a",
+ "score": 38,
+ "grade": "C",
+ "params": 15,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [
+  "finta",
+  "utils"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "TSPredict.json",
+  "TSPredict.json"
+ ]
+}

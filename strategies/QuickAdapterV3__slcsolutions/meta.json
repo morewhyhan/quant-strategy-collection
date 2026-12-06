@@ -1,0 +1,19 @@
+{
+ "name": "QuickAdapterV3",
+ "file": "QuickAdapterV3.py",
+ "repo": "slcsolutions/freqailstm",
+ "url": "https://github.com/slcsolutions/freqailstm",
+ "commit": "deb332f7df858e6a8d0d202f31f288d6e5149109",
+ "path": "V12/QuickAdapterV3.py",
+ "sha256": "e9ba2670c4c2113df350a30f2c9c84164939ded0b4fbdb8124ec4da1eb5a944b",
+ "score": 43,
+ "grade": "A",
+ "params": 0,
+ "indicators": 15,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Utils.py"
+ ]
+}

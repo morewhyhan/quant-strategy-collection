@@ -1,0 +1,20 @@
+{
+ "name": "BbandRsi",
+ "file": "BbandRsi.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/BbandRsi.py",
+ "sha256": "e44ec696ffc3e97b473af273de06af72ff0febf63db0934c330be5eef8a53926",
+ "score": 43,
+ "grade": "B",
+ "params": 7,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "BbandRsi.json",
+  "BbandRsi.json"
+ ]
+}

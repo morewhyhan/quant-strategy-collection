@@ -1,0 +1,17 @@
+{
+ "name": "Heracles",
+ "file": "Heracles.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/example_only/Heracles.py",
+ "sha256": "b735ea9c9d2f938a75e008b501840c1ce905f912ba9e78987dca463ba5c402cb",
+ "score": 39,
+ "grade": "B",
+ "params": 4,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

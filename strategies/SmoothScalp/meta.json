@@ -1,0 +1,20 @@
+{
+ "name": "SmoothScalp",
+ "file": "SmoothScalp.py",
+ "repo": "IvanLetteri/AITA---Strategies",
+ "url": "https://github.com/IvanLetteri/AITA---Strategies",
+ "commit": "a4cb11d1d0822fbc7495938a5532bc5fa6251b84",
+ "path": "smooth-scalp-berlinguyinca/SmoothScalp.py",
+ "sha256": "0364d41573bbaa271449efa84c2b8daa2160c284dd643eada173cc5e3cb01f1f",
+ "score": 62,
+ "grade": "B",
+ "params": 0,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SmoothScalp.json",
+  "SmoothScalp.json"
+ ]
+}

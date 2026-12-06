@@ -1,0 +1,17 @@
+{
+ "name": "haGradient",
+ "file": "haGradient (copy).py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "haGradient (copy).py",
+ "sha256": "54fc4e45efe3b32bc871ad529ca5e126503f2ded04cbc46975485c2ec6085ec4",
+ "score": 30,
+ "grade": "A",
+ "params": 44,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,20 @@
+{
+ "name": "TM3MultiClass",
+ "file": "TM3MultiClass.py",
+ "repo": "vaskosmihaylov/freqtrade-strategy-lab",
+ "url": "https://github.com/vaskosmihaylov/freqtrade-strategy-lab",
+ "commit": "eec93c7b89c35cbc4901b0429d4a48a925abea47",
+ "path": "TM3MultiClass/TM3MultiClass.py",
+ "sha256": "d4bd3ff4f252e36f1a7acb6bdef6c8ba606ef14b2d3c1331a8554f7f58dd9d30",
+ "score": 34,
+ "grade": "C",
+ "params": 5,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "lib",
+  "sdnotify"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

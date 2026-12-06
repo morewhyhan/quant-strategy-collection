@@ -1,0 +1,17 @@
+{
+ "name": "FrayLIVEBTC15m",
+ "file": "FrayLIVEBTC15m.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "FrayLIVEBTC15m.py",
+ "sha256": "bf5adb1e910d72fbdab3bb56a887270a04f12d7d36a886434b9cd5f61b4b7c57",
+ "score": 40,
+ "grade": "B",
+ "params": 11,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

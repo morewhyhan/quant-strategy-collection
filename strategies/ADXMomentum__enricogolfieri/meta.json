@@ -1,0 +1,20 @@
+{
+ "name": "ADXMomentum",
+ "file": "ADXMomentum.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/ADXMomentum.py",
+ "sha256": "a7dcfb3eb25488fc342571877a432407d693d6ee0f7f5f309e2a7dca88309b05",
+ "score": 39,
+ "grade": "B",
+ "params": 10,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "ADXMomentum.json",
+  "ADXMomentum.json"
+ ]
+}

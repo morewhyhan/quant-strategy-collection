@@ -1,0 +1,19 @@
+{
+ "name": "BB_RPB_3c",
+ "file": "BB_RPB_3c.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "BB_RPB_3c.py",
+ "sha256": "9fef5712313e5b670656a376f97c6a3d4709734235bfc58b23611ac198397fac",
+ "score": 35,
+ "grade": "C",
+ "params": 31,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

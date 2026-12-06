@@ -1,0 +1,19 @@
+{
+ "name": "FreqGym",
+ "file": "FreqGym.py",
+ "repo": "raphant/cnn_gaf",
+ "url": "https://github.com/raphant/cnn_gaf",
+ "commit": "48f9feb397d24ae948df25ba84646acd901546b5",
+ "path": "user_data/strategies/FreqGym.py",
+ "sha256": "9b86a05e0789c0cf2ed5da4374908191603b7b8b2c57d96637e5d077f769e7f0",
+ "score": 31,
+ "grade": "C",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [
+  "stable_baselines3"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

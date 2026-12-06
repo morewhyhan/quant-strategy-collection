@@ -1,0 +1,19 @@
+{
+ "name": "MultiMA_TSL3",
+ "file": "MultiMA_TSL.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/MultiMA_TSL.py",
+ "sha256": "c28037f8215192b27499438125bbe3f56fb54482fa1a881bf5a4910fc2effebc",
+ "score": 53,
+ "grade": "B",
+ "params": 40,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "MultiMA_TSL.json"
+ ]
+}

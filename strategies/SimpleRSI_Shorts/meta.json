@@ -1,0 +1,20 @@
+{
+ "name": "SimpleRSI_Shorts",
+ "file": "SimpleRSI_Shorts.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/SimpleRSI/SimpleRSI_Shorts.py",
+ "sha256": "3158b4254edadbfc9344fc93abaab0d67beee4e3c0f2db8c7f5a5c201d6e48b2",
+ "score": 32,
+ "grade": "A",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "SimpleRSI_Shorts.json",
+  "SimpleRSI_Shorts.json"
+ ]
+}

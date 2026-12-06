@@ -1,0 +1,17 @@
+{
+ "name": "NFI46Z",
+ "file": "NFI46Z.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "stash/NFI46Z.py",
+ "sha256": "83777a83f236152b0cb86044fafdb2b32c8a3e7d74fbaaf2d261343f3045a634",
+ "score": 43,
+ "grade": "B",
+ "params": 291,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

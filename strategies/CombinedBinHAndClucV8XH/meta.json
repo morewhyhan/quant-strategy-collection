@@ -1,0 +1,17 @@
+{
+ "name": "CombinedBinHAndClucV8XH",
+ "file": "CombinedBinHAndClucV8XH.py",
+ "repo": "phuchust/freqtrade_strategy",
+ "url": "https://github.com/phuchust/freqtrade_strategy",
+ "commit": "4a0176ed284379a060262d5943394f2ca056d3d7",
+ "path": "CombinedBinHAndClucV8XH.py",
+ "sha256": "c31f2e1a690ff03d2020b0755754bfe070fece8b44692fa02ed0cf7ce7b745cf",
+ "score": 53,
+ "grade": "B",
+ "params": 34,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

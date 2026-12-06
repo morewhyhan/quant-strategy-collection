@@ -1,0 +1,17 @@
+{
+ "name": "H1ChannelBreakout",
+ "file": "H1ChannelBreakout.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/sebastianspicker_schrodingers-quant/H1ChannelBreakout.py",
+ "sha256": "142f95a482cf41f03bf27ed071d5464c63b8abcfa64637b6a6608f5f70d7fc8e",
+ "score": 16,
+ "grade": "A",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

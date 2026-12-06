@@ -1,0 +1,17 @@
+{
+ "name": "OBOnly",
+ "file": "OBOnly.py",
+ "repo": "TomtomEh/freqtrade-stuffs",
+ "url": "https://github.com/TomtomEh/freqtrade-stuffs",
+ "commit": "e214d01a265f77e6044379bbb1f060a98638be8e",
+ "path": "user_data/strategies/OBOnly.py",
+ "sha256": "0fbca18bd6ba777c616d982777e4513eb3727b90ef256cc9dfee71c8acb1af7a",
+ "score": 12,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 3,
+ "siblings": []
+}

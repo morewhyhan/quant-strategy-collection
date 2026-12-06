@@ -1,0 +1,17 @@
+{
+ "name": "FrostAuraM31hStrategy",
+ "file": "FrostAuraM31hStrategy.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "FrostAuraM31hStrategy.py",
+ "sha256": "25602b75c66854a48af03f4b89c5a10224829c9f03b9027097c515e856db972d",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

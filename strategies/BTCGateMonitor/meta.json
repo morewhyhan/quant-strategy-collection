@@ -1,0 +1,19 @@
+{
+ "name": "BTCGateMonitor",
+ "file": "BTCGateMonitor.py",
+ "repo": "baxr6/BTCGate",
+ "url": "https://github.com/baxr6/BTCGate",
+ "commit": "892e7e0bb9b132308b3f256cd8f954fa316f37b2",
+ "path": "user_data/strategies/BTCGateMonitor.py",
+ "sha256": "525eef37de2143700ac8ee19fa417ec14cb61d0f85fb59b41f9cf06a0d296568",
+ "score": 38,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "btcgate"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

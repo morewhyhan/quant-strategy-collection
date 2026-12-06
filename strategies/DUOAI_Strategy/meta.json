@@ -1,0 +1,17 @@
+{
+ "name": "DUOAI_Strategy",
+ "file": "DUOAI_Strategy.py",
+ "repo": "cyberjunky/DUO-AI-TradingBot",
+ "url": "https://github.com/cyberjunky/DUO-AI-TradingBot",
+ "commit": "28243b16469706f8a70c28d2322affcdbd0db75a",
+ "path": "ft_userdata/user_data/strategies/DUOAI_Strategy.py",
+ "sha256": "4e7bd65e0b7420cd7406e1979861a0be899bcfdfe29f25c31be4d40ed925a0fa",
+ "score": 47,
+ "grade": "A",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

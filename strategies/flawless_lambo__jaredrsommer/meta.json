@@ -1,0 +1,17 @@
+{
+ "name": "flawless_lambo",
+ "file": "flawless_lambo.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "flawless_lambo.py",
+ "sha256": "9b4e225eec4ed4416b5d6b3242618be2fc939849c0d5f09f52dce5b4415dadf5",
+ "score": 43,
+ "grade": "B",
+ "params": 8,
+ "indicators": 6,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

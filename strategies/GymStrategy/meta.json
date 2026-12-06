@@ -1,0 +1,19 @@
+{
+ "name": "GymStrategy",
+ "file": "GymStrategy.py",
+ "repo": "ritehgaire/Freqtrade--Strategies",
+ "url": "https://github.com/ritehgaire/Freqtrade--Strategies",
+ "commit": "37d6df0912c3214f4afa8783bb7fb70a488efae6",
+ "path": "GymStrategy.py",
+ "sha256": "be099be3c57db7490351a539cb73824bace16c6cc0e062ff160223d7bcc6972a",
+ "score": 29,
+ "grade": "C",
+ "params": 0,
+ "indicators": 11,
+ "legacy_api": true,
+ "missing_imports": [
+  "stable_baselines3"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

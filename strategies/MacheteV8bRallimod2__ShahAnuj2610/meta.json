@@ -1,0 +1,21 @@
+{
+ "name": "MacheteV8bRallimod2",
+ "file": "MacheteV8bRallimod2.py",
+ "repo": "ShahAnuj2610/my-freqtrade",
+ "url": "https://github.com/ShahAnuj2610/my-freqtrade",
+ "commit": "65f9f4c02e6cdc15a6a7ae85356529134bb965c5",
+ "path": "user_data/strategies/MacheteV8bRallimod2.py",
+ "sha256": "68c88baec9fe5d1087b47b6169ed4193dc2df09157504daa253c4882d2cd147f",
+ "score": 45,
+ "grade": "C",
+ "params": 20,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [
+  "cachetools",
+  "finta",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

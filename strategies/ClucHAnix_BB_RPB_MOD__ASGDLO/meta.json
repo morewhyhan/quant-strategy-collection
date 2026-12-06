@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix_BB_RPB_MOD",
+ "file": "TrailingBuyStratClucBBRPBMODE.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "TrailingBuyStratClucBBRPBMODE.py",
+ "sha256": "3ef41a264120728eab029b63f51d90e9b9d2b9374742b8e3544f61b763ac4391",
+ "score": 35,
+ "grade": "C",
+ "params": 47,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

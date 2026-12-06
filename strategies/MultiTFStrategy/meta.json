@@ -1,0 +1,17 @@
+{
+ "name": "MultiTFStrategy",
+ "file": "MultiTFStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/MultiTFStrategy.py",
+ "sha256": "c66c839f96597326e7bb0086ad3d04144d1970bb85e9881e3881580ee7ecac9a",
+ "score": 84,
+ "grade": "A",
+ "params": 2,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

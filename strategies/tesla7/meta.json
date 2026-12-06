@@ -1,0 +1,17 @@
+{
+ "name": "tesla7",
+ "file": "Tesla7.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/MMR-19_freqtrade-strategies/Tesla7.py",
+ "sha256": "645ad6354acc2005cbdf30d7172157289247dd3b5ae5f28cb86b82d14b1764cf",
+ "score": 40,
+ "grade": "B",
+ "params": 10,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": []
+}

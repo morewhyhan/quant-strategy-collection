@@ -1,0 +1,17 @@
+{
+ "name": "Diamond",
+ "file": "Diamond.py",
+ "repo": "butmocks/forFun",
+ "url": "https://github.com/butmocks/forFun",
+ "commit": "9b7aa101b717628979a293688cd19ee880acee52",
+ "path": "Diamond.py",
+ "sha256": "9655374753a6744d01a9f6b6326fe3463701c8a776d0a608f40c0669cb25f9f1",
+ "score": 26,
+ "grade": "B",
+ "params": 8,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Sar",
+ "file": "SAR.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "SAR.py",
+ "sha256": "fc709c4daddd4e24ceed8dc1263697c7a6ec2f179086c8555709d5bf77fec9a4",
+ "score": 29,
+ "grade": "B",
+ "params": 0,
+ "indicators": 7,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

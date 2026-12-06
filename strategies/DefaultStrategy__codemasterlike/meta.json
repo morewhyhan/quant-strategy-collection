@@ -1,0 +1,17 @@
+{
+ "name": "DefaultStrategy",
+ "file": "default_strategy.py",
+ "repo": "codemasterlike/freqtrade",
+ "url": "https://github.com/codemasterlike/freqtrade",
+ "commit": "85ffdebb38190181e20a454b14df0522e21cda58",
+ "path": "freqtrade/strategy/default_strategy.py",
+ "sha256": "bd32929b99b7e89ac0ca3f163d4cd790d883f995032c08000010ef9bbb2c3234",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 10,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "RalliV1",
+ "file": "RalliV1.py",
+ "repo": "docugs/freqtrade_strat",
+ "url": "https://github.com/docugs/freqtrade_strat",
+ "commit": "dbc1bd43b06af427c1436e25905466580304ebd0",
+ "path": "user_data/strategies/RalliV1.py",
+ "sha256": "bd53a2d9a744c05e2b175a0b3ed4ac41b206ddc3a6bde12d9a48bc3502fa58e4",
+ "score": 46,
+ "grade": "B",
+ "params": 11,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

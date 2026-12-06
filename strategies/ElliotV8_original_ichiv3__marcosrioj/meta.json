@@ -1,0 +1,17 @@
+{
+ "name": "ElliotV8_original_ichiv3",
+ "file": "ElliotV8_original_ichiv3.py",
+ "repo": "marcosrioj/cryptosignal",
+ "url": "https://github.com/marcosrioj/cryptosignal",
+ "commit": "0668b2fc26ee17c51a9acf92aa6e17fe38cedc3f",
+ "path": "user_data/strategies/freqtrade-stuff/ElliotV8_original_ichiv3.py",
+ "sha256": "09f848d1f960a0b8b929453bfa14d99e5c0de2900eb87acf2dd3b6f700ee0f4d",
+ "score": 36,
+ "grade": "B",
+ "params": 8,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

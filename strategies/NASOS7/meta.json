@@ -1,0 +1,17 @@
+{
+ "name": "NASOS7",
+ "file": "nasos7.py",
+ "repo": "kowhi/flessner_freqtrade",
+ "url": "https://github.com/kowhi/flessner_freqtrade",
+ "commit": "414f55eef74e0cb5a65a1ae22aac9b41dc591b5f",
+ "path": "user_data/strategies/nasos7.py",
+ "sha256": "7cb3ba59ba0ef8bf2bab361940faed94b97b24182d072fd7671f852aefe6f50f",
+ "score": 40,
+ "grade": "A",
+ "params": 17,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

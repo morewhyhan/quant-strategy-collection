@@ -1,0 +1,20 @@
+{
+ "name": "AdxSmas",
+ "file": "AdxSmas.py",
+ "repo": "enricogolfieri/yuccatrader",
+ "url": "https://github.com/enricogolfieri/yuccatrader",
+ "commit": "d2bb7ed4b6424c3169ac49ac6adf963fb32641f2",
+ "path": "user_data/strategies/AdxSmas.py",
+ "sha256": "fa454541d491594d6e5949fd6a4cfba218a217f4eb702b0258e0e7517873be3e",
+ "score": 42,
+ "grade": "B",
+ "params": 5,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "AdxSmas.json",
+  "AdxSmas.json"
+ ]
+}

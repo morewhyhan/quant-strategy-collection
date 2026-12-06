@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "IStrategy.py",
+ "repo": "kitcoun/nautilustrader-config",
+ "url": "https://github.com/kitcoun/nautilustrader-config",
+ "commit": "d56ec2ce8e043749e45a77189632bf7efa76c778",
+ "path": "intermediary/strategies/IStrategy.py",
+ "sha256": "d38d3c7ad94e0666135f109f946ab73bd25424d401f5f60d779a366a9423b747",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "nautilus_trader"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

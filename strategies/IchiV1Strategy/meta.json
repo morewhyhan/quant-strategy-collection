@@ -1,0 +1,17 @@
+{
+ "name": "IchiV1Strategy",
+ "file": "IchiV1Strategy.py",
+ "repo": "hrodrig/freqhub-strategies",
+ "url": "https://github.com/hrodrig/freqhub-strategies",
+ "commit": "210952246ae457a5f6d5e089ddea8b4960a71775",
+ "path": "strategies/FreqHub.Strategy.IchiV1/IchiV1Strategy.py",
+ "sha256": "4f1110a9409b6f4ea312c76c84d1a4cad7d57354023bd8aadfd1fc76b333cee0",
+ "score": 37,
+ "grade": "A",
+ "params": 10,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

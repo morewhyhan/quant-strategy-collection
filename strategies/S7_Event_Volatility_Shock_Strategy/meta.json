@@ -1,0 +1,17 @@
+{
+ "name": "S7_Event_Volatility_Shock_Strategy",
+ "file": "S7_Event_Volatility_Shock_Strategy.py",
+ "repo": "DatianLee/trading-strategies",
+ "url": "https://github.com/DatianLee/trading-strategies",
+ "commit": "eddc61fe0dbdaea0be73700f0dba21c3b52d6657",
+ "path": "user_data/strategies/S7_Event_Volatility_Shock_Strategy.py",
+ "sha256": "e94747752233875c451ed4cdf37dc40db79057f410d3f15d1ec4a0c2c96271dc",
+ "score": 36,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

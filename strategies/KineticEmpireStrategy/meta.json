@@ -1,0 +1,19 @@
+{
+ "name": "KineticEmpireStrategy",
+ "file": "kinetic_empire.py",
+ "repo": "codebytelabs/KineticEmpire",
+ "url": "https://github.com/codebytelabs/KineticEmpire",
+ "commit": "4263b478e4c36002328d4ad03d9c38fec824f8b2",
+ "path": "src/kinetic_empire/strategy/kinetic_empire.py",
+ "sha256": "f4ee408b9f48dfcc693d7a1aa156a0722ce8d9d88a12c660a1ecba141db3adef",
+ "score": 41,
+ "grade": "A",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "kinetic_empire.py"
+ ]
+}

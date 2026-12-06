@@ -1,0 +1,17 @@
+{
+ "name": "ThirdStrategy",
+ "file": "ThirdStrategy.py",
+ "repo": "jackma-00/ftuser",
+ "url": "https://github.com/jackma-00/ftuser",
+ "commit": "b9041997a749c3f565357cd88ba53e0366114312",
+ "path": "user_data/strategies/ThirdStrategy/ThirdStrategy.py",
+ "sha256": "11d16921e625497379bd942d4eb49a81188b229d138629b539115d4783bedbf1",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

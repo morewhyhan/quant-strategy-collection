@@ -1,0 +1,17 @@
+{
+ "name": "ObeliskRSI_v6_1",
+ "file": "ObeliskRSI_v6_1.py",
+ "repo": "keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "url": "https://github.com/keithorange/HUGE_FreqTrade_Strategy_Collection",
+ "commit": "0bd980ffe4f09063256a1df3d9c1250b2acda1a7",
+ "path": "ObeliskRSI_v6_1.py",
+ "sha256": "4b171075743749eed49e9c529b3889852f38ed3fe02b70dc9682442182813373",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

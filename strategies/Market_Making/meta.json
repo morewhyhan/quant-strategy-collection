@@ -1,0 +1,20 @@
+{
+ "name": "Market_Making",
+ "file": "Market_Making.py",
+ "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "url": "https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+ "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+ "path": "Strategies/Market_Making/user_data/strategies/Market_Making.py",
+ "sha256": "1c2ec02712cc945f4ab075bfa6d396596be58266d7002d032b44416730407f63",
+ "score": 47,
+ "grade": "A",
+ "params": 14,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "Market_Making.json",
+  "Market_Making.json"
+ ]
+}

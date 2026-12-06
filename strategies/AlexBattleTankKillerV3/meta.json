@@ -1,0 +1,20 @@
+{
+ "name": "AlexBattleTankKillerV3",
+ "file": "AlexBattleTankKillerV3.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "AlexBattleTankKillerV3.py",
+ "sha256": "500f45285b3b35e669559b89210ad3194907ee9cfaada76fbe162348f54324ab",
+ "score": 47,
+ "grade": "A",
+ "params": 70,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 2,
+ "siblings": [
+  "AlexBattleTankKillerV3.json",
+  "AlexBattleTankKillerV3.json"
+ ]
+}

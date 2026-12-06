@@ -1,0 +1,22 @@
+{
+ "name": "SolipsisMM",
+ "file": "SolipsisMM.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "SolipsisMM.py",
+ "sha256": "32e2d5db21f4f692902babb0ed2803e5494dd921b8a7032900d63d57313bbddf",
+ "score": 14,
+ "grade": "C",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [
+  "arrow",
+  "cachetools"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "custom_indicators.py"
+ ]
+}

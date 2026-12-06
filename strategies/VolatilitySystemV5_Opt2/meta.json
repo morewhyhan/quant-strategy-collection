@@ -1,0 +1,17 @@
+{
+ "name": "VolatilitySystemV5_Opt2",
+ "file": "VolatilitySystemV5_Opt2.py",
+ "repo": "jinyan20240606/trade-stgs",
+ "url": "https://github.com/jinyan20240606/trade-stgs",
+ "commit": "fe06878c65257edb926c1e4406fefc14a46e84f6",
+ "path": "user_data/strategies/futures/VolatilitySystemV5_Opt2.py",
+ "sha256": "7d248d3504cb3d53df789df5f958a87a917b01789876982e04b0ed123e5dc106",
+ "score": 56,
+ "grade": "A",
+ "params": 0,
+ "indicators": 6,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

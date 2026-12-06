@@ -1,0 +1,17 @@
+{
+ "name": "CombinedStrategy",
+ "file": "CombinedStrategy.py",
+ "repo": "jinzheng8115/freqtrade-crypto-system",
+ "url": "https://github.com/jinzheng8115/freqtrade-crypto-system",
+ "commit": "115387a25d914a3d98f386b184aae777ba9c3c7e",
+ "path": "user_data/strategies/CombinedStrategy.py",
+ "sha256": "8fe669002bf679cf0ed9f568dfcaccf95c79ecb0495801d0cda1d1a1d2ca1421",
+ "score": 99,
+ "grade": "A",
+ "params": 6,
+ "indicators": 5,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

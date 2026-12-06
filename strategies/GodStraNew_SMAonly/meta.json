@@ -1,0 +1,17 @@
+{
+ "name": "GodStraNew_SMAonly",
+ "file": "GodStraNew_SMAonly.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "GodStraNew_SMAonly.py",
+ "sha256": "9555628b8d3d148ef11f766e66f5d33c02e70d4924f5e6088526fa8a039b3bde",
+ "score": 39,
+ "grade": "B",
+ "params": 24,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

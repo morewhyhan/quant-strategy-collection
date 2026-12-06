@@ -1,0 +1,19 @@
+{
+ "name": "LightGBMStrategy",
+ "file": "LightGBMStrategy.py",
+ "repo": "twdobson/trader",
+ "url": "https://github.com/twdobson/trader",
+ "commit": "4e4823f55d7bef03619496b513aab7aead2827a2",
+ "path": "LightGBMStrategy.py",
+ "sha256": "b79ddad88f3c045e3c839ba947a4549d494dcd438fac9861fb9faad7d65c3676",
+ "score": 27,
+ "grade": "C",
+ "params": 2,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [
+  "user_data"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

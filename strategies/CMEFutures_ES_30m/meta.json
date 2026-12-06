@@ -1,0 +1,17 @@
+{
+ "name": "CMEFutures_ES_30m",
+ "file": "CMEFutures_ES_30m.py",
+ "repo": "fridary/algo-trading-academy",
+ "url": "https://github.com/fridary/algo-trading-academy",
+ "commit": "e14d3df79992b3558c15ee24ada5003a897d6e51",
+ "path": "user_data/strategies/CMEFutures_ES_30m.py",
+ "sha256": "91f553883f0d8d5615fc6f239082de17e803cd3165471709d3fb166e9f21fd2b",
+ "score": 40,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

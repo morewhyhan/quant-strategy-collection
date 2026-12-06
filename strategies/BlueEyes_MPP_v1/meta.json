@@ -1,0 +1,17 @@
+{
+ "name": "BlueEyes_MPP_v1",
+ "file": "BlueEyes_MPP_v1.py",
+ "repo": "ASGDLO/freqtrade_stuff_strategies",
+ "url": "https://github.com/ASGDLO/freqtrade_stuff_strategies",
+ "commit": "b0d3833ed1ffa19dc155dd22297a54bac9a2ec5d",
+ "path": "BlueEyes_MPP_v1.py",
+ "sha256": "76b7b90abb59077319d6172d3e6c2bf695d9e1e3a314348bfeefce0a53461dff",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

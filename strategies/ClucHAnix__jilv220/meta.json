@@ -1,0 +1,19 @@
+{
+ "name": "ClucHAnix",
+ "file": "ClucHAnix.py",
+ "repo": "jilv220/freqtrade-stuff",
+ "url": "https://github.com/jilv220/freqtrade-stuff",
+ "commit": "786f1e7cdea930dc7bfc4fe926e8a9629514e27d",
+ "path": "ClucHAnix.py",
+ "sha256": "53322421c5f172f00a11435ca031955b502f6719e5f6389bc1a63ab8f36084b9",
+ "score": 41,
+ "grade": "C",
+ "params": 5,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

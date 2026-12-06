@@ -1,0 +1,19 @@
+{
+ "name": "CustomFreqtradeStrategy",
+ "file": "FreqtradeStrategy.py",
+ "repo": "keithorange/FreqTradeFileInterface",
+ "url": "https://github.com/keithorange/FreqTradeFileInterface",
+ "commit": "a3d4caea62132f6db2e6c0e15af34e4b9f21495a",
+ "path": "FreqtradeStrategy.py",
+ "sha256": "64e60af6b4b2cab2e785a92ad237bbe9d776a409efac42fe23c5420039b8427a",
+ "score": 27,
+ "grade": "B",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": [
+  "file_communicator.py"
+ ]
+}

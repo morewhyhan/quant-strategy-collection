@@ -1,0 +1,17 @@
+{
+ "name": "LiquidationHunterFreq",
+ "file": "LiquidationHunterFreq.py",
+ "repo": "cyberjunky/Bot-Trading",
+ "url": "https://github.com/cyberjunky/Bot-Trading",
+ "commit": "9ab017adc818c83b6782fd6b3a0ee255d50d1b80",
+ "path": "user_data/strategies/LiquidationHunterFreq.py",
+ "sha256": "a7525140a86c015b8f8d0efba88a64138bbc48263b83056b2325ca08f9138604",
+ "score": 33,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

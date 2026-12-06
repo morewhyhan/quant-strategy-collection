@@ -1,0 +1,17 @@
+{
+ "name": "FibonacciEMATrendStrategy",
+ "file": "FibonacciEMATrendStrategy.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/Fibbo/FibonacciEMATrendStrategy.py",
+ "sha256": "f6b72347b89de97f2bd4bd4f948e28d8216c318fb36066d2754b8ad44bd80ce7",
+ "score": 40,
+ "grade": "A",
+ "params": 8,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

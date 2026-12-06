@@ -1,0 +1,17 @@
+{
+ "name": "Apollo11",
+ "file": "Apollo11.py",
+ "repo": "clutch70/freqtrade_public",
+ "url": "https://github.com/clutch70/freqtrade_public",
+ "commit": "b9f20e79fe32c2c79c3fa3bcbb0b84df1c9d797d",
+ "path": "strats/Apollo11.py",
+ "sha256": "c8fb04a150b991735fac75c67b2de314d18b7cacdb0d15e50c59883fb5cbd1c6",
+ "score": 36,
+ "grade": "B",
+ "params": 0,
+ "indicators": 4,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,21 @@
+{
+ "name": "BB_RPB_TSL_SMA_Tranz",
+ "file": "BB_RPB_TSL_SMA_Tranz_1.py",
+ "repo": "jaredrsommer/freqtradestrategies",
+ "url": "https://github.com/jaredrsommer/freqtradestrategies",
+ "commit": "9d66f71ce21f2f65feaad6bb967215be22a3cfd6",
+ "path": "BB_RPB_TSL_SMA_Tranz_1.py",
+ "sha256": "4249db3a1f84f1cd3d8f5ce66c66fe6e3135f82f69056a96bee3ac70854d2e43",
+ "score": 35,
+ "grade": "C",
+ "params": 511,
+ "indicators": 16,
+ "legacy_api": true,
+ "missing_imports": [
+  "finta",
+  "rapidjson",
+  "skopt"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

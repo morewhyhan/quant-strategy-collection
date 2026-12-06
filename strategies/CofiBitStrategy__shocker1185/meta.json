@@ -1,0 +1,17 @@
+{
+ "name": "CofiBitStrategy",
+ "file": "CofiBitStrategy.py",
+ "repo": "shocker1185/user_data",
+ "url": "https://github.com/shocker1185/user_data",
+ "commit": "2e69d6e6a87aeb963983905d4d05f02bf07130dc",
+ "path": "strategies/CofiBitStrategy.py",
+ "sha256": "c026cba76750c1904da1e08dcae135204583d7500f3c70b814478da1c56bc438",
+ "score": 22,
+ "grade": "B",
+ "params": 0,
+ "indicators": 3,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

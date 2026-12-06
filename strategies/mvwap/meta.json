@@ -1,0 +1,17 @@
+{
+ "name": "mvwap",
+ "file": "vwap.py",
+ "repo": "erdincyasar/freqtrade_kanaxe",
+ "url": "https://github.com/erdincyasar/freqtrade_kanaxe",
+ "commit": "a432777d654a5560ca1eafa931fd1b8b2da68e8f",
+ "path": "vwap.py",
+ "sha256": "8efd23f4e0a2d678e1ce31aeb0708ff13cc2dcad47d14a3e602ca1956fc6fd6f",
+ "score": 19,
+ "grade": "B",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

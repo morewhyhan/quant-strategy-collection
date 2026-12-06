@@ -1,0 +1,17 @@
+{
+ "name": "GnF_V2",
+ "file": "GnF_V2.py",
+ "repo": "vaskosmihaylov/nfi-custom-strategies",
+ "url": "https://github.com/vaskosmihaylov/nfi-custom-strategies",
+ "commit": "ab8af7807cfdb0ff36bd994cf36ca4465d558ac6",
+ "path": "user_data/strategies/remiotore/GnF_V2.py",
+ "sha256": "3e095a5da824d1b9c58351f19265f79adc3bad47daea258b190caca6289d456d",
+ "score": 30,
+ "grade": "A",
+ "params": 0,
+ "indicators": 2,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

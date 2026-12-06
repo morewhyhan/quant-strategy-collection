@@ -1,0 +1,19 @@
+{
+ "name": "IStrategy",
+ "file": "interface.py",
+ "repo": "sara1993201195/strategy",
+ "url": "https://github.com/sara1993201195/strategy",
+ "commit": "8fd4f3d77dfb19067478789d62060ebc0bce36fc",
+ "path": "interface.py",
+ "sha256": "c479a1a3eb640da6f06b4e5572aeaf4f4fbcf3ef069279e9767cc97d2d338b56",
+ "score": 8,
+ "grade": "C",
+ "params": 0,
+ "indicators": 0,
+ "legacy_api": false,
+ "missing_imports": [
+  "pydantic"
+ ],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "EMACrossover",
+ "file": "EMACrossover.py",
+ "repo": "DucTran2511/crypto-trading-lab",
+ "url": "https://github.com/DucTran2511/crypto-trading-lab",
+ "commit": "17a196efde75e495b57cdbe7de9af9d2500a5171",
+ "path": "user_data/strategies/EMACrossover.py",
+ "sha256": "f841a09b7054526955e245ad1a23f2c35991fa5c8e81adafb308bd17a686fa22",
+ "score": 62,
+ "grade": "A",
+ "params": 5,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

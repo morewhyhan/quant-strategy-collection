@@ -1,0 +1,17 @@
+{
+ "name": "GodStraNewOpt500016",
+ "file": "GodStraNewOpt500016.py",
+ "repo": "jadhad/helm-charts",
+ "url": "https://github.com/jadhad/helm-charts",
+ "commit": "48cbc8797076fa57d31eeca8cbb0ddc7091df262",
+ "path": "charts/Binance-Bot/strategies/GodStraNewOpt500016.py",
+ "sha256": "054e70da10c19c84a0303dc6ffcfc2f2782ab1369a6fd9804e74d7e8c1879707",
+ "score": 29,
+ "grade": "B",
+ "params": 24,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

@@ -1,0 +1,17 @@
+{
+ "name": "SuperLeverageShortB",
+ "file": "SuperLeverageShortB.py",
+ "repo": "Lord1Egypt/atum",
+ "url": "https://github.com/Lord1Egypt/atum",
+ "commit": "77061eab9a27ce92ddee70e523ae40c69356ba05",
+ "path": "strategy-library/python/freqtrade/abweb3_Freqtrade-Strategies/SuperLeverageShortB.py",
+ "sha256": "f93bc84cb9de86227810cdedfeff98a005b866b47d573e517b4a87d4b210a2d2",
+ "score": 27,
+ "grade": "A",
+ "params": 3,
+ "indicators": 1,
+ "legacy_api": false,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

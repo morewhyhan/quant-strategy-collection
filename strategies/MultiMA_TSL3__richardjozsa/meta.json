@@ -1,0 +1,17 @@
+{
+ "name": "MultiMA_TSL3",
+ "file": "multmatsl.py",
+ "repo": "richardjozsa/ft_strategies",
+ "url": "https://github.com/richardjozsa/ft_strategies",
+ "commit": "464d9ac48e1c46ad3197736bd526ab9ed59fd13f",
+ "path": "strategies/multmatsl.py",
+ "sha256": "135f5c5be04dc57748b44d4e71bdde1fdb1c1b2aab1be9bbe2d274a3030c8865",
+ "score": 53,
+ "grade": "B",
+ "params": 35,
+ "indicators": 8,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}

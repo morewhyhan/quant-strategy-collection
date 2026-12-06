@@ -1,0 +1,17 @@
+{
+ "name": "adx_strategytsedit",
+ "file": "adx_strategytsedit.py",
+ "repo": "Chae0220/txt_file",
+ "url": "https://github.com/Chae0220/txt_file",
+ "commit": "0752607548ff70e805e659558d417cd9df15f2d7",
+ "path": "adx_strategytsedit.py",
+ "sha256": "2917f7088a0b6e5f87aff36df3c8449a75a5018f7c1afd476fe6ca45fa879b36",
+ "score": 15,
+ "grade": "B",
+ "params": 0,
+ "indicators": 1,
+ "legacy_api": true,
+ "missing_imports": [],
+ "copies_in_other_repos": 1,
+ "siblings": []
+}
